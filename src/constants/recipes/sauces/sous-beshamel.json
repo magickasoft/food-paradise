@@ -1,0 +1,126 @@
+{
+  "metaSeo": {
+    "title": "Соус бешамель — пошаговый рецепт",
+    "description": "Соус бешамель. Основные ингредиенты — молоко, масло сливочное, мука. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "соус бешамель",
+      "соус бешамель рецепт"
+    ],
+    "og:title": "Соус бешамель",
+    "og:description": "Соус бешамель. Основные ингредиенты — молоко, масло сливочное, мука. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-beshamel",
+    "twitterTitle": "Соус бешамель",
+    "twitterDescription": "Соус бешамель. Основные ингредиенты — молоко, масло сливочное, мука. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-beshamel",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-beshamel",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "соус бешамель",
+    "соус бешамель рецепт",
+    "соус бешамель ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "sous-beshamel",
+  "name": "sous-beshamel",
+  "img": null,
+  "title": "Соус бешамель",
+  "description": "Соус бешамель. Основные ингредиенты — молоко, масло сливочное, мука. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Молоко",
+      "count": 650,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 55,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука",
+      "count": 55,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мускатный орех",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец белый",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Два сотейника",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Молоко подогрейте отдельно.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В сотейнике растопите масло и вмешайте муку.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогревайте 2 минуты без потемнения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Постепенно влейте молоко, постоянно работая венчиком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 7 минут до гладкости, добавьте соль, перец и мускат.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для хранения накройте плёнкой в контакт.",
+    "Не подрумянивайте мучную основу."
+  ]
+}

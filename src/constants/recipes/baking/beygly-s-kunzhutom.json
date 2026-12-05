@@ -1,0 +1,142 @@
+{
+  "metaSeo": {
+    "title": "Бейглы с кунжутом — пошаговый рецепт",
+    "description": "Бейглы с кунжутом. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "бейглы с кунжутом",
+      "бейглы с кунжутом рецепт"
+    ],
+    "og:title": "Бейглы с кунжутом",
+    "og:description": "Бейглы с кунжутом. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/beygly-s-kunzhutom",
+    "twitterTitle": "Бейглы с кунжутом",
+    "twitterDescription": "Бейглы с кунжутом. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/beygly-s-kunzhutom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/beygly-s-kunzhutom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "бейглы с кунжутом",
+    "бейглы с кунжутом рецепт",
+    "бейглы с кунжутом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "beygly-s-kunzhutom",
+  "name": "beygly-s-kunzhutom",
+  "img": null,
+  "title": "Бейглы с кунжутом",
+  "description": "Бейглы с кунжутом. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 30,
+  "time": 185,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 280,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Дрожжи сухие",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Кунжут",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мёд для варки",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Шумовка",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Замесите плотное тесто из муки, воды, дрожжей, сахара, соли и масла.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте на 70 минут, разделите на восемь шариков и сделайте отверстия.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Расстаивайте 25 минут, вскипятите 2 л воды с мёдом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите кольца по 30 секунд с каждой стороны, посыпьте кунжутом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 210 °C 20–25 минут, остудите.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Отверстие делайте диаметром 4 см.",
+    "Обваривание придаёт характерную корочку."
+  ]
+}

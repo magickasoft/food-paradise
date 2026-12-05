@@ -1,0 +1,146 @@
+{
+  "metaSeo": {
+    "title": "Спагетти алё-олио — пошаговый рецепт",
+    "description": "Спагетти алё-олио. Основные ингредиенты — спагетти, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "спагетти алё-олио",
+      "спагетти алё-олио рецепт"
+    ],
+    "og:title": "Спагетти алё-олио",
+    "og:description": "Спагетти алё-олио. Основные ингредиенты — спагетти, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/spagetti-ale-olio",
+    "twitterTitle": "Спагетти алё-олио",
+    "twitterDescription": "Спагетти алё-олио. Основные ингредиенты — спагетти, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/spagetti-ale-olio",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/spagetti-ale-olio",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "спагетти алё-олио",
+    "спагетти алё-олио рецепт",
+    "спагетти алё-олио ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "pasta-noodles"
+    }
+  ],
+  "key": "spagetti-ale-olio",
+  "name": "spagetti-ale-olio",
+  "img": null,
+  "title": "Спагетти алё-олио",
+  "description": "Спагетти алё-олио. Основные ингредиенты — спагетти, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 35,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Спагетти",
+      "count": 320,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для варки",
+      "count": 3000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чили",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое дополнительное",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Чеснок нарежьте тонкими пластинками, чили и петрушку порубите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В обоих количествах масла медленно прогрейте чеснок и чили 3 минуты без потемнения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пасту варите в указанной воде с 15 г соли на минуту меньше срока упаковки. Сохраните 200 мл отвара.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите пасту в соус, перемешивайте на слабом огне минуту, добавляя отвар для сочности. Оставшуюся соль добавляйте после пробы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте петрушку и подавайте немедленно.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Чеснок должен остаться светло-золотистым.",
+    "Соус и паста должны быть готовы примерно одновременно."
+  ]
+}

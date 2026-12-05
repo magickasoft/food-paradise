@@ -1,0 +1,140 @@
+{
+  "metaSeo": {
+    "title": "Вареники с грибами — пошаговый рецепт",
+    "description": "Вареники с грибами. Основные ингредиенты — мука, вода, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "вареники с грибами",
+      "вареники с грибами рецепт"
+    ],
+    "og:title": "Вареники с грибами",
+    "og:description": "Вареники с грибами. Основные ингредиенты — мука, вода, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/vareniki-s-gribami",
+    "twitterTitle": "Вареники с грибами",
+    "twitterDescription": "Вареники с грибами. Основные ингредиенты — мука, вода, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vareniki-s-gribami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vareniki-s-gribami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "вареники с грибами",
+    "вареники с грибами рецепт",
+    "вареники с грибами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "vareniki-s-gribami",
+  "name": "vareniki-s-gribami",
+  "img": null,
+  "title": "Вареники с грибами",
+  "description": "Вареники с грибами. Основные ингредиенты — мука, вода, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 90,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Шампиньоны",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Шумовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Из муки, воды, 20 мл масла и 5 г соли замесите тесто, выдержите 30 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Грибы и лук мелко нарежьте, обжарьте на остальном масле до сухости и остудите, посолите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тесто раскатайте до 2 мм и вырежьте круги 7 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Наполните грибами и крепко защипните.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите партиями 4 минуты после всплытия, переложите шумовкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Холодная сухая начинка не рвёт тесто.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

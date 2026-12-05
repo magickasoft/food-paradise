@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Итальянская сальса верде — пошаговый рецепт",
+    "description": "Итальянская сальса верде. Основные ингредиенты — петрушка, каперсы, анчоусы. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "итальянская сальса верде",
+      "итальянская сальса верде рецепт"
+    ],
+    "og:title": "Итальянская сальса верде",
+    "og:description": "Итальянская сальса верде. Основные ингредиенты — петрушка, каперсы, анчоусы. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/italyanskaya-salsa-verde",
+    "twitterTitle": "Итальянская сальса верде",
+    "twitterDescription": "Итальянская сальса верде. Основные ингредиенты — петрушка, каперсы, анчоусы. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/italyanskaya-salsa-verde",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/italyanskaya-salsa-verde",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "итальянская сальса верде",
+    "итальянская сальса верде рецепт",
+    "итальянская сальса верде ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "italyanskaya-salsa-verde",
+  "name": "italyanskaya-salsa-verde",
+  "img": null,
+  "title": "Итальянская сальса верде",
+  "description": "Итальянская сальса верде. Основные ингредиенты — петрушка, каперсы, анчоусы. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 35,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Петрушка",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Каперсы",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Анчоусы",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус винный",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Хлеб белый без корки",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Ступка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Хлеб смочите уксусом на 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Петрушку, каперсы, анчоусы и чеснок мелко порубите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте раскрошенный хлеб.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Постепенно вмешайте масло до густой текучей смеси.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите 15 минут и подавайте к отварному мясу.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Соль обычно не нужна.",
+    "Для более гладкой текстуры используйте ступку."
+  ]
+}

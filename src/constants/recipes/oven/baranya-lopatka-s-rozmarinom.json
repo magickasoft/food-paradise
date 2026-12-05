@@ -1,0 +1,148 @@
+{
+  "metaSeo": {
+    "title": "Баранья лопатка с розмарином — пошаговый рецепт",
+    "description": "Баранья лопатка с розмарином. Основные ингредиенты — лопатка баранья на кости, лук, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "баранья лопатка с розмарином",
+      "баранья лопатка с розмарином рецепт"
+    ],
+    "og:title": "Баранья лопатка с розмарином",
+    "og:description": "Баранья лопатка с розмарином. Основные ингредиенты — лопатка баранья на кости, лук, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/baranya-lopatka-s-rozmarinom",
+    "twitterTitle": "Баранья лопатка с розмарином",
+    "twitterDescription": "Баранья лопатка с розмарином. Основные ингредиенты — лопатка баранья на кости, лук, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/baranya-lopatka-s-rozmarinom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/baranya-lopatka-s-rozmarinom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "баранья лопатка с розмарином",
+    "баранья лопатка с розмарином рецепт",
+    "баранья лопатка с розмарином ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "oven"
+    }
+  ],
+  "key": "baranya-lopatka-s-rozmarinom",
+  "name": "baranya-lopatka-s-rozmarinom",
+  "img": null,
+  "title": "Баранья лопатка с розмарином",
+  "description": "Баранья лопатка с розмарином. Основные ингредиенты — лопатка баранья на кости, лук, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 25,
+  "time": 280,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Лопатка баранья на кости",
+      "count": 2500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Розмарин",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 450,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 28,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Глубокая форма",
+      "img": null
+    },
+    {
+      "name": "Фольга",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте масло, лимон, соль, перец, чеснок и розмарин.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Натрите мясо, уложите на крупно нарезанный лук.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте воду и плотно накройте фольгой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Запекайте при 155 °C 3,5 часа до лёгкого разделения волокон.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Раскройте, подрумяньте при 220 °C 15 минут и выдержите 20 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Во время томления поддерживайте жидкость на дне.",
+    "Перед запеканием полностью разогрейте духовку до указанной температуры."
+  ]
+}

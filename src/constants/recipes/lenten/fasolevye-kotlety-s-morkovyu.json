@@ -1,0 +1,142 @@
+{
+  "metaSeo": {
+    "title": "Фасолевые котлеты с морковью — пошаговый рецепт",
+    "description": "Фасолевые котлеты с морковью. Основные ингредиенты — фасоль белая варёная, морковь, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "фасолевые котлеты с морковью",
+      "фасолевые котлеты с морковью рецепт"
+    ],
+    "og:title": "Фасолевые котлеты с морковью",
+    "og:description": "Фасолевые котлеты с морковью. Основные ингредиенты — фасоль белая варёная, морковь, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/fasolevye-kotlety-s-morkovyu",
+    "twitterTitle": "Фасолевые котлеты с морковью",
+    "twitterDescription": "Фасолевые котлеты с морковью. Основные ингредиенты — фасоль белая варёная, морковь, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/fasolevye-kotlety-s-morkovyu",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/fasolevye-kotlety-s-morkovyu",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "фасолевые котлеты с морковью",
+    "фасолевые котлеты с морковью рецепт",
+    "фасолевые котлеты с морковью ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "fasolevye-kotlety-s-morkovyu",
+  "name": "fasolevye-kotlety-s-morkovyu",
+  "img": null,
+  "title": "Фасолевые котлеты с морковью",
+  "description": "Фасолевые котлеты с морковью. Основные ингредиенты — фасоль белая варёная, морковь, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 50,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Фасоль белая варёная",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука овсяная",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Паприка",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Толкушка",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук и тёртую морковь обжарьте на половине масла 8 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Фасоль отцедите и разомните.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините с овощами, мукой, чесноком, солью и паприкой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите 10 минут и сформуйте восемь котлет.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обжарьте в остальном масле по 4 минуты с обеих сторон.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Консервированную фасоль промойте и тщательно обсушите.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

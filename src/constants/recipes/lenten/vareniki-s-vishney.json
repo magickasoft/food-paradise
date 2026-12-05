@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Вареники с вишней — пошаговый рецепт",
+    "description": "Вареники с вишней. Основные ингредиенты — мука, вода, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "вареники с вишней",
+      "вареники с вишней рецепт"
+    ],
+    "og:title": "Вареники с вишней",
+    "og:description": "Вареники с вишней. Основные ингредиенты — мука, вода, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/vareniki-s-vishney",
+    "twitterTitle": "Вареники с вишней",
+    "twitterDescription": "Вареники с вишней. Основные ингредиенты — мука, вода, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vareniki-s-vishney",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vareniki-s-vishney",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "вареники с вишней",
+    "вареники с вишней рецепт",
+    "вареники с вишней ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "vareniki-s-vishney",
+  "name": "vareniki-s-vishney",
+  "img": null,
+  "title": "Вареники с вишней",
+  "description": "Вареники с вишней. Основные ингредиенты — мука, вода, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 85,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 240,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вишня без косточек",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал кукурузный",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Кастрюля",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Замесите тесто из муки, воды, масла и соли, выдержите 30 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вишню обсушите, сахар смешайте с крахмалом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Раскатайте тесто до 2 мм, вырежьте круги 8 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Положите ягоды и по чайной ложке сахарной смеси, плотно защипните.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите в слабо кипящей воде 3 минуты после всплытия.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Ягоды не смешивайте с сахаром заранее.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

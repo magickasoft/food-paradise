@@ -1,0 +1,148 @@
+{
+  "metaSeo": {
+    "title": "Салат с персиком и бурратой — пошаговый рецепт",
+    "description": "Салат с персиком и бурратой. Основные ингредиенты — персики, буррата, руккола. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "салат с персиком и бурратой",
+      "салат с персиком и бурратой рецепт"
+    ],
+    "og:title": "Салат с персиком и бурратой",
+    "og:description": "Салат с персиком и бурратой. Основные ингредиенты — персики, буррата, руккола. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/salat-s-persikom-i-burratoy",
+    "twitterTitle": "Салат с персиком и бурратой",
+    "twitterDescription": "Салат с персиком и бурратой. Основные ингредиенты — персики, буррата, руккола. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/salat-s-persikom-i-burratoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/salat-s-persikom-i-burratoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "салат с персиком и бурратой",
+    "салат с персиком и бурратой рецепт",
+    "салат с персиком и бурратой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "salat-s-persikom-i-burratoy",
+  "name": "salat-s-persikom-i-burratoy",
+  "img": null,
+  "title": "Салат с персиком и бурратой",
+  "description": "Салат с персиком и бурратой. Основные ингредиенты — персики, буррата, руккола. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 20,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Персики",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Буррата",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Руккола",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус бальзамический",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Базилик",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Блюдо",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Персики и томаты нарежьте дольками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Рукколу промойте и обсушите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте масло, уксус, соль и перец.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите овощи и фрукты с листьями, сверху разломите буррату.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Полейте соусом и добавьте базилик.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Буррату достаньте из холодильника за 10 минут.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

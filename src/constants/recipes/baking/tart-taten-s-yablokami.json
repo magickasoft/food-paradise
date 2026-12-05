@@ -1,0 +1,124 @@
+{
+  "metaSeo": {
+    "title": "Тарт татен с яблоками — пошаговый рецепт",
+    "description": "Тарт татен с яблоками. Основные ингредиенты — тесто слоёное, яблоки очищенные, сахар. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "тарт татен с яблоками",
+      "тарт татен с яблоками рецепт"
+    ],
+    "og:title": "Тарт татен с яблоками",
+    "og:description": "Тарт татен с яблоками. Основные ингредиенты — тесто слоёное, яблоки очищенные, сахар. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/tart-taten-s-yablokami",
+    "twitterTitle": "Тарт татен с яблоками",
+    "twitterDescription": "Тарт татен с яблоками. Основные ингредиенты — тесто слоёное, яблоки очищенные, сахар. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tart-taten-s-yablokami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tart-taten-s-yablokami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "тарт татен с яблоками",
+    "тарт татен с яблоками рецепт",
+    "тарт татен с яблоками ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "tart-taten-s-yablokami",
+  "name": "tart-taten-s-yablokami",
+  "img": null,
+  "title": "Тарт татен с яблоками",
+  "description": "Тарт татен с яблоками. Основные ингредиенты — тесто слоёное, яблоки очищенные, сахар. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 30,
+  "time": 95,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тесто слоёное",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яблоки очищенные",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Жаропрочная сковорода",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Блюдо",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Яблоки разрежьте четвертинками и сбрызните лимоном.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В жаропрочной сковороде 24 см расплавьте сахар до янтарного цвета, вмешайте масло.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Плотно уложите яблоки, готовьте 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Накройте кругом теста, подверните края и выпекайте при 190 °C 30–35 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите 10 минут и осторожно переверните на блюдо с бортиком.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Карамель обжигает, используйте прихватки.",
+    "Не ждите полного остывания перед переворотом."
+  ]
+}

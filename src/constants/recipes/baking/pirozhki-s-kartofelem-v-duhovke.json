@@ -1,0 +1,156 @@
+{
+  "metaSeo": {
+    "title": "Пирожки с картофелем в духовке — пошаговый рецепт",
+    "description": "Пирожки с картофелем в духовке. Основные ингредиенты — мука, молоко, дрожжи. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "пирожки с картофелем в духовке",
+      "пирожки с картофелем в духовке рецепт"
+    ],
+    "og:title": "Пирожки с картофелем в духовке",
+    "og:description": "Пирожки с картофелем в духовке. Основные ингредиенты — мука, молоко, дрожжи. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pirozhki-s-kartofelem-v-duhovke",
+    "twitterTitle": "Пирожки с картофелем в духовке",
+    "twitterDescription": "Пирожки с картофелем в духовке. Основные ингредиенты — мука, молоко, дрожжи. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pirozhki-s-kartofelem-v-duhovke",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pirozhki-s-kartofelem-v-duhovke",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "пирожки с картофелем в духовке",
+    "пирожки с картофелем в духовке рецепт",
+    "пирожки с картофелем в духовке ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "pirozhki-s-kartofelem-v-duhovke",
+  "name": "pirozhki-s-kartofelem-v-duhovke",
+  "img": null,
+  "title": "Пирожки с картофелем в духовке",
+  "description": "Пирожки с картофелем в духовке. Основные ингредиенты — мука, молоко, дрожжи. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 40,
+  "time": 180,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 550,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Дрожжи",
+      "count": 8,
+      "gauge": "г",
+      "img": null,
+      "note": "Быстродействующие сухие дрожжи."
+    },
+    {
+      "name": "Масло растительное",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 14,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Замесите муку, молоко, дрожжи, 30 мл масла, сахар и 6 г соли, оставьте на час.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель сварите и разомните со сливочным маслом, солью и луком, обжаренным на остальном масле.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Начинку остудите, заверните в 12 овалов теста.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Расстаивайте 30 минут, смажьте яйцом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 185 °C 25 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Пюре делайте без молока.",
+    "Пирожки укладывайте швом вниз."
+  ]
+}

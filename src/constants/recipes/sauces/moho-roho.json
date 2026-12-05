@@ -1,0 +1,132 @@
+{
+  "metaSeo": {
+    "title": "Мохо рохо — пошаговый рецепт",
+    "description": "Мохо рохо. Основные ингредиенты — перец красный печёный очищенный, чеснок, масло оливковое. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "мохо рохо",
+      "мохо рохо рецепт"
+    ],
+    "og:title": "Мохо рохо",
+    "og:description": "Мохо рохо. Основные ингредиенты — перец красный печёный очищенный, чеснок, масло оливковое. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/moho-roho",
+    "twitterTitle": "Мохо рохо",
+    "twitterDescription": "Мохо рохо. Основные ингредиенты — перец красный печёный очищенный, чеснок, масло оливковое. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/moho-roho",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/moho-roho",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "мохо рохо",
+    "мохо рохо рецепт",
+    "мохо рохо ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "moho-roho",
+  "name": "moho-roho",
+  "img": null,
+  "title": "Мохо рохо",
+  "description": "Мохо рохо. Основные ингредиенты — перец красный печёный очищенный, чеснок, масло оливковое. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Перец красный печёный очищенный",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 90,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус винный",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Зира",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Паприка",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Чеснок разотрите с солью и зирой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Перец обсушите и нарежьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пробейте перец с чесноком, паприкой и уксусом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Постепенно добавьте масло до однородной эмульсии.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите 15 минут перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Используйте перец без жидкости от запекания.",
+    "Подавайте к картофелю и рыбе."
+  ]
+}

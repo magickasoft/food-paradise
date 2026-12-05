@@ -1,0 +1,120 @@
+{
+  "metaSeo": {
+    "title": "Соус из голубого сыра — пошаговый рецепт",
+    "description": "Соус из голубого сыра. Основные ингредиенты — сыр с голубой плесенью, сметана, йогурт. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "соус из голубого сыра",
+      "соус из голубого сыра рецепт"
+    ],
+    "og:title": "Соус из голубого сыра",
+    "og:description": "Соус из голубого сыра. Основные ингредиенты — сыр с голубой плесенью, сметана, йогурт. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-iz-golubogo-syra",
+    "twitterTitle": "Соус из голубого сыра",
+    "twitterDescription": "Соус из голубого сыра. Основные ингредиенты — сыр с голубой плесенью, сметана, йогурт. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-iz-golubogo-syra",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-iz-golubogo-syra",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "соус из голубого сыра",
+    "соус из голубого сыра рецепт",
+    "соус из голубого сыра ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "sous-iz-golubogo-syra",
+  "name": "sous-iz-golubogo-syra",
+  "img": null,
+  "title": "Соус из голубого сыра",
+  "description": "Соус из голубого сыра. Основные ингредиенты — сыр с голубой плесенью, сметана, йогурт. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Сыр с голубой плесенью",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сметана",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Йогурт",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Вилка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Сыр раскрошите вилкой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Половину разотрите со сметаной.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте йогурт, лимон и перец.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте оставшиеся кусочки сыра.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите 15 минут, подавайте к овощам и крылышкам.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не превращайте весь сыр в пюре.",
+    "Соль обычно не требуется."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Песто россо с вялеными томатами — пошаговый рецепт",
+    "description": "Песто россо с вялеными томатами. Основные ингредиенты — томаты вяленые без масла, миндаль, пармезан. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "песто россо с вялеными томатами",
+      "песто россо с вялеными томатами рецепт"
+    ],
+    "og:title": "Песто россо с вялеными томатами",
+    "og:description": "Песто россо с вялеными томатами. Основные ингредиенты — томаты вяленые без масла, миндаль, пармезан. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pesto-rosso-s-vyalenymi-tomatami",
+    "twitterTitle": "Песто россо с вялеными томатами",
+    "twitterDescription": "Песто россо с вялеными томатами. Основные ингредиенты — томаты вяленые без масла, миндаль, пармезан. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pesto-rosso-s-vyalenymi-tomatami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pesto-rosso-s-vyalenymi-tomatami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "песто россо с вялеными томатами",
+    "песто россо с вялеными томатами рецепт",
+    "песто россо с вялеными томатами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "pesto-rosso-s-vyalenymi-tomatami",
+  "name": "pesto-rosso-s-vyalenymi-tomatami",
+  "img": null,
+  "title": "Песто россо с вялеными томатами",
+  "description": "Песто россо с вялеными томатами. Основные ингредиенты — томаты вяленые без масла, миндаль, пармезан. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 20,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Томаты вяленые без масла",
+      "count": 160,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Миндаль",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 110,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Базилик",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Сухие томаты замочите в горячей воде на 10 минут и отожмите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Миндаль подсушите и остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Измельчите томаты, орехи, базилик и чеснок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте масло и лимон, пробейте коротко.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте сыр и охладите до подачи.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Солёные томаты предварительно попробуйте.",
+    "При необходимости разбавьте ложкой воды от замачивания."
+  ]
+}

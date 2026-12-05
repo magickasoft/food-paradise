@@ -1,0 +1,138 @@
+{
+  "metaSeo": {
+    "title": "Булгур с томатами и брынзой — пошаговый рецепт",
+    "description": "Булгур с томатами и брынзой. Основные ингредиенты — булгур, вода, томаты. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "булгур с томатами и брынзой",
+      "булгур с томатами и брынзой рецепт"
+    ],
+    "og:title": "Булгур с томатами и брынзой",
+    "og:description": "Булгур с томатами и брынзой. Основные ингредиенты — булгур, вода, томаты. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/bulgur-s-tomatami-i-brynzoy",
+    "twitterTitle": "Булгур с томатами и брынзой",
+    "twitterDescription": "Булгур с томатами и брынзой. Основные ингредиенты — булгур, вода, томаты. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/bulgur-s-tomatami-i-brynzoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/bulgur-s-tomatami-i-brynzoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "булгур с томатами и брынзой",
+    "булгур с томатами и брынзой рецепт",
+    "булгур с томатами и брынзой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "bulgur-s-tomatami-i-brynzoy",
+  "name": "bulgur-s-tomatami-i-brynzoy",
+  "img": null,
+  "title": "Булгур с томатами и брынзой",
+  "description": "Булгур с томатами и брынзой. Основные ингредиенты — булгур, вода, томаты. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Булгур",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Томаты",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Брынза",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Базилик",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Булгур залейте водой с 4 г соли и варите под крышкой 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Параллельно нарежьте томаты и чеснок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В масле прогрейте чеснок и томаты 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините с булгуром и оставшейся солью после пробы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте брынзу и базилик перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Брынза даёт дополнительную соль.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

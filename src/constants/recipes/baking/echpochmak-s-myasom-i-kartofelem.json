@@ -1,0 +1,166 @@
+{
+  "metaSeo": {
+    "title": "Эчпочмак с мясом и картофелем — пошаговый рецепт",
+    "description": "Эчпочмак с мясом и картофелем. Основные ингредиенты — мука, молоко, дрожжи. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "эчпочмак с мясом и картофелем",
+      "эчпочмак с мясом и картофелем рецепт"
+    ],
+    "og:title": "Эчпочмак с мясом и картофелем",
+    "og:description": "Эчпочмак с мясом и картофелем. Основные ингредиенты — мука, молоко, дрожжи. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/echpochmak-s-myasom-i-kartofelem",
+    "twitterTitle": "Эчпочмак с мясом и картофелем",
+    "twitterDescription": "Эчпочмак с мясом и картофелем. Основные ингредиенты — мука, молоко, дрожжи. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/echpochmak-s-myasom-i-kartofelem",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/echpochmak-s-myasom-i-kartofelem",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "эчпочмак с мясом и картофелем",
+    "эчпочмак с мясом и картофелем рецепт",
+    "эчпочмак с мясом и картофелем ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "echpochmak-s-myasom-i-kartofelem",
+  "name": "echpochmak-s-myasom-i-kartofelem",
+  "img": null,
+  "title": "Эчпочмак с мясом и картофелем",
+  "description": "Эчпочмак с мясом и картофелем. Основные ингредиенты — мука, молоко, дрожжи. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 40,
+  "time": 180,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 550,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 280,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Дрожжи",
+      "count": 8,
+      "gauge": "г",
+      "img": null,
+      "note": "Быстродействующие сухие дрожжи."
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Говядина",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Бульон несолёный",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Из муки, молока, дрожжей, масла, сахара и 6 г соли замесите тесто, оставьте на час.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Мясо, картофель и лук нарежьте кубиками 6 мм, посолите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разделите тесто на 12 кругов, наполните, защипните треугольником с отверстием сверху.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смажьте яйцом, выпекайте при 180 °C 35 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте в отверстия бульон, допекайте 15–20 минут до мягкости мяса.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Начинку используйте сырой.",
+    "Бульон сохраняет сочность."
+  ]
+}

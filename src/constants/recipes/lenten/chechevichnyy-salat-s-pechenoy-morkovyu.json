@@ -1,0 +1,148 @@
+{
+  "metaSeo": {
+    "title": "Чечевичный салат с печёной морковью — пошаговый рецепт",
+    "description": "Чечевичный салат с печёной морковью. Основные ингредиенты — чечевица зелёная, вода, морковь. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "чечевичный салат с печёной морковью",
+      "чечевичный салат с печёной морковью рецепт"
+    ],
+    "og:title": "Чечевичный салат с печёной морковью",
+    "og:description": "Чечевичный салат с печёной морковью. Основные ингредиенты — чечевица зелёная, вода, морковь. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/chechevichnyy-salat-s-pechenoy-morkovyu",
+    "twitterTitle": "Чечевичный салат с печёной морковью",
+    "twitterDescription": "Чечевичный салат с печёной морковью. Основные ингредиенты — чечевица зелёная, вода, морковь. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/chechevichnyy-salat-s-pechenoy-morkovyu",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/chechevichnyy-salat-s-pechenoy-morkovyu",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "чечевичный салат с печёной морковью",
+    "чечевичный салат с печёной морковью рецепт",
+    "чечевичный салат с печёной морковью ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "chechevichnyy-salat-s-pechenoy-morkovyu",
+  "name": "chechevichnyy-salat-s-pechenoy-morkovyu",
+  "img": null,
+  "title": "Чечевичный салат с печёной морковью",
+  "description": "Чечевичный салат с печёной морковью. Основные ингредиенты — чечевица зелёная, вода, морковь. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 65,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Чечевица зелёная",
+      "count": 220,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 800,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Руккола",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сок лимона",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сироп кленовый",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Чечевицу варите 25 минут и отцедите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Морковь дольками смажьте 20 мл масла и 4 г соли, запеките при 200 °C 25 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставшееся масло смешайте с лимоном, горчицей, сиропом и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините тёплую чечевицу с морковью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "На рукколу выложите смесь и полейте заправкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не кладите на листья обжигающе горячие овощи.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

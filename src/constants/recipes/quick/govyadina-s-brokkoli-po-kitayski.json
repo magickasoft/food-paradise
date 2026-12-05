@@ -1,0 +1,154 @@
+{
+  "metaSeo": {
+    "title": "Говядина с брокколи по-китайски — пошаговый рецепт",
+    "description": "Говядина с брокколи по-китайски. Основные ингредиенты — вырезка говяжья, брокколи, соевый соус. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "говядина с брокколи по-китайски",
+      "говядина с брокколи по-китайски рецепт"
+    ],
+    "og:title": "Говядина с брокколи по-китайски",
+    "og:description": "Говядина с брокколи по-китайски. Основные ингредиенты — вырезка говяжья, брокколи, соевый соус. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/govyadina-s-brokkoli-po-kitayski",
+    "twitterTitle": "Говядина с брокколи по-китайски",
+    "twitterDescription": "Говядина с брокколи по-китайски. Основные ингредиенты — вырезка говяжья, брокколи, соевый соус. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/govyadina-s-brokkoli-po-kitayski",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/govyadina-s-brokkoli-po-kitayski",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "говядина с брокколи по-китайски",
+    "говядина с брокколи по-китайски рецепт",
+    "говядина с брокколи по-китайски ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "govyadina-s-brokkoli-po-kitayski",
+  "name": "govyadina-s-brokkoli-po-kitayski",
+  "img": null,
+  "title": "Говядина с брокколи по-китайски",
+  "description": "Говядина с брокколи по-китайски. Основные ингредиенты — вырезка говяжья, брокколи, соевый соус. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Вырезка говяжья",
+      "count": 550,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Брокколи",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Устричный соус",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Вок",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Мясо нарежьте поперёк волокон, брокколи разделите мелко.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте соусы, сахар, воду и крахмал.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Мясо быстро обжарьте в половине масла 3 минуты, выньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "На остальном масле готовьте брокколи 4 минуты, добавьте имбирь и чеснок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте соус, верните мясо и прогрейте 2 минуты.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не используйте жёсткий отруб для быстрой жарки.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

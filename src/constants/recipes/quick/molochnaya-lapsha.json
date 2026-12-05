@@ -1,0 +1,126 @@
+{
+  "metaSeo": {
+    "title": "Молочная лапша — пошаговый рецепт",
+    "description": "Молочная лапша. Основные ингредиенты — лапша тонкая, молоко, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "молочная лапша",
+      "молочная лапша рецепт"
+    ],
+    "og:title": "Молочная лапша",
+    "og:description": "Молочная лапша. Основные ингредиенты — лапша тонкая, молоко, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/molochnaya-lapsha",
+    "twitterTitle": "Молочная лапша",
+    "twitterDescription": "Молочная лапша. Основные ингредиенты — лапша тонкая, молоко, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/molochnaya-lapsha",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/molochnaya-lapsha",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "молочная лапша",
+    "молочная лапша рецепт",
+    "молочная лапша ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "molochnaya-lapsha",
+  "name": "molochnaya-lapsha",
+  "img": null,
+  "title": "Молочная лапша",
+  "description": "Молочная лапша. Основные ингредиенты — лапша тонкая, молоко, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 20,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Лапша тонкая",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 1000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Молоко и воду соедините в кастрюле.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Доведите до слабого кипения с солью и сахаром.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Всыпьте лапшу, перемешайте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите по упаковке, обычно 5–7 минут, часто мешая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте масло и разлейте сразу.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Лапша продолжает впитывать жидкость после варки.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

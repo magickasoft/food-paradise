@@ -1,0 +1,124 @@
+{
+  "metaSeo": {
+    "title": "Солёная карамель — пошаговый рецепт",
+    "description": "Солёная карамель. Основные ингредиенты — сахар, вода, сливки 33%. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "солёная карамель",
+      "солёная карамель рецепт"
+    ],
+    "og:title": "Солёная карамель",
+    "og:description": "Солёная карамель. Основные ингредиенты — сахар, вода, сливки 33%. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/solenaya-karamel",
+    "twitterTitle": "Солёная карамель",
+    "twitterDescription": "Солёная карамель. Основные ингредиенты — сахар, вода, сливки 33%. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/solenaya-karamel",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/solenaya-karamel",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "солёная карамель",
+    "солёная карамель рецепт",
+    "солёная карамель ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "solenaya-karamel",
+  "name": "solenaya-karamel",
+  "img": null,
+  "title": "Солёная карамель",
+  "description": "Солёная карамель. Основные ингредиенты — сахар, вода, сливки 33%. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 1,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Сахар",
+      "count": 220,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сливки 33%",
+      "count": 200,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль морская",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Высокий сотейник",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Банка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Сахар с водой доведите до кипения без размешивания.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Уварите до янтарного цвета, отдельно нагрейте сливки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимите карамель с огня и осторожно влейте сливки порциями.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Верните на слабый огонь на минуту, вмешайте масло и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Остудите до тёплого и перелейте в банку.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "При добавлении сливок масса сильно пенится.",
+    "Холодный соус густеет."
+  ]
+}

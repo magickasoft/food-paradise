@@ -1,0 +1,154 @@
+{
+  "metaSeo": {
+    "title": "Долма с рисом и изюмом — пошаговый рецепт",
+    "description": "Долма с рисом и изюмом. Основные ингредиенты — листья виноградные солёные, рис, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "долма с рисом и изюмом",
+      "долма с рисом и изюмом рецепт"
+    ],
+    "og:title": "Долма с рисом и изюмом",
+    "og:description": "Долма с рисом и изюмом. Основные ингредиенты — листья виноградные солёные, рис, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/dolma-s-risom-i-izyumom",
+    "twitterTitle": "Долма с рисом и изюмом",
+    "twitterDescription": "Долма с рисом и изюмом. Основные ингредиенты — листья виноградные солёные, рис, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/dolma-s-risom-i-izyumom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/dolma-s-risom-i-izyumom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "долма с рисом и изюмом",
+    "долма с рисом и изюмом рецепт",
+    "долма с рисом и изюмом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "dolma-s-risom-i-izyumom",
+  "name": "dolma-s-risom-i-izyumom",
+  "img": null,
+  "title": "Долма с рисом и изюмом",
+  "description": "Долма с рисом и изюмом. Основные ингредиенты — листья виноградные солёные, рис, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 115,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Листья виноградные солёные",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Рис",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Изюм",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Орехи кедровые",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 70,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 700,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Мята",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Тарелка-груз",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Листья промойте и вымочите 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук томите в половине масла, добавьте рис, изюм, орехи, мяту и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Заверните небольшие порции в листья, уложите плотно швом вниз.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте водой с лимоном и остатком масла, прижмите тарелкой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тушите 45–50 минут, выдержите 15 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Учитывайте остаточную соль в листьях.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

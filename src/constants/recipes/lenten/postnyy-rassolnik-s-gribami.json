@@ -1,0 +1,150 @@
+{
+  "metaSeo": {
+    "title": "Постный рассольник с грибами — пошаговый рецепт",
+    "description": "Постный рассольник с грибами. Основные ингредиенты — перловка, шампиньоны, картофель. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "постный рассольник с грибами",
+      "постный рассольник с грибами рецепт"
+    ],
+    "og:title": "Постный рассольник с грибами",
+    "og:description": "Постный рассольник с грибами. Основные ингредиенты — перловка, шампиньоны, картофель. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/postnyy-rassolnik-s-gribami",
+    "twitterTitle": "Постный рассольник с грибами",
+    "twitterDescription": "Постный рассольник с грибами. Основные ингредиенты — перловка, шампиньоны, картофель. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/postnyy-rassolnik-s-gribami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/postnyy-rassolnik-s-gribami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "постный рассольник с грибами",
+    "постный рассольник с грибами рецепт",
+    "постный рассольник с грибами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "postnyy-rassolnik-s-gribami",
+  "name": "postnyy-rassolnik-s-gribami",
+  "img": null,
+  "title": "Постный рассольник с грибами",
+  "description": "Постный рассольник с грибами. Основные ингредиенты — перловка, шампиньоны, картофель. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 95,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Перловка",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Шампиньоны",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Огурцы солёные",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Рассол",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 2300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Перловку варите в воде 40 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте картофель кубиками на 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Грибы, лук и морковь обжарьте в масле 12 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Огурцы припустите с половником бульона 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините всё, влейте рассол, посолите после пробы и варите 7 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Рассол вводите после готовности картофеля.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

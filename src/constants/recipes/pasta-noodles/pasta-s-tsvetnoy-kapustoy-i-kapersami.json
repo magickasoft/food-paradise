@@ -1,0 +1,158 @@
+{
+  "metaSeo": {
+    "title": "Паста с цветной капустой и каперсами — пошаговый рецепт",
+    "description": "Паста с цветной капустой и каперсами. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "паста с цветной капустой и каперсами",
+      "паста с цветной капустой и каперсами рецепт"
+    ],
+    "og:title": "Паста с цветной капустой и каперсами",
+    "og:description": "Паста с цветной капустой и каперсами. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pasta-s-tsvetnoy-kapustoy-i-kapersami",
+    "twitterTitle": "Паста с цветной капустой и каперсами",
+    "twitterDescription": "Паста с цветной капустой и каперсами. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pasta-s-tsvetnoy-kapustoy-i-kapersami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pasta-s-tsvetnoy-kapustoy-i-kapersami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "паста с цветной капустой и каперсами",
+    "паста с цветной капустой и каперсами рецепт",
+    "паста с цветной капустой и каперсами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "pasta-noodles"
+    }
+  ],
+  "key": "pasta-s-tsvetnoy-kapustoy-i-kapersami",
+  "name": "pasta-s-tsvetnoy-kapustoy-i-kapersami",
+  "img": null,
+  "title": "Паста с цветной капустой и каперсами",
+  "description": "Паста с цветной капустой и каперсами. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Ригатони",
+      "count": 320,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для варки",
+      "count": 3000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Капуста цветная",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Каперсы",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Изюм",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Орехи кедровые",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Капусту разделите на небольшие соцветия, изюм промойте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В масле подрумяньте капусту 7 минут, добавьте чеснок, изюм и 120 мл воды, тушите 7 минут, затем вмешайте каперсы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пасту варите в указанной воде с 15 г соли на минуту меньше срока упаковки. Сохраните 200 мл отвара.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите пасту в соус, перемешивайте на слабом огне минуту, добавляя отвар для сочности. Оставшуюся соль добавляйте после пробы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте орехи и петрушку.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Капусте нужны и подпалины, и мягкая середина.",
+    "Соус и паста должны быть готовы примерно одновременно."
+  ]
+}

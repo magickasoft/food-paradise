@@ -1,0 +1,114 @@
+{
+  "metaSeo": {
+    "title": "Соус унаги — пошаговый рецепт",
+    "description": "Соус унаги. Основные ингредиенты — соевый соус, мирин, сахар. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "соус унаги",
+      "соус унаги рецепт"
+    ],
+    "og:title": "Соус унаги",
+    "og:description": "Соус унаги. Основные ингредиенты — соевый соус, мирин, сахар. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-unagi",
+    "twitterTitle": "Соус унаги",
+    "twitterDescription": "Соус унаги. Основные ингредиенты — соевый соус, мирин, сахар. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-unagi",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-unagi",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "соус унаги",
+    "соус унаги рецепт",
+    "соус унаги ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "sous-unagi",
+  "name": "sous-unagi",
+  "img": null,
+  "title": "Соус унаги",
+  "description": "Соус унаги. Основные ингредиенты — соевый соус, мирин, сахар. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 35,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Соевый соус",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Мирин",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 80,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Все компоненты соедините в сотейнике.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Доведите до слабого кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Уваривайте 15–20 минут до лёгкой сиропности.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимите и полностью остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Проверьте густоту, используйте тонким слоем для глазури.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Угорь в состав соуса не обязателен.",
+    "Не уваривайте до карамели."
+  ]
+}

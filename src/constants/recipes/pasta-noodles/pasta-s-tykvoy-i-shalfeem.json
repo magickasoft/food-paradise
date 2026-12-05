@@ -1,0 +1,152 @@
+{
+  "metaSeo": {
+    "title": "Паста с тыквой и шалфеем — пошаговый рецепт",
+    "description": "Паста с тыквой и шалфеем. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "паста с тыквой и шалфеем",
+      "паста с тыквой и шалфеем рецепт"
+    ],
+    "og:title": "Паста с тыквой и шалфеем",
+    "og:description": "Паста с тыквой и шалфеем. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pasta-s-tykvoy-i-shalfeem",
+    "twitterTitle": "Паста с тыквой и шалфеем",
+    "twitterDescription": "Паста с тыквой и шалфеем. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pasta-s-tykvoy-i-shalfeem",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pasta-s-tykvoy-i-shalfeem",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "паста с тыквой и шалфеем",
+    "паста с тыквой и шалфеем рецепт",
+    "паста с тыквой и шалфеем ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "pasta-noodles"
+    }
+  ],
+  "key": "pasta-s-tykvoy-i-shalfeem",
+  "name": "pasta-s-tykvoy-i-shalfeem",
+  "img": null,
+  "title": "Паста с тыквой и шалфеем",
+  "description": "Паста с тыквой и шалфеем. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Ригатони",
+      "count": 320,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для варки",
+      "count": 3000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Тыква очищенная",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Шалфей",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для тыквы",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Тыкву нарежьте кубиками 1,5 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "На оливковом масле томите тыкву 5 минут, влейте воду и готовьте 12 минут. В отдельной посуде прогрейте сливочное масло с шалфеем.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пасту варите в указанной воде с 15 г соли на минуту меньше срока упаковки. Сохраните 200 мл отвара.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите пасту в соус, перемешивайте на слабом огне минуту, добавляя отвар для сочности. Оставшуюся соль добавляйте после пробы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разомните половину тыквы, добавьте шалфейное масло и сыр.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Сливочное масло должно пахнуть орехами, но не гореть.",
+    "Соус и паста должны быть готовы примерно одновременно."
+  ]
+}

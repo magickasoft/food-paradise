@@ -1,0 +1,126 @@
+{
+  "metaSeo": {
+    "title": "Сливочно-горчичный соус — пошаговый рецепт",
+    "description": "Сливочно-горчичный соус. Основные ингредиенты — сливки 20%, бульон куриный несолёный, горчица зернистая. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "сливочно-горчичный соус",
+      "сливочно-горчичный соус рецепт"
+    ],
+    "og:title": "Сливочно-горчичный соус",
+    "og:description": "Сливочно-горчичный соус. Основные ингредиенты — сливки 20%, бульон куриный несолёный, горчица зернистая. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/slivochno-gorchichnyy-sous",
+    "twitterTitle": "Сливочно-горчичный соус",
+    "twitterDescription": "Сливочно-горчичный соус. Основные ингредиенты — сливки 20%, бульон куриный несолёный, горчица зернистая. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/slivochno-gorchichnyy-sous",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/slivochno-gorchichnyy-sous",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сливочно-горчичный соус",
+    "сливочно-горчичный соус рецепт",
+    "сливочно-горчичный соус ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "slivochno-gorchichnyy-sous",
+  "name": "slivochno-gorchichnyy-sous",
+  "img": null,
+  "title": "Сливочно-горчичный соус",
+  "description": "Сливочно-горчичный соус. Основные ингредиенты — сливки 20%, бульон куриный несолёный, горчица зернистая. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Сливки 20%",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Бульон куриный несолёный",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Горчица зернистая",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горчица дижонская",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Бульон уварите наполовину.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте сливки и прогревайте 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте обе горчицы и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимите с нагрева и добавьте холодное масло кусочками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Размешайте до блеска и подавайте к птице.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "После масла не кипятите.",
+    "Остроту горчицы оценивайте до добавления."
+  ]
+}

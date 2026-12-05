@@ -1,0 +1,153 @@
+{
+  "metaSeo": {
+    "title": "Хачапури по-имеретински — пошаговый рецепт",
+    "description": "Хачапури по-имеретински. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "хачапури по-имеретински",
+      "хачапури по-имеретински рецепт"
+    ],
+    "og:title": "Хачапури по-имеретински",
+    "og:description": "Хачапури по-имеретински. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/hachapuri-po-imeretinski",
+    "twitterTitle": "Хачапури по-имеретински",
+    "twitterDescription": "Хачапури по-имеретински. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/hachapuri-po-imeretinski",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/hachapuri-po-imeretinski",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "хачапури по-имеретински",
+    "хачапури по-имеретински рецепт",
+    "хачапури по-имеретински ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "hachapuri-po-imeretinski",
+  "name": "hachapuri-po-imeretinski",
+  "img": null,
+  "title": "Хачапури по-имеретински",
+  "description": "Хачапури по-имеретински. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 35,
+  "time": 150,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 260,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Дрожжи сухие",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сыр имеретинский",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Замесите муку, воду, дрожжи, сахар, растительное масло и соль, оставьте на час.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сыр натрите и смешайте с яйцом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разделите тесто на три части, заверните в каждую треть сыра.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Осторожно расплющите до 1 см, сделайте маленькое отверстие.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 230 °C 12–15 минут и смажьте сливочным маслом.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Солёный сыр предварительно попробуйте.",
+    "Защип должен быть крепким."
+  ]
+}

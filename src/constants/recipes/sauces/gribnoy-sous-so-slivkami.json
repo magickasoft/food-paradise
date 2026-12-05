@@ -1,0 +1,138 @@
+{
+  "metaSeo": {
+    "title": "Грибной соус со сливками — пошаговый рецепт",
+    "description": "Грибной соус со сливками. Основные ингредиенты — шампиньоны, лук, сливки 20%. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "грибной соус со сливками",
+      "грибной соус со сливками рецепт"
+    ],
+    "og:title": "Грибной соус со сливками",
+    "og:description": "Грибной соус со сливками. Основные ингредиенты — шампиньоны, лук, сливки 20%. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/gribnoy-sous-so-slivkami",
+    "twitterTitle": "Грибной соус со сливками",
+    "twitterDescription": "Грибной соус со сливками. Основные ингредиенты — шампиньоны, лук, сливки 20%. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/gribnoy-sous-so-slivkami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/gribnoy-sous-so-slivkami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "грибной соус со сливками",
+    "грибной соус со сливками рецепт",
+    "грибной соус со сливками ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "gribnoy-sous-so-slivkami",
+  "name": "gribnoy-sous-so-slivkami",
+  "img": null,
+  "title": "Грибной соус со сливками",
+  "description": "Грибной соус со сливками. Основные ингредиенты — шампиньоны, лук, сливки 20%. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Шампиньоны",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 20%",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук мелко нарежьте и томите на масле 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте грибы, жарьте 8 минут до испарения сока.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посыпьте мукой и перемешайте минуту.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте воду и сливки, варите 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посолите, поперчите, при желании измельчите половину соуса.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Грибам нужно пространство для подрумянивания.",
+    "Сливки вливайте после выпаривания влаги."
+  ]
+}

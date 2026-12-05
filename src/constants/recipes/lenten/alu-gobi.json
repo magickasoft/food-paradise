@@ -1,0 +1,158 @@
+{
+  "metaSeo": {
+    "title": "Алу гоби — пошаговый рецепт",
+    "description": "Алу гоби. Основные ингредиенты — картофель, капуста цветная, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "алу гоби",
+      "алу гоби рецепт"
+    ],
+    "og:title": "Алу гоби",
+    "og:description": "Алу гоби. Основные ингредиенты — картофель, капуста цветная, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/alu-gobi",
+    "twitterTitle": "Алу гоби",
+    "twitterDescription": "Алу гоби. Основные ингредиенты — картофель, капуста цветная, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/alu-gobi",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/alu-gobi",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "алу гоби",
+    "алу гоби рецепт",
+    "алу гоби ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "alu-gobi",
+  "name": "alu-gobi",
+  "img": null,
+  "title": "Алу гоби",
+  "description": "Алу гоби. Основные ингредиенты — картофель, капуста цветная, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 55,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Картофель",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Капуста цветная",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Куркума",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Зира",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Гарам масала",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник с крышкой",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель нарежьте кубиками 2 см, капусту разделите мелко.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук обжарьте в масле 6 минут, добавьте имбирь, чеснок и специи.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Положите томаты, готовьте 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте картофель, воду и соль, тушите 12 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте капусту и готовьте под крышкой ещё 12–15 минут до мягкости.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не перемешивайте слишком часто, чтобы капуста сохранила форму.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

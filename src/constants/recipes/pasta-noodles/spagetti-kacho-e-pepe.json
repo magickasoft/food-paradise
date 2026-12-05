@@ -1,0 +1,134 @@
+{
+  "metaSeo": {
+    "title": "Спагетти качо-э-пепе — пошаговый рецепт",
+    "description": "Спагетти качо-э-пепе. Основные ингредиенты — спагетти, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "спагетти качо-э-пепе",
+      "спагетти качо-э-пепе рецепт"
+    ],
+    "og:title": "Спагетти качо-э-пепе",
+    "og:description": "Спагетти качо-э-пепе. Основные ингредиенты — спагетти, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/spagetti-kacho-e-pepe",
+    "twitterTitle": "Спагетти качо-э-пепе",
+    "twitterDescription": "Спагетти качо-э-пепе. Основные ингредиенты — спагетти, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/spagetti-kacho-e-pepe",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/spagetti-kacho-e-pepe",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "спагетти качо-э-пепе",
+    "спагетти качо-э-пепе рецепт",
+    "спагетти качо-э-пепе ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "pasta-noodles"
+    }
+  ],
+  "key": "spagetti-kacho-e-pepe",
+  "name": "spagetti-kacho-e-pepe",
+  "img": null,
+  "title": "Спагетти качо-э-пепе",
+  "description": "Спагетти качо-э-пепе. Основные ингредиенты — спагетти, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 35,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Спагетти",
+      "count": 320,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для варки",
+      "count": 3000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Пекорино",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец чёрный",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Сыр очень мелко натрите, перец крупно растолките.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Перец прогрейте в масле 30 секунд, влейте 100 мл горячей воды.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пасту варите в указанной воде с 15 г соли на минуту меньше срока упаковки. Сохраните 200 мл отвара.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите пасту в соус, перемешивайте на слабом огне минуту, добавляя отвар для сочности. Оставшуюся соль добавляйте после пробы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимите с огня, через 30 секунд вмешайте сыр с несколькими ложками отвара до крема.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "На прямом огне сыр сбивается в комки.",
+    "Соус и паста должны быть готовы примерно одновременно."
+  ]
+}

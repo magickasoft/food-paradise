@@ -1,0 +1,143 @@
+{
+  "metaSeo": {
+    "title": "Сэндвич «Монте-Кристо» — пошаговый рецепт",
+    "description": "Сэндвич «Монте-Кристо». Основные ингредиенты — хлеб тостовый, ветчина, сыр твёрдый. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "сэндвич «монте-кристо»",
+      "сэндвич «монте-кристо» рецепт"
+    ],
+    "og:title": "Сэндвич «Монте-Кристо»",
+    "og:description": "Сэндвич «Монте-Кристо». Основные ингредиенты — хлеб тостовый, ветчина, сыр твёрдый. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sendvich-monte-kristo",
+    "twitterTitle": "Сэндвич «Монте-Кристо»",
+    "twitterDescription": "Сэндвич «Монте-Кристо». Основные ингредиенты — хлеб тостовый, ветчина, сыр твёрдый. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sendvich-monte-kristo",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sendvich-monte-kristo",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сэндвич «монте-кристо»",
+    "сэндвич «монте-кристо» рецепт",
+    "сэндвич «монте-кристо» ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "sendvich-monte-kristo",
+  "name": "sendvich-monte-kristo",
+  "img": null,
+  "title": "Сэндвич «Монте-Кристо»",
+  "description": "Сэндвич «Монте-Кристо». Основные ингредиенты — хлеб тостовый, ветчина, сыр твёрдый. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Хлеб тостовый",
+      "count": 320,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Ветчина",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сыр твёрдый",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Молоко",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Соберите четыре сэндвича с горчицей, ветчиной и сыром.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Яйца взбейте с молоком и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Быстро окуните каждый сэндвич с обеих сторон.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обжаривайте на масле по 3 минуты на умеренном огне.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Накройте на минуту для расплавления сыра и подавайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не вымачивайте хлеб до распада.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

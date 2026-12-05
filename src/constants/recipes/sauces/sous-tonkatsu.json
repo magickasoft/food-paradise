@@ -1,0 +1,126 @@
+{
+  "metaSeo": {
+    "title": "Соус тонкацу — пошаговый рецепт",
+    "description": "Соус тонкацу. Основные ингредиенты — кетчуп, вустерширский соус, соевый соус. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "соус тонкацу",
+      "соус тонкацу рецепт"
+    ],
+    "og:title": "Соус тонкацу",
+    "og:description": "Соус тонкацу. Основные ингредиенты — кетчуп, вустерширский соус, соевый соус. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-tonkatsu",
+    "twitterTitle": "Соус тонкацу",
+    "twitterDescription": "Соус тонкацу. Основные ингредиенты — кетчуп, вустерширский соус, соевый соус. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-tonkatsu",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-tonkatsu",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "соус тонкацу",
+    "соус тонкацу рецепт",
+    "соус тонкацу ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "sous-tonkatsu",
+  "name": "sous-tonkatsu",
+  "img": null,
+  "title": "Соус тонкацу",
+  "description": "Соус тонкацу. Основные ингредиенты — кетчуп, вустерширский соус, соевый соус. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 20,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Кетчуп",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вустерширский соус",
+      "count": 70,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пюре яблочное",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Яблочное пюре разотрите до гладкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте кетчуп и вустерширский соус.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте сахар, соевый соус и пюре.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте 3 минуты, помешивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте горчицу и остудите перед подачей к шницелю.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Соус должен быть густым и кисло-сладким.",
+    "Солить дополнительно не нужно."
+  ]
+}

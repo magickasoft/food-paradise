@@ -1,0 +1,124 @@
+{
+  "metaSeo": {
+    "title": "Айоли с печёным чесноком — пошаговый рецепт",
+    "description": "Айоли с печёным чесноком. Основные ингредиенты — чеснок целая головка, масло оливковое, майонез на пастеризованных яйцах. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "айоли с печёным чесноком",
+      "айоли с печёным чесноком рецепт"
+    ],
+    "og:title": "Айоли с печёным чесноком",
+    "og:description": "Айоли с печёным чесноком. Основные ингредиенты — чеснок целая головка, масло оливковое, майонез на пастеризованных яйцах. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/ayoli-s-pechenym-chesnokom",
+    "twitterTitle": "Айоли с печёным чесноком",
+    "twitterDescription": "Айоли с печёным чесноком. Основные ингредиенты — чеснок целая головка, масло оливковое, майонез на пастеризованных яйцах. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ayoli-s-pechenym-chesnokom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ayoli-s-pechenym-chesnokom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "айоли с печёным чесноком",
+    "айоли с печёным чесноком рецепт",
+    "айоли с печёным чесноком ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "ayoli-s-pechenym-chesnokom",
+  "name": "ayoli-s-pechenym-chesnokom",
+  "img": null,
+  "title": "Айоли с печёным чесноком",
+  "description": "Айоли с печёным чесноком. Основные ингредиенты — чеснок целая головка, масло оливковое, майонез на пастеризованных яйцах. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 65,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Чеснок целая головка",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Майонез на пастеризованных яйцах",
+      "count": 220,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Фольга",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Чеснок смажьте 10 мл масла и заверните в фольгу.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Запекайте при 180 °C 40 минут, остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдавите мякоть, разотрите в пюре.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте майонез, остаток масла, лимон и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите 10 минут перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Печёный чеснок должен быть мягким.",
+    "Храните соус в холодильнике до двух суток."
+  ]
+}

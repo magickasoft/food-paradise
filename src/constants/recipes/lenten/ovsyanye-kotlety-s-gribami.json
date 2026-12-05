@@ -1,0 +1,138 @@
+{
+  "metaSeo": {
+    "title": "Овсяные котлеты с грибами — пошаговый рецепт",
+    "description": "Овсяные котлеты с грибами. Основные ингредиенты — хлопья овсяные, вода кипяток, шампиньоны. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "овсяные котлеты с грибами",
+      "овсяные котлеты с грибами рецепт"
+    ],
+    "og:title": "Овсяные котлеты с грибами",
+    "og:description": "Овсяные котлеты с грибами. Основные ингредиенты — хлопья овсяные, вода кипяток, шампиньоны. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/ovsyanye-kotlety-s-gribami",
+    "twitterTitle": "Овсяные котлеты с грибами",
+    "twitterDescription": "Овсяные котлеты с грибами. Основные ингредиенты — хлопья овсяные, вода кипяток, шампиньоны. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ovsyanye-kotlety-s-gribami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ovsyanye-kotlety-s-gribami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "овсяные котлеты с грибами",
+    "овсяные котлеты с грибами рецепт",
+    "овсяные котлеты с грибами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "ovsyanye-kotlety-s-gribami",
+  "name": "ovsyanye-kotlety-s-gribami",
+  "img": null,
+  "title": "Овсяные котлеты с грибами",
+  "description": "Овсяные котлеты с грибами. Основные ингредиенты — хлопья овсяные, вода кипяток, шампиньоны. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 55,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Хлопья овсяные",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода кипяток",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Шампиньоны",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Мука",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Хлопья залейте кипятком на 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Грибы и лук мелко нарежьте, обжарьте на половине масла 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините с хлопьями, мукой, солью и перцем.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сформуйте восемь небольших котлет.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Жарьте на остальном масле по 4 минуты с каждой стороны.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Масса должна остыть до формовки.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

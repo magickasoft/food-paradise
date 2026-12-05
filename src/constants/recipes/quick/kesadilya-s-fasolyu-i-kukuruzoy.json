@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Кесадилья с фасолью и кукурузой — пошаговый рецепт",
+    "description": "Кесадилья с фасолью и кукурузой. Основные ингредиенты — тортильи, фасоль красная варёная, кукуруза. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "кесадилья с фасолью и кукурузой",
+      "кесадилья с фасолью и кукурузой рецепт"
+    ],
+    "og:title": "Кесадилья с фасолью и кукурузой",
+    "og:description": "Кесадилья с фасолью и кукурузой. Основные ингредиенты — тортильи, фасоль красная варёная, кукуруза. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kesadilya-s-fasolyu-i-kukuruzoy",
+    "twitterTitle": "Кесадилья с фасолью и кукурузой",
+    "twitterDescription": "Кесадилья с фасолью и кукурузой. Основные ингредиенты — тортильи, фасоль красная варёная, кукуруза. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kesadilya-s-fasolyu-i-kukuruzoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kesadilya-s-fasolyu-i-kukuruzoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кесадилья с фасолью и кукурузой",
+    "кесадилья с фасолью и кукурузой рецепт",
+    "кесадилья с фасолью и кукурузой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "kesadilya-s-fasolyu-i-kukuruzoy",
+  "name": "kesadilya-s-fasolyu-i-kukuruzoy",
+  "img": null,
+  "title": "Кесадилья с фасолью и кукурузой",
+  "description": "Кесадилья с фасолью и кукурузой. Основные ингредиенты — тортильи, фасоль красная варёная, кукуруза. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тортильи",
+      "count": 240,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Фасоль красная варёная",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кукуруза",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеддер",
+      "count": 220,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томатная сальса",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Зира",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Фасоль отцедите и частично разомните с зирой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с кукурузой и сальсой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "На половину тортильи положите сыр, начинку и ещё сыр.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сложите, обжарьте на смазанной сковороде по 3 минуты с каждой стороны.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите минуту и разрежьте секторами.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Сыр скрепляет начинку с обеих сторон.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

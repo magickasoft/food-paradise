@@ -1,0 +1,142 @@
+{
+  "metaSeo": {
+    "title": "Гречневые котлеты с капустой — пошаговый рецепт",
+    "description": "Гречневые котлеты с капустой. Основные ингредиенты — гречка, вода, капуста. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "гречневые котлеты с капустой",
+      "гречневые котлеты с капустой рецепт"
+    ],
+    "og:title": "Гречневые котлеты с капустой",
+    "og:description": "Гречневые котлеты с капустой. Основные ингредиенты — гречка, вода, капуста. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/grechnevye-kotlety-s-kapustoy",
+    "twitterTitle": "Гречневые котлеты с капустой",
+    "twitterDescription": "Гречневые котлеты с капустой. Основные ингредиенты — гречка, вода, капуста. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/grechnevye-kotlety-s-kapustoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/grechnevye-kotlety-s-kapustoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "гречневые котлеты с капустой",
+    "гречневые котлеты с капустой рецепт",
+    "гречневые котлеты с капустой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "grechnevye-kotlety-s-kapustoy",
+  "name": "grechnevye-kotlety-s-kapustoy",
+  "img": null,
+  "title": "Гречневые котлеты с капустой",
+  "description": "Гречневые котлеты с капустой. Основные ингредиенты — гречка, вода, капуста. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 65,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Гречка",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 380,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Капуста",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Гречку сварите до мягкости и остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Капусту мелко порубите, ошпарьте на 5 минут и отожмите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук обжарьте на половине масла, соедините с гречкой и капустой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Измельчите половину массы, смешайте с остальной, мукой и приправами, сформуйте восемь котлет.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Жарьте на остальном масле по 4 минуты с каждой стороны.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Влажные овощи мешают котлетам держать форму.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

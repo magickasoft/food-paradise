@@ -1,0 +1,152 @@
+{
+  "metaSeo": {
+    "title": "Феттуччине с курицей и брокколи — пошаговый рецепт",
+    "description": "Феттуччине с курицей и брокколи. Основные ингредиенты — феттуччине, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "феттуччине с курицей и брокколи",
+      "феттуччине с курицей и брокколи рецепт"
+    ],
+    "og:title": "Феттуччине с курицей и брокколи",
+    "og:description": "Феттуччине с курицей и брокколи. Основные ингредиенты — феттуччине, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/fettuchchine-s-kuritsey-i-brokkoli",
+    "twitterTitle": "Феттуччине с курицей и брокколи",
+    "twitterDescription": "Феттуччине с курицей и брокколи. Основные ингредиенты — феттуччине, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/fettuchchine-s-kuritsey-i-brokkoli",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/fettuchchine-s-kuritsey-i-brokkoli",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "феттуччине с курицей и брокколи",
+    "феттуччине с курицей и брокколи рецепт",
+    "феттуччине с курицей и брокколи ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "pasta-noodles"
+    }
+  ],
+  "key": "fettuchchine-s-kuritsey-i-brokkoli",
+  "name": "fettuchchine-s-kuritsey-i-brokkoli",
+  "img": null,
+  "title": "Феттуччине с курицей и брокколи",
+  "description": "Феттуччине с курицей и брокколи. Основные ингредиенты — феттуччине, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Феттуччине",
+      "count": 320,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для варки",
+      "count": 3000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Филе курицы",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Брокколи",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 20%",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Курицу нарежьте тонкими полосками, брокколи разделите мелко.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Курицу обжарьте в масле 7 минут, добавьте брокколи и 80 мл воды на 5 минут, затем чеснок и сливки на 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пасту варите в указанной воде с 15 г соли на минуту меньше срока упаковки. Сохраните 200 мл отвара.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите пасту в соус, перемешивайте на слабом огне минуту, добавляя отвар для сочности. Оставшуюся соль добавляйте после пробы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте пармезан после выключения.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Проверьте готовность самых толстых кусочков курицы.",
+    "Соус и паста должны быть готовы примерно одновременно."
+  ]
+}

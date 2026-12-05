@@ -1,0 +1,122 @@
+{
+  "metaSeo": {
+    "title": "Французский багет — пошаговый рецепт",
+    "description": "Французский багет. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "французский багет",
+      "французский багет рецепт"
+    ],
+    "og:title": "Французский багет",
+    "og:description": "Французский багет. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/frantsuzskiy-baget",
+    "twitterTitle": "Французский багет",
+    "twitterDescription": "Французский багет. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/frantsuzskiy-baget",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/frantsuzskiy-baget",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "французский багет",
+    "французский багет рецепт",
+    "французский багет ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "frantsuzskiy-baget",
+  "name": "frantsuzskiy-baget",
+  "img": null,
+  "title": "Французский багет",
+  "description": "Французский багет. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 30,
+  "time": 260,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 550,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 360,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Дрожжи сухие",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Скребок",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Муку смешайте с водой и выдержите 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте дрожжи и соль, вымесите 8 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте на 90 минут, один раз сложив в середине.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разделите на три части, сформуйте багеты и расстаивайте 45 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сделайте косые надрезы, выпекайте при 235 °C 20–25 минут с паром в начале, остудите.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Лезвие держите под углом.",
+    "Перед нарезкой дайте корке закрепиться."
+  ]
+}

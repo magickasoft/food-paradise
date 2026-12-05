@@ -1,0 +1,138 @@
+{
+  "metaSeo": {
+    "title": "Суп с тортеллини и шпинатом — пошаговый рецепт",
+    "description": "Суп с тортеллини и шпинатом. Основные ингредиенты — тортеллини готовые охлаждённые с сыром, бульон овощной несолёный, томаты протёртые. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "суп с тортеллини и шпинатом",
+      "суп с тортеллини и шпинатом рецепт"
+    ],
+    "og:title": "Суп с тортеллини и шпинатом",
+    "og:description": "Суп с тортеллини и шпинатом. Основные ингредиенты — тортеллини готовые охлаждённые с сыром, бульон овощной несолёный, томаты протёртые. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sup-s-tortellini-i-shpinatom",
+    "twitterTitle": "Суп с тортеллини и шпинатом",
+    "twitterDescription": "Суп с тортеллини и шпинатом. Основные ингредиенты — тортеллини готовые охлаждённые с сыром, бульон овощной несолёный, томаты протёртые. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sup-s-tortellini-i-shpinatom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sup-s-tortellini-i-shpinatom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "суп с тортеллини и шпинатом",
+    "суп с тортеллини и шпинатом рецепт",
+    "суп с тортеллини и шпинатом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "sup-s-tortellini-i-shpinatom",
+  "name": "sup-s-tortellini-i-shpinatom",
+  "img": null,
+  "title": "Суп с тортеллини и шпинатом",
+  "description": "Суп с тортеллини и шпинатом. Основные ингредиенты — тортеллини готовые охлаждённые с сыром, бульон овощной несолёный, томаты протёртые. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тортеллини готовые охлаждённые с сыром",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Бульон овощной несолёный",
+      "count": 1300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Томаты протёртые",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Шпинат",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Чеснок прогрейте в масле 30 секунд.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте томаты, готовьте 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте бульон, доведите до кипения и посолите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте тортеллини, варите по упаковке, обычно 4–6 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте шпинат на минуту и подавайте с сыром.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для этого времени нужны покупные охлаждённые тортеллини.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

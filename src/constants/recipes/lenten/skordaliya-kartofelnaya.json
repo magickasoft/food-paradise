@@ -1,0 +1,130 @@
+{
+  "metaSeo": {
+    "title": "Скордалия картофельная — пошаговый рецепт",
+    "description": "Скордалия картофельная. Основные ингредиенты — картофель, чеснок, масло оливковое. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "скордалия картофельная",
+      "скордалия картофельная рецепт"
+    ],
+    "og:title": "Скордалия картофельная",
+    "og:description": "Скордалия картофельная. Основные ингредиенты — картофель, чеснок, масло оливковое. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/skordaliya-kartofelnaya",
+    "twitterTitle": "Скордалия картофельная",
+    "twitterDescription": "Скордалия картофельная. Основные ингредиенты — картофель, чеснок, масло оливковое. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/skordaliya-kartofelnaya",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/skordaliya-kartofelnaya",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "скордалия картофельная",
+    "скордалия картофельная рецепт",
+    "скордалия картофельная ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "skordaliya-kartofelnaya",
+  "name": "skordaliya-kartofelnaya",
+  "img": null,
+  "title": "Скордалия картофельная",
+  "description": "Скордалия картофельная. Основные ингредиенты — картофель, чеснок, масло оливковое. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 55,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Картофель",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода от картофеля",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Толкушка",
+      "img": null
+    },
+    {
+      "name": "Ступка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель сварите до мягкости, сохраните воду.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Чеснок разотрите с солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель разомните вручную.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Порциями вмешайте чеснок, лимон и масло, затем отвар до кремовой густоты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Остудите 15 минут и подавайте к овощам.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Блендер делает картофель клейким.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

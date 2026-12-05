@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Мисо-заправка с имбирём — пошаговый рецепт",
+    "description": "Мисо-заправка с имбирём. Основные ингредиенты — мисо светлая, уксус рисовый, вода. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "мисо-заправка с имбирём",
+      "мисо-заправка с имбирём рецепт"
+    ],
+    "og:title": "Мисо-заправка с имбирём",
+    "og:description": "Мисо-заправка с имбирём. Основные ингредиенты — мисо светлая, уксус рисовый, вода. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/miso-zapravka-s-imbirem",
+    "twitterTitle": "Мисо-заправка с имбирём",
+    "twitterDescription": "Мисо-заправка с имбирём. Основные ингредиенты — мисо светлая, уксус рисовый, вода. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/miso-zapravka-s-imbirem",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/miso-zapravka-s-imbirem",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "мисо-заправка с имбирём",
+    "мисо-заправка с имбирём рецепт",
+    "мисо-заправка с имбирём ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "miso-zapravka-s-imbirem",
+  "name": "miso-zapravka-s-imbirem",
+  "img": null,
+  "title": "Мисо-заправка с имбирём",
+  "description": "Мисо-заправка с имбирём. Основные ингредиенты — мисо светлая, уксус рисовый, вода. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 15,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мисо светлая",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Уксус рисовый",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло кунжутное",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мёд",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Банка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Имбирь мелко натрите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Мисо разотрите с водой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте мёд и уксус.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тонкой струйкой вмешайте оба масла.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте имбирь и встряхните в банке.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Подавайте к боулам и салатам.",
+    "Храните в холодильнике до трёх суток."
+  ]
+}

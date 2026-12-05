@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Чизкейк в стакане с ягодами — пошаговый рецепт",
+    "description": "Чизкейк в стакане с ягодами. Основные ингредиенты — сыр сливочный, йогурт густой, пудра сахарная. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "чизкейк в стакане с ягодами",
+      "чизкейк в стакане с ягодами рецепт"
+    ],
+    "og:title": "Чизкейк в стакане с ягодами",
+    "og:description": "Чизкейк в стакане с ягодами. Основные ингредиенты — сыр сливочный, йогурт густой, пудра сахарная. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/chizkeyk-v-stakane-s-yagodami",
+    "twitterTitle": "Чизкейк в стакане с ягодами",
+    "twitterDescription": "Чизкейк в стакане с ягодами. Основные ингредиенты — сыр сливочный, йогурт густой, пудра сахарная. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/chizkeyk-v-stakane-s-yagodami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/chizkeyk-v-stakane-s-yagodami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "чизкейк в стакане с ягодами",
+    "чизкейк в стакане с ягодами рецепт",
+    "чизкейк в стакане с ягодами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "chizkeyk-v-stakane-s-yagodami",
+  "name": "chizkeyk-v-stakane-s-yagodami",
+  "img": null,
+  "title": "Чизкейк в стакане с ягодами",
+  "description": "Чизкейк в стакане с ягодами. Основные ингредиенты — сыр сливочный, йогурт густой, пудра сахарная. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 20,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Сыр сливочный",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Йогурт густой",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пудра сахарная",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Печенье песочное",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Ягоды свежие",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лимона",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Стаканы",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Печенье раскрошите и смешайте с растопленным маслом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сыр разотрите с йогуртом, пудрой и лимоном.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Половину ягод разомните вилкой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите в стаканы крошку, крем и ягодное пюре.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Украсьте оставшимися ягодами и подавайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для густого крема берите плотный сливочный сыр.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

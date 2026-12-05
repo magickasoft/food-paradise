@@ -1,0 +1,146 @@
+{
+  "metaSeo": {
+    "title": "Пахлава из теста фило — пошаговый рецепт",
+    "description": "Пахлава из теста фило. Основные ингредиенты — фило, орехи грецкие, масло сливочное. В рецепте указаны точные количества на 16 порций и последовательность приготовления.",
+    "keywords": [
+      "пахлава из теста фило",
+      "пахлава из теста фило рецепт"
+    ],
+    "og:title": "Пахлава из теста фило",
+    "og:description": "Пахлава из теста фило. Основные ингредиенты — фило, орехи грецкие, масло сливочное. В рецепте указаны точные количества на 16 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pahlava-iz-testa-filo",
+    "twitterTitle": "Пахлава из теста фило",
+    "twitterDescription": "Пахлава из теста фило. Основные ингредиенты — фило, орехи грецкие, масло сливочное. В рецепте указаны точные количества на 16 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pahlava-iz-testa-filo",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pahlava-iz-testa-filo",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "пахлава из теста фило",
+    "пахлава из теста фило рецепт",
+    "пахлава из теста фило ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "pahlava-iz-testa-filo",
+  "name": "pahlava-iz-testa-filo",
+  "img": null,
+  "title": "Пахлава из теста фило",
+  "description": "Пахлава из теста фило. Основные ингредиенты — фило, орехи грецкие, масло сливочное. В рецепте указаны точные количества на 16 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 40,
+  "time": 140,
+  "level": 2,
+  "rating": 0,
+  "portions": 16,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Фило",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Орехи грецкие",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мёд",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Корица",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Форма",
+      "img": null
+    },
+    {
+      "name": "Кисточка",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Орехи порубите с корицей, масло растопите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В форме 25 × 35 см чередуйте по три смазанных листа фило и орехи.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Верх соберите из пяти листов, нарежьте ромбами.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 170 °C 45–50 минут, отдельно варите сахар с водой 8 минут и вмешайте мёд с лимоном.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Горячую пахлаву полейте остывшим сиропом, пропитывайте 40 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не оставляйте фило открытым.",
+    "Режьте до выпечки."
+  ]
+}

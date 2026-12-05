@@ -1,0 +1,147 @@
+{
+  "metaSeo": {
+    "title": "Манник на кефире — пошаговый рецепт",
+    "description": "Манник на кефире. Основные ингредиенты — кефир, манка, мука. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "манник на кефире",
+      "манник на кефире рецепт"
+    ],
+    "og:title": "Манник на кефире",
+    "og:description": "Манник на кефире. Основные ингредиенты — кефир, манка, мука. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/mannik-na-kefire",
+    "twitterTitle": "Манник на кефире",
+    "twitterDescription": "Манник на кефире. Основные ингредиенты — кефир, манка, мука. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mannik-na-kefire",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mannik-na-kefire",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "манник на кефире",
+    "манник на кефире рецепт",
+    "манник на кефире ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "mannik-na-kefire",
+  "name": "mannik-na-kefire",
+  "img": null,
+  "title": "Манник на кефире",
+  "description": "Манник на кефире. Основные ингредиенты — кефир, манка, мука. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 120,
+  "level": 2,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Кефир",
+      "count": 400,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Манка",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Сахар",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Разрыхлитель",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Форма",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Манку залейте кефиром на 40 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Яйца размешайте с сахаром и растопленным маслом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините смеси, вмешайте муку, разрыхлитель и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вылейте в форму 24 см с пергаментом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 180 °C 35–40 минут, остудите 15 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не сокращайте набухание манки.",
+    "Кефир используйте комнатной температуры."
+  ]
+}

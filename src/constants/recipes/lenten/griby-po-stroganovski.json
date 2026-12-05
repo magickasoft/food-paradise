@@ -1,0 +1,144 @@
+{
+  "metaSeo": {
+    "title": "Грибы по-строгановски — пошаговый рецепт",
+    "description": "Грибы по-строгановски. Основные ингредиенты — шампиньоны, лук, сливки соевые несладкие. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "грибы по-строгановски",
+      "грибы по-строгановски рецепт"
+    ],
+    "og:title": "Грибы по-строгановски",
+    "og:description": "Грибы по-строгановски. Основные ингредиенты — шампиньоны, лук, сливки соевые несладкие. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/griby-po-stroganovski",
+    "twitterTitle": "Грибы по-строгановски",
+    "twitterDescription": "Грибы по-строгановски. Основные ингредиенты — шампиньоны, лук, сливки соевые несладкие. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/griby-po-stroganovski",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/griby-po-stroganovski",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "грибы по-строгановски",
+    "грибы по-строгановски рецепт",
+    "грибы по-строгановски ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "griby-po-stroganovski",
+  "name": "griby-po-stroganovski",
+  "img": null,
+  "title": "Грибы по-строгановски",
+  "description": "Грибы по-строгановски. Основные ингредиенты — шампиньоны, лук, сливки соевые несладкие. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Шампиньоны",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки соевые несладкие",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Грибы нарежьте крупно, лук полукольцами.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Грибы обжарьте в масле 8 минут, добавьте лук на 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посыпьте мукой и перемешайте минуту.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте воду и соевые сливки, добавьте соль, горчицу и перец.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тушите 5 минут до густоты и подавайте горячими.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Растительные сливки должны быть без сахара и ванили.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

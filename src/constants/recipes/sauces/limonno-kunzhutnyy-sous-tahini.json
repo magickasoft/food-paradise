@@ -1,0 +1,126 @@
+{
+  "metaSeo": {
+    "title": "Лимонно-кунжутный соус тахини — пошаговый рецепт",
+    "description": "Лимонно-кунжутный соус тахини. Основные ингредиенты — тахини, сок лимона, вода ледяная. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "лимонно-кунжутный соус тахини",
+      "лимонно-кунжутный соус тахини рецепт"
+    ],
+    "og:title": "Лимонно-кунжутный соус тахини",
+    "og:description": "Лимонно-кунжутный соус тахини. Основные ингредиенты — тахини, сок лимона, вода ледяная. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/limonno-kunzhutnyy-sous-tahini",
+    "twitterTitle": "Лимонно-кунжутный соус тахини",
+    "twitterDescription": "Лимонно-кунжутный соус тахини. Основные ингредиенты — тахини, сок лимона, вода ледяная. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/limonno-kunzhutnyy-sous-tahini",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/limonno-kunzhutnyy-sous-tahini",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "лимонно-кунжутный соус тахини",
+    "лимонно-кунжутный соус тахини рецепт",
+    "лимонно-кунжутный соус тахини ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "limonno-kunzhutnyy-sous-tahini",
+  "name": "limonno-kunzhutnyy-sous-tahini",
+  "img": null,
+  "title": "Лимонно-кунжутный соус тахини",
+  "description": "Лимонно-кунжутный соус тахини. Основные ингредиенты — тахини, сок лимона, вода ледяная. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 15,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тахини",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лимона",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода ледяная",
+      "count": 140,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Зира",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Тахини тщательно размешайте в банке.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте лимон, чеснок и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Масса сначала загустеет, продолжайте мешать.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Постепенно влейте ледяную воду до светлого крема.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте зиру, подавайте к фалафелю и овощам.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Воду вводите порциями.",
+    "Не сливайте масло с тахини перед размешиванием."
+  ]
+}

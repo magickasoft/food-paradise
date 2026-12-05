@@ -1,0 +1,138 @@
+{
+  "metaSeo": {
+    "title": "Битые огурцы с чесноком — пошаговый рецепт",
+    "description": "Битые огурцы с чесноком. Основные ингредиенты — огурцы, соевый соус, уксус рисовый. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "битые огурцы с чесноком",
+      "битые огурцы с чесноком рецепт"
+    ],
+    "og:title": "Битые огурцы с чесноком",
+    "og:description": "Битые огурцы с чесноком. Основные ингредиенты — огурцы, соевый соус, уксус рисовый. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/bitye-ogurtsy-s-chesnokom",
+    "twitterTitle": "Битые огурцы с чесноком",
+    "twitterDescription": "Битые огурцы с чесноком. Основные ингредиенты — огурцы, соевый соус, уксус рисовый. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/bitye-ogurtsy-s-chesnokom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/bitye-ogurtsy-s-chesnokom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "битые огурцы с чесноком",
+    "битые огурцы с чесноком рецепт",
+    "битые огурцы с чесноком ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "bitye-ogurtsy-s-chesnokom",
+  "name": "bitye-ogurtsy-s-chesnokom",
+  "img": null,
+  "title": "Битые огурцы с чесноком",
+  "description": "Битые огурцы с чесноком. Основные ингредиенты — огурцы, соевый соус, уксус рисовый. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Огурцы",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус рисовый",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло кунжутное",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кунжут",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Огурцы слегка раздавите плоской стороной ножа.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Нарежьте, смешайте с солью на 10 минут и слейте сок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините соевый соус, уксус, сахар и масло.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте чеснок и огурцы, перемешайте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите 10 минут и посыпьте кунжутом.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Используйте плотные небольшие огурцы.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

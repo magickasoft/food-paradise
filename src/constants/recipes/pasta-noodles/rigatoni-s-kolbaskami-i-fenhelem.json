@@ -1,0 +1,152 @@
+{
+  "metaSeo": {
+    "title": "Ригатони с колбасками и фенхелем — пошаговый рецепт",
+    "description": "Ригатони с колбасками и фенхелем. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "ригатони с колбасками и фенхелем",
+      "ригатони с колбасками и фенхелем рецепт"
+    ],
+    "og:title": "Ригатони с колбасками и фенхелем",
+    "og:description": "Ригатони с колбасками и фенхелем. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/rigatoni-s-kolbaskami-i-fenhelem",
+    "twitterTitle": "Ригатони с колбасками и фенхелем",
+    "twitterDescription": "Ригатони с колбасками и фенхелем. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/rigatoni-s-kolbaskami-i-fenhelem",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/rigatoni-s-kolbaskami-i-fenhelem",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "ригатони с колбасками и фенхелем",
+    "ригатони с колбасками и фенхелем рецепт",
+    "ригатони с колбасками и фенхелем ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "pasta-noodles"
+    }
+  ],
+  "key": "rigatoni-s-kolbaskami-i-fenhelem",
+  "name": "rigatoni-s-kolbaskami-i-fenhelem",
+  "img": null,
+  "title": "Ригатони с колбасками и фенхелем",
+  "description": "Ригатони с колбасками и фенхелем. Основные ингредиенты — ригатони, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Ригатони",
+      "count": 320,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для варки",
+      "count": 3000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Колбаски сырые свиные без оболочки",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Фенхель",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты протёртые",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Фарш колбасок раскрошите, фенхель тонко нарежьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Мясо обжарьте в масле 7 минут, добавьте фенхель на 5 минут, затем чеснок и томаты на 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пасту варите в указанной воде с 15 г соли на минуту меньше срока упаковки. Сохраните 200 мл отвара.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите пасту в соус, перемешивайте на слабом огне минуту, добавляя отвар для сочности. Оставшуюся соль добавляйте после пробы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посыпьте пармезаном и подавайте горячим.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Мясо в соусе должно полностью приготовиться.",
+    "Соус и паста должны быть готовы примерно одновременно."
+  ]
+}

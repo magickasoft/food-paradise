@@ -1,0 +1,132 @@
+{
+  "metaSeo": {
+    "title": "Сырая аджика с томатами — пошаговый рецепт",
+    "description": "Сырая аджика с томатами. Основные ингредиенты — томаты, перец сладкий, чили. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "сырая аджика с томатами",
+      "сырая аджика с томатами рецепт"
+    ],
+    "og:title": "Сырая аджика с томатами",
+    "og:description": "Сырая аджика с томатами. Основные ингредиенты — томаты, перец сладкий, чили. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/syraya-adzhika-s-tomatami",
+    "twitterTitle": "Сырая аджика с томатами",
+    "twitterDescription": "Сырая аджика с томатами. Основные ингредиенты — томаты, перец сладкий, чили. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syraya-adzhika-s-tomatami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syraya-adzhika-s-tomatami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сырая аджика с томатами",
+    "сырая аджика с томатами рецепт",
+    "сырая аджика с томатами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "syraya-adzhika-s-tomatami",
+  "name": "syraya-adzhika-s-tomatami",
+  "img": null,
+  "title": "Сырая аджика с томатами",
+  "description": "Сырая аджика с томатами. Основные ингредиенты — томаты, перец сладкий, чили. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 50,
+  "level": 1,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Томаты",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец сладкий",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чили",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Уксус яблочный",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Мясорубка",
+      "img": null
+    },
+    {
+      "name": "Банки",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Овощи вымойте и полностью обсушите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "У перцев удалите семена, томаты разрежьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Измельчите овощи и чеснок мясорубкой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте соль, сахар и уксус.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите 30 минут и разложите в чистые банки.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Это свежий соус, храните в холодильнике до трёх суток.",
+    "Для длительного хранения замораживайте порциями."
+  ]
+}

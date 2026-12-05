@@ -1,0 +1,130 @@
+{
+  "metaSeo": {
+    "title": "Эдамаме с чесноком и чили — пошаговый рецепт",
+    "description": "Эдамаме с чесноком и чили. Основные ингредиенты — эдамаме в стручках, масло растительное, соевый соус. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "эдамаме с чесноком и чили",
+      "эдамаме с чесноком и чили рецепт"
+    ],
+    "og:title": "Эдамаме с чесноком и чили",
+    "og:description": "Эдамаме с чесноком и чили. Основные ингредиенты — эдамаме в стручках, масло растительное, соевый соус. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/edamame-s-chesnokom-i-chili",
+    "twitterTitle": "Эдамаме с чесноком и чили",
+    "twitterDescription": "Эдамаме с чесноком и чили. Основные ингредиенты — эдамаме в стручках, масло растительное, соевый соус. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/edamame-s-chesnokom-i-chili",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/edamame-s-chesnokom-i-chili",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "эдамаме с чесноком и чили",
+    "эдамаме с чесноком и чили рецепт",
+    "эдамаме с чесноком и чили ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "edamame-s-chesnokom-i-chili",
+  "name": "edamame-s-chesnokom-i-chili",
+  "img": null,
+  "title": "Эдамаме с чесноком и чили",
+  "description": "Эдамаме с чесноком и чили. Основные ингредиенты — эдамаме в стручках, масло растительное, соевый соус. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 25,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Эдамаме в стручках",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Хлопья чили",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Эдамаме отварите 5 минут и откиньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Чеснок порубите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В масле прогрейте чеснок и чили 30 секунд.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте стручки и соевый соус, перемешивайте 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимите и сбрызните лаймом.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Едят только бобы, створки стручков выбрасывают.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

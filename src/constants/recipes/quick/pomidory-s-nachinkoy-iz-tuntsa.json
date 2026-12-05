@@ -1,0 +1,137 @@
+{
+  "metaSeo": {
+    "title": "Помидоры с начинкой из тунца — пошаговый рецепт",
+    "description": "Помидоры с начинкой из тунца. Основные ингредиенты — томаты плотные, тунец без жидкости, яйца. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "помидоры с начинкой из тунца",
+      "помидоры с начинкой из тунца рецепт"
+    ],
+    "og:title": "Помидоры с начинкой из тунца",
+    "og:description": "Помидоры с начинкой из тунца. Основные ингредиенты — томаты плотные, тунец без жидкости, яйца. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pomidory-s-nachinkoy-iz-tuntsa",
+    "twitterTitle": "Помидоры с начинкой из тунца",
+    "twitterDescription": "Помидоры с начинкой из тунца. Основные ингредиенты — томаты плотные, тунец без жидкости, яйца. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pomidory-s-nachinkoy-iz-tuntsa",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pomidory-s-nachinkoy-iz-tuntsa",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "помидоры с начинкой из тунца",
+    "помидоры с начинкой из тунца рецепт",
+    "помидоры с начинкой из тунца ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "pomidory-s-nachinkoy-iz-tuntsa",
+  "name": "pomidory-s-nachinkoy-iz-tuntsa",
+  "img": null,
+  "title": "Помидоры с начинкой из тунца",
+  "description": "Помидоры с начинкой из тунца. Основные ингредиенты — томаты плотные, тунец без жидкости, яйца. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Томаты плотные",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Тунец без жидкости",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 100,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Майонез",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Каперсы",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Ложка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Яйца сварите 9 минут и охладите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "У томатов срежьте верх, удалите жидкую мякоть и посолите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переверните на салфетку на 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте тунец, рубленые яйца, каперсы, майонез и зелень.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Наполните томаты перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Выбирайте устойчивые помидоры одинакового размера.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "metaSeo": {
+    "title": "Шампиньоны с рисом и орехами — пошаговый рецепт",
+    "description": "Шампиньоны с рисом и орехами. Основные ингредиенты — шампиньоны крупные, рис, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "шампиньоны с рисом и орехами",
+      "шампиньоны с рисом и орехами рецепт"
+    ],
+    "og:title": "Шампиньоны с рисом и орехами",
+    "og:description": "Шампиньоны с рисом и орехами. Основные ингредиенты — шампиньоны крупные, рис, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/shampinony-s-risom-i-orehami",
+    "twitterTitle": "Шампиньоны с рисом и орехами",
+    "twitterDescription": "Шампиньоны с рисом и орехами. Основные ингредиенты — шампиньоны крупные, рис, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/shampinony-s-risom-i-orehami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/shampinony-s-risom-i-orehami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "шампиньоны с рисом и орехами",
+    "шампиньоны с рисом и орехами рецепт",
+    "шампиньоны с рисом и орехами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "shampinony-s-risom-i-orehami",
+  "name": "shampinony-s-risom-i-orehami",
+  "img": null,
+  "title": "Шампиньоны с рисом и орехами",
+  "description": "Шампиньоны с рисом и орехами. Основные ингредиенты — шампиньоны крупные, рис, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 65,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Шампиньоны крупные",
+      "count": 900,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Рис",
+      "count": 140,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Орехи грецкие",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Форма",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Рис сварите до готовности.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Грибные ножки нарежьте и обжарьте с луком в половине масла.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с рисом, орехами, зеленью и 6 г соли.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Шляпки смажьте остатком масла и соли, наполните.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 190 °C 25 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Шляпки не вымачивайте в воде.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

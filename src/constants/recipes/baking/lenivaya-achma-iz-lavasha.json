@@ -1,0 +1,141 @@
+{
+  "metaSeo": {
+    "title": "Ленивая ачма из лаваша — пошаговый рецепт",
+    "description": "Ленивая ачма из лаваша. Основные ингредиенты — лаваш, сулугуни, творог. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "ленивая ачма из лаваша",
+      "ленивая ачма из лаваша рецепт"
+    ],
+    "og:title": "Ленивая ачма из лаваша",
+    "og:description": "Ленивая ачма из лаваша. Основные ингредиенты — лаваш, сулугуни, творог. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/lenivaya-achma-iz-lavasha",
+    "twitterTitle": "Ленивая ачма из лаваша",
+    "twitterDescription": "Ленивая ачма из лаваша. Основные ингредиенты — лаваш, сулугуни, творог. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/lenivaya-achma-iz-lavasha",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/lenivaya-achma-iz-lavasha",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "ленивая ачма из лаваша",
+    "ленивая ачма из лаваша рецепт",
+    "ленивая ачма из лаваша ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "lenivaya-achma-iz-lavasha",
+  "name": "lenivaya-achma-iz-lavasha",
+  "img": null,
+  "title": "Ленивая ачма из лаваша",
+  "description": "Ленивая ачма из лаваша. Основные ингредиенты — лаваш, сулугуни, творог. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 70,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Лаваш",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сулугуни",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Творог",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кефир",
+      "count": 500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Форма",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Яйца смешайте с кефиром и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сыр натрите, соедините с творогом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Форму 22 × 30 см смажьте частью масла, уложите большой лист лаваша с бортиками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Чередуйте смоченные в кефирной смеси кусочки лаваша, сыр и масло, накройте краями.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте остатком смеси и выпекайте при 180 °C 35–40 минут, выдержите 10 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Лаваш должен хорошо пропитаться.",
+    "Учитывайте солёность сулугуни."
+  ]
+}

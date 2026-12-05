@@ -1,0 +1,138 @@
+{
+  "metaSeo": {
+    "title": "Индейка с грибами на сковороде — пошаговый рецепт",
+    "description": "Индейка с грибами на сковороде. Основные ингредиенты — филе индейки, шампиньоны, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "индейка с грибами на сковороде",
+      "индейка с грибами на сковороде рецепт"
+    ],
+    "og:title": "Индейка с грибами на сковороде",
+    "og:description": "Индейка с грибами на сковороде. Основные ингредиенты — филе индейки, шампиньоны, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/indeyka-s-gribami-na-skovorode",
+    "twitterTitle": "Индейка с грибами на сковороде",
+    "twitterDescription": "Индейка с грибами на сковороде. Основные ингредиенты — филе индейки, шампиньоны, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/indeyka-s-gribami-na-skovorode",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/indeyka-s-gribami-na-skovorode",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "индейка с грибами на сковороде",
+    "индейка с грибами на сковороде рецепт",
+    "индейка с грибами на сковороде ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "indeyka-s-gribami-na-skovorode",
+  "name": "indeyka-s-gribami-na-skovorode",
+  "img": null,
+  "title": "Индейка с грибами на сковороде",
+  "description": "Индейка с грибами на сковороде. Основные ингредиенты — филе индейки, шампиньоны, лук. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Филе индейки",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Шампиньоны",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 20%",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Индейку тонко нарежьте и обжарьте в половине масла 6 минут, выньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук и грибы жарьте на остальном масле 8 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте сливки, добавьте горчицу и приправы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Верните мясо, тушите 5 минут до 74 °C.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите 2 минуты и подавайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Тонкие полоски приготовятся быстрее крупных кубиков.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

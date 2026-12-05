@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Шоколадный кекс в кружке — пошаговый рецепт",
+    "description": "Шоколадный кекс в кружке. Основные ингредиенты — мука, какао, сахар. В рецепте указаны точные количества на 2 порций и последовательность приготовления.",
+    "keywords": [
+      "шоколадный кекс в кружке",
+      "шоколадный кекс в кружке рецепт"
+    ],
+    "og:title": "Шоколадный кекс в кружке",
+    "og:description": "Шоколадный кекс в кружке. Основные ингредиенты — мука, какао, сахар. В рецепте указаны точные количества на 2 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/shokoladnyy-keks-v-kruzhke",
+    "twitterTitle": "Шоколадный кекс в кружке",
+    "twitterDescription": "Шоколадный кекс в кружке. Основные ингредиенты — мука, какао, сахар. В рецепте указаны точные количества на 2 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/shokoladnyy-keks-v-kruzhke",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/shokoladnyy-keks-v-kruzhke",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "шоколадный кекс в кружке",
+    "шоколадный кекс в кружке рецепт",
+    "шоколадный кекс в кружке ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "shokoladnyy-keks-v-kruzhke",
+  "name": "shokoladnyy-keks-v-kruzhke",
+  "img": null,
+  "title": "Шоколадный кекс в кружке",
+  "description": "Шоколадный кекс в кружке. Основные ингредиенты — мука, какао, сахар. В рецепте указаны точные количества на 2 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 10,
+  "level": 1,
+  "rating": 0,
+  "portions": 2,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Какао",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 80,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Разрыхлитель",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Две кружки",
+      "img": null
+    },
+    {
+      "name": "Микроволновая печь",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте муку, какао, сахар, разрыхлитель и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте молоко и масло, размешайте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разделите по двум кружкам объёмом 300 мл, заполняя не больше половины.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Готовьте по одной при 800 Вт 70–90 секунд до схватывания.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите 2 минуты и подавайте тёплыми.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Кружки должны подходить для микроволновки.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

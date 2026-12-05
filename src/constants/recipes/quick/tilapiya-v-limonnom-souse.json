@@ -1,0 +1,144 @@
+{
+  "metaSeo": {
+    "title": "Тилапия в лимонном соусе — пошаговый рецепт",
+    "description": "Тилапия в лимонном соусе. Основные ингредиенты — филе тилапии, мука, масло растительное. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "тилапия в лимонном соусе",
+      "тилапия в лимонном соусе рецепт"
+    ],
+    "og:title": "Тилапия в лимонном соусе",
+    "og:description": "Тилапия в лимонном соусе. Основные ингредиенты — филе тилапии, мука, масло растительное. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/tilapiya-v-limonnom-souse",
+    "twitterTitle": "Тилапия в лимонном соусе",
+    "twitterDescription": "Тилапия в лимонном соусе. Основные ингредиенты — филе тилапии, мука, масло растительное. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tilapiya-v-limonnom-souse",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tilapiya-v-limonnom-souse",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "тилапия в лимонном соусе",
+    "тилапия в лимонном соусе рецепт",
+    "тилапия в лимонном соусе ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "tilapiya-v-limonnom-souse",
+  "name": "tilapiya-v-limonnom-souse",
+  "img": null,
+  "title": "Тилапия в лимонном соусе",
+  "description": "Тилапия в лимонном соусе. Основные ингредиенты — филе тилапии, мука, масло растительное. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Филе тилапии",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Каперсы",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 70,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Рыбу обсушите, посолите и слегка обваляйте в муке.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обжарьте на растительном масле по 3 минуты с каждой стороны, выньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте воду и лимон, прогрейте каперсы 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте сливочное масло, верните рыбу на минуту до готовности.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посыпьте петрушкой и подавайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Толстое филе проверяйте на лёгкое разделение мякоти.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}
