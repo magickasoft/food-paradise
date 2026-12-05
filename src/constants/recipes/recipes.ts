@@ -12,6 +12,12 @@ import { SNACKS } from './snacks'
 import { SUPPER } from './supper'
 import { NEW_YEAR } from './new-year'
 import { HOMEMADE_ALCOHOL } from './homemade-alcohol'
+import { BAKING } from './baking'
+import { SAUCES } from './sauces'
+import { PASTA_NOODLES } from './pasta-noodles'
+import { LENTEN } from './lenten'
+import { QUICK } from './quick'
+import { OVEN } from './oven'
 import type { RecipeEquipment } from './recipeEquipments'
 import type { RecipeIngredient } from './recipeIngredients'
 
@@ -28,6 +34,12 @@ export enum RecipeCategories {
   REFRESHING_DRINKS = 'refreshing-drinks',
   ALCOHOLIC_DRINKS = 'alcoholic-drinks',
   HOMEMADE_ALCOHOL = 'homemade-alcohol',
+  BAKING = 'baking',
+  SAUCES = 'sauces',
+  PASTA_NOODLES = 'pasta-noodles',
+  LENTEN = 'lenten',
+  QUICK = 'quick',
+  OVEN = 'oven',
 }
 
 export interface MetaSeo {
@@ -106,6 +118,12 @@ export const RECIPES_OBJ: {
   salads: [...SALADS],
   'homemade-alcohol': [...HOMEMADE_ALCOHOL],
   'refreshing-drinks': [...REFRESHING_DRINKS],
+  baking: [...BAKING],
+  sauces: [...SAUCES],
+  'pasta-noodles': [...PASTA_NOODLES],
+  lenten: [...LENTEN],
+  quick: [...QUICK],
+  oven: [...OVEN],
 }
 
 export const getAllRecipes = (): Recipe[] => {
