@@ -1,0 +1,141 @@
+{
+  "metaSeo": {
+    "title": "Перлотто с белыми грибами — пошаговый рецепт",
+    "description": "Перловая крупа в манере ризотто с двумя видами грибов. Сушёные белые грибы насыщают отвар, свежие шампиньоны добавляют фактуру.",
+    "keywords": [
+      "перлотто с белыми грибами",
+      "перлотто с белыми грибами рецепт"
+    ],
+    "og:title": "Перлотто с белыми грибами",
+    "og:description": "Перловая крупа в манере ризотто с двумя видами грибов. Сушёные белые грибы насыщают отвар, свежие шампиньоны добавляют фактуру.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/perlotto-s-belymi-gribami",
+    "twitterTitle": "Перлотто с белыми грибами",
+    "twitterDescription": "Перловая крупа в манере ризотто с двумя видами грибов. Сушёные белые грибы насыщают отвар, свежие шампиньоны добавляют фактуру.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/perlotto-s-belymi-gribami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/perlotto-s-belymi-gribami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "перлотто с белыми грибами",
+    "перлотто с белыми грибами рецепт",
+    "перлотто с белыми грибами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "perlotto-s-belymi-gribami",
+  "name": "perlotto-s-belymi-gribami",
+  "img": null,
+  "title": "Перлотто с белыми грибами",
+  "description": "Перловая крупа в манере ризотто с двумя видами грибов. Сушёные белые грибы насыщают отвар, свежие шампиньоны добавляют фактуру.",
+  "calories": null,
+  "preparation": 15,
+  "time": 110,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Перловка",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Грибы белые сушёные",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Шампиньоны",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 65,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Сушёные грибы замочите в 300 мл тёплой воды на 20 минут, настой процедите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук и свежие грибы обжарьте на половине масла.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте перловку, нарезанные белые грибы и горячий настой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Постепенно подливайте остальную воду, готовьте 45–55 минут до мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте соль, оставшееся масло и сыр.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Грибной настой фильтруйте через влажную салфетку."
+  ]
+}

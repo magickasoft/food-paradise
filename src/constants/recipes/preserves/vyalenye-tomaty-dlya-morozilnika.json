@@ -1,0 +1,127 @@
+{
+  "metaSeo": {
+    "title": "Вяленые томаты для морозильника — пошаговый рецепт",
+    "description": "Томаты, подсушенные с орегано до плотной гибкой мякоти. Заготовку хранят в морозильнике и достают для салатов, пасты и выпечки.",
+    "keywords": [
+      "вяленые томаты для морозильника",
+      "вяленые томаты для морозильника рецепт"
+    ],
+    "og:title": "Вяленые томаты для морозильника",
+    "og:description": "Томаты, подсушенные с орегано до плотной гибкой мякоти. Заготовку хранят в морозильнике и достают для салатов, пасты и выпечки.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/vyalenye-tomaty-dlya-morozilnika",
+    "twitterTitle": "Вяленые томаты для морозильника",
+    "twitterDescription": "Томаты, подсушенные с орегано до плотной гибкой мякоти. Заготовку хранят в морозильнике и достают для салатов, пасты и выпечки.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vyalenye-tomaty-dlya-morozilnika",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vyalenye-tomaty-dlya-morozilnika",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "вяленые томаты для морозильника",
+    "вяленые томаты для морозильника рецепт",
+    "вяленые томаты для морозильника ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "vyalenye-tomaty-dlya-morozilnika",
+  "name": "vyalenye-tomaty-dlya-morozilnika",
+  "img": null,
+  "title": "Вяленые томаты для морозильника",
+  "description": "Томаты, подсушенные с орегано до плотной гибкой мякоти. Заготовку хранят в морозильнике и достают для салатов, пасты и выпечки.",
+  "calories": null,
+  "preparation": 20,
+  "time": 600,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Томаты сливовидные",
+      "count": 2000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Орегано",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Противни",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Пакеты для заморозки",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Томаты разрежьте, удалите часть жидких семян.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите срезами вверх, смажьте маслом и приправьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Подсушивайте при 100 °C с конвекцией 4–6 часов до гибкой плотной мякоти.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Полностью остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Заморозьте одним слоем и упакуйте до 6 месяцев; не храните полусухие томаты в масле при комнатной температуре.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Время зависит от размера плодов и вентиляции духовки."
+  ]
+}

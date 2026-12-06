@@ -1,0 +1,145 @@
+{
+  "metaSeo": {
+    "title": "Мюсли Бирхер — пошаговый рецепт",
+    "description": "Швейцарские мюсли с замоченными хлопьями, яблоком и йогуртом. Орехи добавляют при подаче, чтобы они сохранили приятный хруст.",
+    "keywords": [
+      "мюсли бирхер",
+      "мюсли бирхер рецепт"
+    ],
+    "og:title": "Мюсли Бирхер",
+    "og:description": "Швейцарские мюсли с замоченными хлопьями, яблоком и йогуртом. Орехи добавляют при подаче, чтобы они сохранили приятный хруст.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/myusli-birher",
+    "twitterTitle": "Мюсли Бирхер",
+    "twitterDescription": "Швейцарские мюсли с замоченными хлопьями, яблоком и йогуртом. Орехи добавляют при подаче, чтобы они сохранили приятный хруст.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/myusli-birher",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/myusli-birher",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "мюсли бирхер",
+    "мюсли бирхер рецепт",
+    "мюсли бирхер ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "myusli-birher",
+  "name": "myusli-birher",
+  "img": null,
+  "title": "Мюсли Бирхер",
+  "description": "Швейцарские мюсли с замоченными хлопьями, яблоком и йогуртом. Орехи добавляют при подаче, чтобы они сохранили приятный хруст.",
+  "calories": null,
+  "preparation": 15,
+  "time": 500,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Овсяные хлопья",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 220,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Йогурт натуральный",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яблоки",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Мёд",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Орехи грецкие",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Изюм",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Контейнер с крышкой",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Хлопья и изюм залейте молоком и уберите под крышкой в холодильник на 8 часов.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Яблоки натрите крупно непосредственно перед смешиванием.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сразу соедините яблоки с лимонным соком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте йогурт, мёд и набухшие хлопья.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посыпьте рублеными орехами и подавайте холодными.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Лимон помогает сохранить светлый цвет яблочной стружки."
+  ]
+}

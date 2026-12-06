@@ -1,0 +1,129 @@
+{
+  "metaSeo": {
+    "title": "Морковное пюре с имбирём — пошаговый рецепт",
+    "description": "Морковное пюре с тёртым имбирём и сливками. Морковь тушится под крышкой до мягкости, поэтому после измельчения масса получается однородной.",
+    "keywords": [
+      "морковное пюре с имбирём",
+      "морковное пюре с имбирём рецепт"
+    ],
+    "og:title": "Морковное пюре с имбирём",
+    "og:description": "Морковное пюре с тёртым имбирём и сливками. Морковь тушится под крышкой до мягкости, поэтому после измельчения масса получается однородной.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/morkovnoe-pyure-s-imbirem",
+    "twitterTitle": "Морковное пюре с имбирём",
+    "twitterDescription": "Морковное пюре с тёртым имбирём и сливками. Морковь тушится под крышкой до мягкости, поэтому после измельчения масса получается однородной.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morkovnoe-pyure-s-imbirem",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morkovnoe-pyure-s-imbirem",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "морковное пюре с имбирём",
+    "морковное пюре с имбирём рецепт",
+    "морковное пюре с имбирём ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "morkovnoe-pyure-s-imbirem",
+  "name": "morkovnoe-pyure-s-imbirem",
+  "img": null,
+  "title": "Морковное пюре с имбирём",
+  "description": "Морковное пюре с тёртым имбирём и сливками. Морковь тушится под крышкой до мягкости, поэтому после измельчения масса получается однородной.",
+  "calories": null,
+  "preparation": 15,
+  "time": 50,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Морковь",
+      "count": 900,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 20%",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Морковь нарежьте кружками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тушите с водой и солью под крышкой 25 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте тёртый имбирь и сливки, готовьте 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пробейте с маслом до гладкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "При необходимости прогрейте ещё минуту.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Имбирь добавляйте понемногу, его острота различается."
+  ]
+}

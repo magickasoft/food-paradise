@@ -1,0 +1,120 @@
+{
+  "metaSeo": {
+    "title": "Персиковый джем — пошаговый рецепт",
+    "description": "Персиковый джем с мягкой фруктовой фактурой. Лимонный сок делает вкус ярче, а часть мякоти оставляют небольшими кусочками.",
+    "keywords": [
+      "персиковый джем",
+      "персиковый джем рецепт"
+    ],
+    "og:title": "Персиковый джем",
+    "og:description": "Персиковый джем с мягкой фруктовой фактурой. Лимонный сок делает вкус ярче, а часть мякоти оставляют небольшими кусочками.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/persikovyy-dzhem",
+    "twitterTitle": "Персиковый джем",
+    "twitterDescription": "Персиковый джем с мягкой фруктовой фактурой. Лимонный сок делает вкус ярче, а часть мякоти оставляют небольшими кусочками.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/persikovyy-dzhem",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/persikovyy-dzhem",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "персиковый джем",
+    "персиковый джем рецепт",
+    "персиковый джем ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "persikovyy-dzhem",
+  "name": "persikovyy-dzhem",
+  "img": null,
+  "title": "Персиковый джем",
+  "description": "Персиковый джем с мягкой фруктовой фактурой. Лимонный сок делает вкус ярче, а часть мякоти оставляют небольшими кусочками.",
+  "calories": null,
+  "preparation": 20,
+  "time": 210,
+  "level": 2,
+  "rating": 0,
+  "portions": 20,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Персики без косточек",
+      "count": 1100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля с толстым дном",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    },
+    {
+      "name": "Холодное блюдце",
+      "img": null
+    },
+    {
+      "name": "Чистые ёмкости",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Персики ошпарьте, очистите при желании и нарежьте мякоть.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте с сахаром и лимоном 25–30 минут, разминая часть плодов.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Проверьте густоту каплей на холодном блюдце: после охлаждения она должна растекаться медленно.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите в чистые термостойкие небольшие ёмкости, остудите в течение двух часов и закройте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Храните при 2–4 °C до 14 дней либо заморозьте при −18 °C до 6 месяцев, оставляя 2 см свободного места.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Мягкая кожица допустима, если нравится фактура.",
+    "Это рецепт для холодильника или морозильника. Для хранения при комнатной температуре требуется отдельно проверенный режим консервирования."
+  ]
+}

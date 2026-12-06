@@ -1,0 +1,145 @@
+{
+  "metaSeo": {
+    "title": "Алу паратха — пошаговый рецепт",
+    "description": "Индийские лепёшки с пряной картофельной начинкой. Тонкий слой теста подрумянивают на сковороде и смазывают топлёным маслом.",
+    "keywords": [
+      "алу паратха",
+      "алу паратха рецепт"
+    ],
+    "og:title": "Алу паратха",
+    "og:description": "Индийские лепёшки с пряной картофельной начинкой. Тонкий слой теста подрумянивают на сковороде и смазывают топлёным маслом.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/alu-paratha",
+    "twitterTitle": "Алу паратха",
+    "twitterDescription": "Индийские лепёшки с пряной картофельной начинкой. Тонкий слой теста подрумянивают на сковороде и смазывают топлёным маслом.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/alu-paratha",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/alu-paratha",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "алу паратха",
+    "алу паратха рецепт",
+    "алу паратха ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "alu-paratha",
+  "name": "alu-paratha",
+  "img": null,
+  "title": "Алу паратха",
+  "description": "Индийские лепёшки с пряной картофельной начинкой. Тонкий слой теста подрумянивают на сковороде и смазывают топлёным маслом.",
+  "calories": null,
+  "preparation": 15,
+  "time": 65,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука пшеничная цельнозерновая",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 180,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Картофель очищенный",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кинза",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кумин молотый",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кориандр молотый",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло топлёное",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Толкушка",
+      "img": null
+    },
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Муку замесите с водой и 3 г соли, накройте на 25 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель отварите до мягкости, обсушите, разомните с зеленью, специями и оставшейся солью, остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тесто и начинку разделите на 8 частей, заверните начинку в тесто и защипните.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Аккуратно раскатайте в лепёшки диаметром 15 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Жарьте на сухой сковороде по 2 минуты с каждой стороны, затем смажьте топлёным маслом и кратко подрумяньте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "В начинке не должно быть крупных кусочков, которые рвут оболочку."
+  ]
+}

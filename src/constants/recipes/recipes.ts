@@ -18,6 +18,8 @@ import { PASTA_NOODLES } from './pasta-noodles'
 import { LENTEN } from './lenten'
 import { QUICK } from './quick'
 import { OVEN } from './oven'
+import { SIDE_DISHES } from './side-dishes'
+import { PRESERVES } from './preserves'
 import type { RecipeEquipment } from './recipeEquipments'
 import type { RecipeIngredient } from './recipeIngredients'
 
@@ -40,6 +42,8 @@ export enum RecipeCategories {
   LENTEN = 'lenten',
   QUICK = 'quick',
   OVEN = 'oven',
+  SIDE_DISHES = 'side-dishes',
+  PRESERVES = 'preserves',
 }
 
 export interface MetaSeo {
@@ -124,6 +128,8 @@ export const RECIPES_OBJ: {
   lenten: [...LENTEN],
   quick: [...QUICK],
   oven: [...OVEN],
+  'side-dishes': [...SIDE_DISHES],
+  preserves: [...PRESERVES],
 }
 
 export const getAllRecipes = (): Recipe[] => {

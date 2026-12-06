@@ -1,0 +1,127 @@
+{
+  "metaSeo": {
+    "title": "Доса из риса и чечевицы — пошаговый рецепт",
+    "description": "Тонкие хрустящие блины из ферментированного рисово-бобового теста. Подготовка требует времени, зато готовое тесто быстро распределяется по сковороде.",
+    "keywords": [
+      "доса из риса и чечевицы",
+      "доса из риса и чечевицы рецепт"
+    ],
+    "og:title": "Доса из риса и чечевицы",
+    "og:description": "Тонкие хрустящие блины из ферментированного рисово-бобового теста. Подготовка требует времени, зато готовое тесто быстро распределяется по сковороде.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/dosa-iz-risa-i-chechevitsy",
+    "twitterTitle": "Доса из риса и чечевицы",
+    "twitterDescription": "Тонкие хрустящие блины из ферментированного рисово-бобового теста. Подготовка требует времени, зато готовое тесто быстро распределяется по сковороде.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/dosa-iz-risa-i-chechevitsy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/dosa-iz-risa-i-chechevitsy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "доса из риса и чечевицы",
+    "доса из риса и чечевицы рецепт",
+    "доса из риса и чечевицы ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "dosa-iz-risa-i-chechevitsy",
+  "name": "dosa-iz-risa-i-chechevitsy",
+  "img": null,
+  "title": "Доса из риса и чечевицы",
+  "description": "Тонкие хрустящие блины из ферментированного рисово-бобового теста. Подготовка требует времени, зато готовое тесто быстро распределяется по сковороде.",
+  "calories": null,
+  "preparation": 15,
+  "time": 1140,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Рис",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чечевица урад очищенная",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для теста",
+      "count": 450,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Две миски",
+      "img": null
+    },
+    {
+      "name": "Половник",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Рис и урад промойте отдельно, залейте обильной питьевой водой и замочите на 6 часов.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Слейте воду, измельчите крупы с указанными 450 мл свежей воды в гладкое тесто.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте в чистой миске под неплотной крышкой при 24–26 °C на 10–12 часов до пузырьков и лёгкой кислинки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посолите, размешайте и распределяйте половником тонким кругом по умеренно горячей антипригарной сковороде.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сбрызгивайте маслом по краям, пеките 2–3 минуты до румяного низа и сворачивайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Используется очищенный урад, а не красная чечевица. Остатки готового теста сразу уберите в холодильник."
+  ]
+}

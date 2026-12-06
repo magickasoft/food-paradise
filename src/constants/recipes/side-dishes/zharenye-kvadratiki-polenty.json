@@ -1,0 +1,137 @@
+{
+  "metaSeo": {
+    "title": "Жареные квадратики поленты — пошаговый рецепт",
+    "description": "Остывшая полента, нарезанная квадратами и обжаренная до корочки. Внутри кусочки остаются мягкими, с кукурузным вкусом и ароматом сыра.",
+    "keywords": [
+      "жареные квадратики поленты",
+      "жареные квадратики поленты рецепт"
+    ],
+    "og:title": "Жареные квадратики поленты",
+    "og:description": "Остывшая полента, нарезанная квадратами и обжаренная до корочки. Внутри кусочки остаются мягкими, с кукурузным вкусом и ароматом сыра.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/zharenye-kvadratiki-polenty",
+    "twitterTitle": "Жареные квадратики поленты",
+    "twitterDescription": "Остывшая полента, нарезанная квадратами и обжаренная до корочки. Внутри кусочки остаются мягкими, с кукурузным вкусом и ароматом сыра.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/zharenye-kvadratiki-polenty",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/zharenye-kvadratiki-polenty",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "жареные квадратики поленты",
+    "жареные квадратики поленты рецепт",
+    "жареные квадратики поленты ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "zharenye-kvadratiki-polenty",
+  "name": "zharenye-kvadratiki-polenty",
+  "img": null,
+  "title": "Жареные квадратики поленты",
+  "description": "Остывшая полента, нарезанная квадратами и обжаренная до корочки. Внутри кусочки остаются мягкими, с кукурузным вкусом и ароматом сыра.",
+  "calories": null,
+  "preparation": 15,
+  "time": 150,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Крупа кукурузная мелкая",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Форма",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Крупу всыпьте в кипящую подсоленную воду, варите 25–30 минут, помешивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте сливочное масло и сыр.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Распределите слоем 2 см в форме и охладите 60 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Нарежьте квадратами.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обжарьте на растительном масле по 3 минуты с каждой стороны.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Перед жаркой полента должна полностью уплотниться."
+  ]
+}

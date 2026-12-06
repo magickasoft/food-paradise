@@ -1,0 +1,174 @@
+{
+  "metaSeo": {
+    "title": "Журек на готовой ржаной закваске — пошаговый рецепт",
+    "description": "Польский суп на готовой ржаной закваске с колбасками и картофелем. Сметана смягчает кислую основу, майоран и хрен добавляют пряность.",
+    "keywords": [
+      "журек на готовой ржаной закваске",
+      "журек на готовой ржаной закваске рецепт"
+    ],
+    "og:title": "Журек на готовой ржаной закваске",
+    "og:description": "Польский суп на готовой ржаной закваске с колбасками и картофелем. Сметана смягчает кислую основу, майоран и хрен добавляют пряность.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/zhurek-na-gotovoy-rzhanoy-zakvaske",
+    "twitterTitle": "Журек на готовой ржаной закваске",
+    "twitterDescription": "Польский суп на готовой ржаной закваске с колбасками и картофелем. Сметана смягчает кислую основу, майоран и хрен добавляют пряность.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/zhurek-na-gotovoy-rzhanoy-zakvaske",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/zhurek-na-gotovoy-rzhanoy-zakvaske",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "журек на готовой ржаной закваске",
+    "журек на готовой ржаной закваске рецепт",
+    "журек на готовой ржаной закваске ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "zhurek-na-gotovoy-rzhanoy-zakvaske",
+  "name": "zhurek-na-gotovoy-rzhanoy-zakvaske",
+  "img": null,
+  "title": "Журек на готовой ржаной закваске",
+  "description": "Польский суп на готовой ржаной закваске с колбасками и картофелем. Сметана смягчает кислую основу, майоран и хрен добавляют пряность.",
+  "calories": null,
+  "preparation": 20,
+  "time": 65,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Закваска для журека жидкая готовая",
+      "count": 500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Бульон мясной",
+      "count": 1500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Колбаски белые сырые",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Бекон",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сметана",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 300,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Майоран",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Хрен готовый",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Ковш",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Бекон и лук нарежьте, обжарьте в кастрюле 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте бульон, добавьте колбаски и картофель кубиками, варите 20–25 минут до 74 °C внутри колбасок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Колбаски выньте, нарежьте и верните; яйца отдельно сварите вкрутую.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Закваску тщательно размешайте в бутылке и влейте в суп с чесноком и майораном, варите 8 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сметану разведите горячим супом, добавьте вместе с хреном и солью, подавайте с половинками яиц.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Нужна специальная жидкая закваска для супа журек, а не густая хлебная закваска."
+  ]
+}

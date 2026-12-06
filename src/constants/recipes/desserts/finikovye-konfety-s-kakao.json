@@ -1,0 +1,127 @@
+{
+  "metaSeo": {
+    "title": "Финиковые конфеты с какао — пошаговый рецепт",
+    "description": "Финиковые шарики с миндалём и какао. Сладкая мякоть сухофруктов связывает ореховую крошку без выпечки и добавления сахара.",
+    "keywords": [
+      "финиковые конфеты с какао",
+      "финиковые конфеты с какао рецепт"
+    ],
+    "og:title": "Финиковые конфеты с какао",
+    "og:description": "Финиковые шарики с миндалём и какао. Сладкая мякоть сухофруктов связывает ореховую крошку без выпечки и добавления сахара.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/finikovye-konfety-s-kakao",
+    "twitterTitle": "Финиковые конфеты с какао",
+    "twitterDescription": "Финиковые шарики с миндалём и какао. Сладкая мякоть сухофруктов связывает ореховую крошку без выпечки и добавления сахара.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/finikovye-konfety-s-kakao",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/finikovye-konfety-s-kakao",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "финиковые конфеты с какао",
+    "финиковые конфеты с какао рецепт",
+    "финиковые конфеты с какао ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dessert"
+    }
+  ],
+  "key": "finikovye-konfety-s-kakao",
+  "name": "finikovye-konfety-s-kakao",
+  "img": null,
+  "title": "Финиковые конфеты с какао",
+  "description": "Финиковые шарики с миндалём и какао. Сладкая мякоть сухофруктов связывает ореховую крошку без выпечки и добавления сахара.",
+  "calories": null,
+  "preparation": 25,
+  "time": 80,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Финики без косточек",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Миндаль",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Какао",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло кокосовое",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Контейнер",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Сухие финики замочите на 10 минут и тщательно отожмите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Миндаль измельчите в крошку.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте финики, 25 г какао, масло и соль, пробейте до липкой массы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сформуйте 24 шарика и обваляйте в остальном какао.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите 30 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Косточки перед измельчением проверьте вручную."
+  ]
+}

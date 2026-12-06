@@ -1,0 +1,119 @@
+{
+  "metaSeo": {
+    "title": "Кокосовый рис — пошаговый рецепт",
+    "description": "Рис жасмин с кокосовым молоком и мягким сладковатым вкусом. Небольшая добавка сахара подчёркивает кокос, сохраняя характер гарнира.",
+    "keywords": [
+      "кокосовый рис",
+      "кокосовый рис рецепт"
+    ],
+    "og:title": "Кокосовый рис",
+    "og:description": "Рис жасмин с кокосовым молоком и мягким сладковатым вкусом. Небольшая добавка сахара подчёркивает кокос, сохраняя характер гарнира.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kokosovyy-ris",
+    "twitterTitle": "Кокосовый рис",
+    "twitterDescription": "Рис жасмин с кокосовым молоком и мягким сладковатым вкусом. Небольшая добавка сахара подчёркивает кокос, сохраняя характер гарнира.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kokosovyy-ris",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kokosovyy-ris",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кокосовый рис",
+    "кокосовый рис рецепт",
+    "кокосовый рис ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "kokosovyy-ris",
+  "name": "kokosovyy-ris",
+  "img": null,
+  "title": "Кокосовый рис",
+  "description": "Рис жасмин с кокосовым молоком и мягким сладковатым вкусом. Небольшая добавка сахара подчёркивает кокос, сохраняя характер гарнира.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Рис жасмин",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко кокосовое",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Рис тщательно промойте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте воду, кокосовое молоко, соль и сахар.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте рис и доведите до кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Готовьте под крышкой 15 минут на минимальном огне.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите без нагрева 10 минут и перемешайте вилкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Кокосовое молоко перед отмериванием размешайте."
+  ]
+}

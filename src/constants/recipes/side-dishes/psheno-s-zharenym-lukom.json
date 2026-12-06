@@ -1,0 +1,129 @@
+{
+  "metaSeo": {
+    "title": "Пшено с жареным луком — пошаговый рецепт",
+    "description": "Пшённая крупа с золотистым луком. Предварительное промывание горячей водой помогает убрать горечь, а масло смягчает вкус готового гарнира.",
+    "keywords": [
+      "пшено с жареным луком",
+      "пшено с жареным луком рецепт"
+    ],
+    "og:title": "Пшено с жареным луком",
+    "og:description": "Пшённая крупа с золотистым луком. Предварительное промывание горячей водой помогает убрать горечь, а масло смягчает вкус готового гарнира.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/psheno-s-zharenym-lukom",
+    "twitterTitle": "Пшено с жареным луком",
+    "twitterDescription": "Пшённая крупа с золотистым луком. Предварительное промывание горячей водой помогает убрать горечь, а масло смягчает вкус готового гарнира.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/psheno-s-zharenym-lukom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/psheno-s-zharenym-lukom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "пшено с жареным луком",
+    "пшено с жареным луком рецепт",
+    "пшено с жареным луком ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "psheno-s-zharenym-lukom",
+  "name": "psheno-s-zharenym-lukom",
+  "img": null,
+  "title": "Пшено с жареным луком",
+  "description": "Пшённая крупа с золотистым луком. Предварительное промывание горячей водой помогает убрать горечь, а масло смягчает вкус готового гарнира.",
+  "calories": null,
+  "preparation": 15,
+  "time": 50,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Пшено",
+      "count": 280,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 700,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Пшено тщательно промойте и обдайте кипятком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите в воде с солью под крышкой 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук нарежьте и обжарьте в растительном масле 12 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте лук и сливочное масло в крупу.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Настаивайте 10 минут без нагрева.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Ошпаривание уменьшает возможную горечь крупы."
+  ]
+}

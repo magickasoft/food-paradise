@@ -1,0 +1,171 @@
+{
+  "metaSeo": {
+    "title": "Мастава — пошаговый рецепт",
+    "description": "Узбекский рисовый суп с говядиной и мелко нарезанными овощами. Сначала готовят мясную основу, затем добавляют картофель и крупу.",
+    "keywords": [
+      "мастава",
+      "мастава рецепт"
+    ],
+    "og:title": "Мастава",
+    "og:description": "Узбекский рисовый суп с говядиной и мелко нарезанными овощами. Сначала готовят мясную основу, затем добавляют картофель и крупу.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/mastava",
+    "twitterTitle": "Мастава",
+    "twitterDescription": "Узбекский рисовый суп с говядиной и мелко нарезанными овощами. Сначала готовят мясную основу, затем добавляют картофель и крупу.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mastava",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mastava",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "мастава",
+    "мастава рецепт",
+    "мастава ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "mastava",
+  "name": "mastava",
+  "img": null,
+  "title": "Мастава",
+  "description": "Узбекский рисовый суп с говядиной и мелко нарезанными овощами. Сначала готовят мясную основу, затем добавляют картофель и крупу.",
+  "calories": null,
+  "preparation": 20,
+  "time": 100,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Говядина",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Рис",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец сладкий",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1900,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Зира",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кориандр молотый",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 11,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кинза",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Казан",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Шумовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Мясо и овощи нарежьте небольшими кубиками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В казане разогрейте масло, обжарьте мясо 7 минут, добавьте лук и морковь на 6 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте перец, томаты и специи, готовьте 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте водой, посолите и варите 35 минут до мягкости мяса.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте картофель и промытый рис, варите ещё 20 минут и посыпьте кинзой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Небольшая нарезка отличает этот суп от шурпы и помогает равномерно распределить рис и овощи."
+  ]
+}

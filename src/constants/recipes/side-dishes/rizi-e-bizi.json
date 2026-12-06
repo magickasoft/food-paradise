@@ -1,0 +1,141 @@
+{
+  "metaSeo": {
+    "title": "Ризи-э-бизи — пошаговый рецепт",
+    "description": "Итальянский рис с зелёным горошком, пармезаном и петрушкой. Блюдо оставляют более текучим, чем привычное ризотто, и подают сразу после приготовления.",
+    "keywords": [
+      "ризи-э-бизи",
+      "ризи-э-бизи рецепт"
+    ],
+    "og:title": "Ризи-э-бизи",
+    "og:description": "Итальянский рис с зелёным горошком, пармезаном и петрушкой. Блюдо оставляют более текучим, чем привычное ризотто, и подают сразу после приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/rizi-e-bizi",
+    "twitterTitle": "Ризи-э-бизи",
+    "twitterDescription": "Итальянский рис с зелёным горошком, пармезаном и петрушкой. Блюдо оставляют более текучим, чем привычное ризотто, и подают сразу после приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/rizi-e-bizi",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/rizi-e-bizi",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "ризи-э-бизи",
+    "ризи-э-бизи рецепт",
+    "ризи-э-бизи ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "rizi-e-bizi",
+  "name": "rizi-e-bizi",
+  "img": null,
+  "title": "Ризи-э-бизи",
+  "description": "Итальянский рис с зелёным горошком, пармезаном и петрушкой. Блюдо оставляют более текучим, чем привычное ризотто, и подают сразу после приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Рис арборио",
+      "count": 280,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горошек",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Бульон овощной несолёный",
+      "count": 1100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Кастрюля для бульона",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук томите на 30 г масла 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте рис, прогрейте 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Подливайте горячий бульон порциями 18–20 минут, в середине добавьте горошек.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посолите, снимите с огня и вмешайте масло с сыром.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте петрушку, подавайте чуть жиже обычного ризотто.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Рис должен оставаться слегка упругим внутри."
+  ]
+}

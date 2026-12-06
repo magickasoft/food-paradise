@@ -1,0 +1,133 @@
+{
+  "metaSeo": {
+    "title": "Хашбраун на завтрак — пошаговый рецепт",
+    "description": "Хрустящие картофельные оладьи без яиц и муки. Небольшая добавка крахмала связывает отжатую стружку в плоские аккуратные овалы.",
+    "keywords": [
+      "хашбраун на завтрак",
+      "хашбраун на завтрак рецепт"
+    ],
+    "og:title": "Хашбраун на завтрак",
+    "og:description": "Хрустящие картофельные оладьи без яиц и муки. Небольшая добавка крахмала связывает отжатую стружку в плоские аккуратные овалы.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/hashbraun-na-zavtrak",
+    "twitterTitle": "Хашбраун на завтрак",
+    "twitterDescription": "Хрустящие картофельные оладьи без яиц и муки. Небольшая добавка крахмала связывает отжатую стружку в плоские аккуратные овалы.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/hashbraun-na-zavtrak",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/hashbraun-na-zavtrak",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "хашбраун на завтрак",
+    "хашбраун на завтрак рецепт",
+    "хашбраун на завтрак ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "hashbraun-na-zavtrak",
+  "name": "hashbraun-na-zavtrak",
+  "img": null,
+  "title": "Хашбраун на завтрак",
+  "description": "Хрустящие картофельные оладьи без яиц и муки. Небольшая добавка крахмала связывает отжатую стружку в плоские аккуратные овалы.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Картофель очищенный",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал картофельный",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук сушёный",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец чёрный",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Полотенце",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель натрите крупно и быстро промойте холодной водой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Очень хорошо отожмите через полотенце.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с крахмалом, солью, перцем и сушёным луком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сформуйте 8 плоских овалов и жарьте на масле по 5–6 минут с каждой стороны на среднем огне.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выложите на бумагу, проверьте мягкость середины и подавайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Отжатая масса должна рассыпаться, а не выделять воду при нажатии."
+  ]
+}

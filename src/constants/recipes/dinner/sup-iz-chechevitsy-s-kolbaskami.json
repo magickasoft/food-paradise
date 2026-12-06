@@ -1,0 +1,169 @@
+{
+  "metaSeo": {
+    "title": "Суп из чечевицы с колбасками — пошаговый рецепт",
+    "description": "Густой чечевичный суп с колбасками и томатами. Зелёная чечевица остаётся целой, а мясной сок обогащает овощную основу.",
+    "keywords": [
+      "суп из чечевицы с колбасками",
+      "суп из чечевицы с колбасками рецепт"
+    ],
+    "og:title": "Суп из чечевицы с колбасками",
+    "og:description": "Густой чечевичный суп с колбасками и томатами. Зелёная чечевица остаётся целой, а мясной сок обогащает овощную основу.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sup-iz-chechevitsy-s-kolbaskami",
+    "twitterTitle": "Суп из чечевицы с колбасками",
+    "twitterDescription": "Густой чечевичный суп с колбасками и томатами. Зелёная чечевица остаётся целой, а мясной сок обогащает овощную основу.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sup-iz-chechevitsy-s-kolbaskami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sup-iz-chechevitsy-s-kolbaskami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "суп из чечевицы с колбасками",
+    "суп из чечевицы с колбасками рецепт",
+    "суп из чечевицы с колбасками ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "sup-iz-chechevitsy-s-kolbaskami",
+  "name": "sup-iz-chechevitsy-s-kolbaskami",
+  "img": null,
+  "title": "Суп из чечевицы с колбасками",
+  "description": "Густой чечевичный суп с колбасками и томатами. Зелёная чечевица остаётся целой, а мясной сок обогащает овощную основу.",
+  "calories": null,
+  "preparation": 20,
+  "time": 65,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Чечевица зелёная",
+      "count": 220,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Колбаски сырые",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты резаные",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сельдерей стеблевой",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Бульон куриный",
+      "count": 1700,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Тимьян",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Колбаски обжарьте в масле 5 минут, выньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В той же кастрюле обжарьте нарезанные лук, морковь и сельдерей 7 минут, добавьте чеснок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Всыпьте промытую чечевицу, влейте бульон и добавьте тимьян, варите 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Верните колбаски, добавьте томаты и соль, готовьте ещё 15–20 минут до мягкости чечевицы и 74 °C внутри колбасок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Колбаски нарежьте, верните и посыпьте петрушкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Зелёная чечевица сохраняет форму лучше красной."
+  ]
+}

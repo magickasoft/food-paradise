@@ -1,0 +1,129 @@
+{
+  "metaSeo": {
+    "title": "Шпинат в сливках — пошаговый рецепт",
+    "description": "Шпинат в густом сливочном соусе с мускатным орехом. Зелень сначала освобождают от лишней жидкости, чтобы гарнир не стал водянистым.",
+    "keywords": [
+      "шпинат в сливках",
+      "шпинат в сливках рецепт"
+    ],
+    "og:title": "Шпинат в сливках",
+    "og:description": "Шпинат в густом сливочном соусе с мускатным орехом. Зелень сначала освобождают от лишней жидкости, чтобы гарнир не стал водянистым.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/shpinat-v-slivkah",
+    "twitterTitle": "Шпинат в сливках",
+    "twitterDescription": "Шпинат в густом сливочном соусе с мускатным орехом. Зелень сначала освобождают от лишней жидкости, чтобы гарнир не стал водянистым.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/shpinat-v-slivkah",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/shpinat-v-slivkah",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "шпинат в сливках",
+    "шпинат в сливках рецепт",
+    "шпинат в сливках ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "shpinat-v-slivkah",
+  "name": "shpinat-v-slivkah",
+  "img": null,
+  "title": "Шпинат в сливках",
+  "description": "Шпинат в густом сливочном соусе с мускатным орехом. Зелень сначала освобождают от лишней жидкости, чтобы гарнир не стал водянистым.",
+  "calories": null,
+  "preparation": 15,
+  "time": 25,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Шпинат",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 20%",
+      "count": 220,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мускатный орех",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Шпинат промойте и прогрейте партиями до увядания.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Откиньте и слегка отожмите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Чеснок прогрейте в масле 20 секунд.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте сливки, соль и мускат, уварите 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Верните шпинат и готовьте 2 минуты.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Излишек жидкости со шпината нужно удалить заранее."
+  ]
+}

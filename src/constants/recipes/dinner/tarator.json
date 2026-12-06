@@ -1,0 +1,145 @@
+{
+  "metaSeo": {
+    "title": "Таратор — пошаговый рецепт",
+    "description": "Холодный болгарский суп с йогуртом, огурцами и грецкими орехами. Чеснок и укроп создают свежий аромат после выдержки в холодильнике.",
+    "keywords": [
+      "таратор",
+      "таратор рецепт"
+    ],
+    "og:title": "Таратор",
+    "og:description": "Холодный болгарский суп с йогуртом, огурцами и грецкими орехами. Чеснок и укроп создают свежий аромат после выдержки в холодильнике.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/tarator",
+    "twitterTitle": "Таратор",
+    "twitterDescription": "Холодный болгарский суп с йогуртом, огурцами и грецкими орехами. Чеснок и укроп создают свежий аромат после выдержки в холодильнике.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tarator",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tarator",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "таратор",
+    "таратор рецепт",
+    "таратор ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "tarator",
+  "name": "tarator",
+  "img": null,
+  "title": "Таратор",
+  "description": "Холодный болгарский суп с йогуртом, огурцами и грецкими орехами. Чеснок и укроп создают свежий аромат после выдержки в холодильнике.",
+  "calories": null,
+  "preparation": 20,
+  "time": 80,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Йогурт натуральный",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода холодная питьевая",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Огурцы",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Орехи грецкие",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Укроп",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Огурцы нарежьте мелкими кубиками, чеснок разотрите с солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Орехи порубите, укроп измельчите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Йогурт венчиком смешайте с холодной питьевой водой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте огурцы, чеснок, орехи, укроп и масло.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите час и размешайте перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Густоту регулируйте водой в зависимости от плотности йогурта."
+  ]
+}

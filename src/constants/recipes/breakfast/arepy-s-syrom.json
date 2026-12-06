@@ -1,0 +1,133 @@
+{
+  "metaSeo": {
+    "title": "Арепы с сыром — пошаговый рецепт",
+    "description": "Кукурузные лепёшки с сырной начинкой. Для правильной текстуры используют предварительно варёную муку масарепа, а середину допекают в духовке.",
+    "keywords": [
+      "арепы с сыром",
+      "арепы с сыром рецепт"
+    ],
+    "og:title": "Арепы с сыром",
+    "og:description": "Кукурузные лепёшки с сырной начинкой. Для правильной текстуры используют предварительно варёную муку масарепа, а середину допекают в духовке.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/arepy-s-syrom",
+    "twitterTitle": "Арепы с сыром",
+    "twitterDescription": "Кукурузные лепёшки с сырной начинкой. Для правильной текстуры используют предварительно варёную муку масарепа, а середину допекают в духовке.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/arepy-s-syrom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/arepy-s-syrom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "арепы с сыром",
+    "арепы с сыром рецепт",
+    "арепы с сыром ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "arepy-s-syrom",
+  "name": "arepy-s-syrom",
+  "img": null,
+  "title": "Арепы с сыром",
+  "description": "Кукурузные лепёшки с сырной начинкой. Для правильной текстуры используют предварительно варёную муку масарепа, а середину допекают в духовке.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука кукурузная предварительно варёная",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода тёплая",
+      "count": 330,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сыр моцарелла плотный",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "В тёплой воде растворите соль и вмешайте предварительно варёную кукурузную муку.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте на 10 минут, затем вмешайте мягкое сливочное масло.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сформуйте 8 лепёшек толщиной 1,5 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Подрумяньте на растительном масле по 5 минут с каждой стороны, затем допеките при 180 °C 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Горячие арепы надрежьте сбоку и наполните тёртой моцареллой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Обычная кукурузная мука не заменяет предварительно варёную масарепу."
+  ]
+}

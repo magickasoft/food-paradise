@@ -1,0 +1,169 @@
+{
+  "metaSeo": {
+    "title": "Том кха гай — пошаговый рецепт",
+    "description": "Кокосовый суп с курицей, галангалом и лемонграссом. Лайм вводят после снятия с огня, сохраняя его свежую кислую ноту.",
+    "keywords": [
+      "том кха гай",
+      "том кха гай рецепт"
+    ],
+    "og:title": "Том кха гай",
+    "og:description": "Кокосовый суп с курицей, галангалом и лемонграссом. Лайм вводят после снятия с огня, сохраняя его свежую кислую ноту.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/tom-kha-gay",
+    "twitterTitle": "Том кха гай",
+    "twitterDescription": "Кокосовый суп с курицей, галангалом и лемонграссом. Лайм вводят после снятия с огня, сохраняя его свежую кислую ноту.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tom-kha-gay",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tom-kha-gay",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "том кха гай",
+    "том кха гай рецепт",
+    "том кха гай ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "tom-kha-gay",
+  "name": "tom-kha-gay",
+  "img": null,
+  "title": "Том кха гай",
+  "description": "Кокосовый суп с курицей, галангалом и лемонграссом. Лайм вводят после снятия с огня, сохраняя его свежую кислую ноту.",
+  "calories": null,
+  "preparation": 20,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Куриное филе",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко кокосовое",
+      "count": 800,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Бульон куриный",
+      "count": 500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Шампиньоны",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Галангал",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лемонграсс",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Листья макрут-лайма",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соус рыбный",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец чили",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кинза",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лемонграсс раздавите и разрежьте, галангал нарежьте пластинками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В бульон добавьте ароматические стебли, листья и галангал, варите 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте кокосовое молоко, добавьте грибы и тонко нарезанную курицу.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "На слабом огне готовьте 10–12 минут до 74 °C в курице, добавьте рыбный соус, сахар и чили.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимите, добавьте лайм и кинзу; жёсткие ароматические части выньте перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Кокосовое молоко не кипятите бурно, чтобы оно сохранило ровную текстуру."
+  ]
+}

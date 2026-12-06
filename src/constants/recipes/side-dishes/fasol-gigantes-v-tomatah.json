@@ -1,0 +1,141 @@
+{
+  "metaSeo": {
+    "title": "Фасоль гигантес в томатах — пошаговый рецепт",
+    "description": "Крупная белая фасоль, запечённая в томатном соусе. Морковь, лук и чеснок делают основу гуще, а петрушку добавляют уже после духовки.",
+    "keywords": [
+      "фасоль гигантес в томатах",
+      "фасоль гигантес в томатах рецепт"
+    ],
+    "og:title": "Фасоль гигантес в томатах",
+    "og:description": "Крупная белая фасоль, запечённая в томатном соусе. Морковь, лук и чеснок делают основу гуще, а петрушку добавляют уже после духовки.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/fasol-gigantes-v-tomatah",
+    "twitterTitle": "Фасоль гигантес в томатах",
+    "twitterDescription": "Крупная белая фасоль, запечённая в томатном соусе. Морковь, лук и чеснок делают основу гуще, а петрушку добавляют уже после духовки.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/fasol-gigantes-v-tomatah",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/fasol-gigantes-v-tomatah",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "фасоль гигантес в томатах",
+    "фасоль гигантес в томатах рецепт",
+    "фасоль гигантес в томатах ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "fasol-gigantes-v-tomatah",
+  "name": "fasol-gigantes-v-tomatah",
+  "img": null,
+  "title": "Фасоль гигантес в томатах",
+  "description": "Крупная белая фасоль, запечённая в томатном соусе. Морковь, лук и чеснок делают основу гуще, а петрушку добавляют уже после духовки.",
+  "calories": null,
+  "preparation": 15,
+  "time": 80,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Фасоль белая крупная варёная",
+      "count": 750,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты протёртые",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Форма",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук и морковь томите в масле 8 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте чеснок и томаты, тушите 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с готовой фасолью и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите в форму, запекайте при 180 °C 35 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте петрушку и подавайте тёплой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Нужна уже сваренная крупная фасоль."
+  ]
+}

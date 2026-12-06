@@ -1,0 +1,113 @@
+{
+  "metaSeo": {
+    "title": "Тыквенное пюре для заморозки — пошаговый рецепт",
+    "description": "Тыквенное пюре без сахара и специй. Запечённую мякоть измельчают и замораживают, оставляя возможность использовать её в сладких и солёных блюдах.",
+    "keywords": [
+      "тыквенное пюре для заморозки",
+      "тыквенное пюре для заморозки рецепт"
+    ],
+    "og:title": "Тыквенное пюре для заморозки",
+    "og:description": "Тыквенное пюре без сахара и специй. Запечённую мякоть измельчают и замораживают, оставляя возможность использовать её в сладких и солёных блюдах.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/tykvennoe-pyure-dlya-zamorozki",
+    "twitterTitle": "Тыквенное пюре для заморозки",
+    "twitterDescription": "Тыквенное пюре без сахара и специй. Запечённую мякоть измельчают и замораживают, оставляя возможность использовать её в сладких и солёных блюдах.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tykvennoe-pyure-dlya-zamorozki",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tykvennoe-pyure-dlya-zamorozki",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "тыквенное пюре для заморозки",
+    "тыквенное пюре для заморозки рецепт",
+    "тыквенное пюре для заморозки ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "tykvennoe-pyure-dlya-zamorozki",
+  "name": "tykvennoe-pyure-dlya-zamorozki",
+  "img": null,
+  "title": "Тыквенное пюре для заморозки",
+  "description": "Тыквенное пюре без сахара и специй. Запечённую мякоть измельчают и замораживают, оставляя возможность использовать её в сладких и солёных блюдах.",
+  "calories": null,
+  "preparation": 20,
+  "time": 300,
+  "level": 2,
+  "rating": 0,
+  "portions": 15,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тыква очищенная",
+      "count": 2000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Форма",
+      "img": null
+    },
+    {
+      "name": "Фольга",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Тыкву нарежьте кубиками 3 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Положите в форму с водой и накройте фольгой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Запекайте при 190 °C 45–60 минут до полной мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Отцедите лишнюю влагу, измельчите и быстро остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите тонкими порциями, заморозьте при −18 °C до 6 месяцев.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Подпишите массу порции для будущей выпечки и супов."
+  ]
+}

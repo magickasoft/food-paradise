@@ -1,0 +1,140 @@
+{
+  "metaSeo": {
+    "title": "Картофель дофин — пошаговый рецепт",
+    "description": "Небольшие картофельные шарики из пюре и заварного теста. Во фритюре они увеличиваются, приобретая лёгкую середину и золотистую оболочку.",
+    "keywords": [
+      "картофель дофин",
+      "картофель дофин рецепт"
+    ],
+    "og:title": "Картофель дофин",
+    "og:description": "Небольшие картофельные шарики из пюре и заварного теста. Во фритюре они увеличиваются, приобретая лёгкую середину и золотистую оболочку.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kartofel-dofin",
+    "twitterTitle": "Картофель дофин",
+    "twitterDescription": "Небольшие картофельные шарики из пюре и заварного теста. Во фритюре они увеличиваются, приобретая лёгкую середину и золотистую оболочку.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kartofel-dofin",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kartofel-dofin",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "картофель дофин",
+    "картофель дофин рецепт",
+    "картофель дофин ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "kartofel-dofin",
+  "name": "kartofel-dofin",
+  "img": null,
+  "title": "Картофель дофин",
+  "description": "Небольшие картофельные шарики из пюре и заварного теста. Во фритюре они увеличиваются, приобретая лёгкую середину и золотистую оболочку.",
+  "calories": null,
+  "preparation": 15,
+  "time": 80,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Картофель",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Масло растительное для фритюра",
+      "count": 1000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Фритюрница",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель отварите и протрите сухим пюре.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вскипятите воду с маслом и солью, всыпьте муку и заварите 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Остудите 5 минут, постепенно вмешайте яйца.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините с пюре и двумя ложками сформуйте небольшие шарики.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Жарьте при 175 °C 4–5 минут, обсушите на решётке.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Заготовки увеличиваются в масле, не делайте их крупными."
+  ]
+}

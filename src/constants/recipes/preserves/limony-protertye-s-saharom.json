@@ -1,0 +1,113 @@
+{
+  "metaSeo": {
+    "title": "Лимоны, протёртые с сахаром — пошаговый рецепт",
+    "description": "Лимоны, измельчённые с кожурой и сахаром. Небольшие порции держат на холоде и используют для чая, напитков или фруктовых соусов.",
+    "keywords": [
+      "лимоны, протёртые с сахаром",
+      "лимоны, протёртые с сахаром рецепт"
+    ],
+    "og:title": "Лимоны, протёртые с сахаром",
+    "og:description": "Лимоны, измельчённые с кожурой и сахаром. Небольшие порции держат на холоде и используют для чая, напитков или фруктовых соусов.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/limony-protertye-s-saharom",
+    "twitterTitle": "Лимоны, протёртые с сахаром",
+    "twitterDescription": "Лимоны, измельчённые с кожурой и сахаром. Небольшие порции держат на холоде и используют для чая, напитков или фруктовых соусов.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/limony-protertye-s-saharom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/limony-protertye-s-saharom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "лимоны, протёртые с сахаром",
+    "лимоны, протёртые с сахаром рецепт",
+    "лимоны, протёртые с сахаром ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "limony-protertye-s-saharom",
+  "name": "limony-protertye-s-saharom",
+  "img": null,
+  "title": "Лимоны, протёртые с сахаром",
+  "description": "Лимоны, измельчённые с кожурой и сахаром. Небольшие порции держат на холоде и используют для чая, напитков или фруктовых соусов.",
+  "calories": null,
+  "preparation": 20,
+  "time": 90,
+  "level": 2,
+  "rating": 0,
+  "portions": 20,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Лимоны",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Чистые ёмкости",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лимоны тщательно вымойте и ошпарьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Срежьте концы, нарежьте и удалите все косточки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Измельчите вместе с кожурой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Перемешайте с сахаром и оставьте на 20 минут, снова размешайте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Уберите в холодильник и используйте за две недели либо заморозьте порциями.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Толстый белый слой кожуры можно частично удалить для меньшей горечи."
+  ]
+}

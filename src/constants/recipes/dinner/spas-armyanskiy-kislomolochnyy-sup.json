@@ -1,0 +1,158 @@
+{
+  "metaSeo": {
+    "title": "Спас — армянский кисломолочный суп — пошаговый рецепт",
+    "description": "Армянский кисломолочный суп с пшеницей дзавар и мятой. Готовую крупу соединяют с нагретой основой из мацони и добавляют обжаренный лук.",
+    "keywords": [
+      "спас — армянский кисломолочный суп",
+      "спас — армянский кисломолочный суп рецепт"
+    ],
+    "og:title": "Спас — армянский кисломолочный суп",
+    "og:description": "Армянский кисломолочный суп с пшеницей дзавар и мятой. Готовую крупу соединяют с нагретой основой из мацони и добавляют обжаренный лук.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/spas-armyanskiy-kislomolochnyy-sup",
+    "twitterTitle": "Спас — армянский кисломолочный суп",
+    "twitterDescription": "Армянский кисломолочный суп с пшеницей дзавар и мятой. Готовую крупу соединяют с нагретой основой из мацони и добавляют обжаренный лук.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/spas-armyanskiy-kislomolochnyy-sup",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/spas-armyanskiy-kislomolochnyy-sup",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "спас — армянский кисломолочный суп",
+    "спас — армянский кисломолочный суп рецепт",
+    "спас — армянский кисломолочный суп ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "spas-armyanskiy-kislomolochnyy-sup",
+  "name": "spas-armyanskiy-kislomolochnyy-sup",
+  "img": null,
+  "title": "Спас — армянский кисломолочный суп",
+  "description": "Армянский кисломолочный суп с пшеницей дзавар и мятой. Готовую крупу соединяют с нагретой основой из мацони и добавляют обжаренный лук.",
+  "calories": null,
+  "preparation": 20,
+  "time": 65,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мацони",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1200,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Пшеница дзавар",
+      "count": 160,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кинза",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мята сушёная",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Две кастрюли",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Дзавар промойте и отварите в отдельной воде 35–45 минут до мягкости, отцедите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В кастрюле смешайте мацони, яйцо, муку и отмеренную воду венчиком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Нагревайте до первых пузырьков, непрерывно перемешивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте готовую пшеницу и варите 8 минут; отдельно обжарьте измельчённый лук в масле до мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте лук, мяту, соль и кинзу, прогрейте минуту.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Дзавар — обработанная пшеница; время варки уточняйте по упаковке, обычное цельное зерно готовится дольше."
+  ]
+}

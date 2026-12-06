@@ -1,0 +1,131 @@
+{
+  "metaSeo": {
+    "title": "Шампиньоны с чесночным маслом — пошаговый рецепт",
+    "description": "Румяные шампиньоны с чесночным маслом и петрушкой. Обжаривание партиями позволяет испарить влагу и получить выразительную корочку.",
+    "keywords": [
+      "шампиньоны с чесночным маслом",
+      "шампиньоны с чесночным маслом рецепт"
+    ],
+    "og:title": "Шампиньоны с чесночным маслом",
+    "og:description": "Румяные шампиньоны с чесночным маслом и петрушкой. Обжаривание партиями позволяет испарить влагу и получить выразительную корочку.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/shampinony-s-chesnochnym-maslom",
+    "twitterTitle": "Шампиньоны с чесночным маслом",
+    "twitterDescription": "Румяные шампиньоны с чесночным маслом и петрушкой. Обжаривание партиями позволяет испарить влагу и получить выразительную корочку.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/shampinony-s-chesnochnym-maslom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/shampinony-s-chesnochnym-maslom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "шампиньоны с чесночным маслом",
+    "шампиньоны с чесночным маслом рецепт",
+    "шампиньоны с чесночным маслом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "shampinony-s-chesnochnym-maslom",
+  "name": "shampinony-s-chesnochnym-maslom",
+  "img": null,
+  "title": "Шампиньоны с чесночным маслом",
+  "description": "Румяные шампиньоны с чесночным маслом и петрушкой. Обжаривание партиями позволяет испарить влагу и получить выразительную корочку.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Шампиньоны",
+      "count": 900,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 65,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Широкая сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Грибы протрите, крупные разрежьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обжарьте в растительном масле двумя партиями по 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Верните всё на сковороду.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте сливочное масло, чеснок, соль и перец, готовьте 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте петрушку и подавайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не солите в самом начале, чтобы грибы лучше подрумянились."
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "metaSeo": {
+    "title": "Чешские кнедлики с клубникой — пошаговый рецепт",
+    "description": "Творожные кнедлики с целой клубникой внутри. Их отваривают в воде и подают со сливочным маслом, сахаром и сметаной.",
+    "keywords": [
+      "чешские кнедлики с клубникой",
+      "чешские кнедлики с клубникой рецепт"
+    ],
+    "og:title": "Чешские кнедлики с клубникой",
+    "og:description": "Творожные кнедлики с целой клубникой внутри. Их отваривают в воде и подают со сливочным маслом, сахаром и сметаной.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/cheshskie-knedliki-s-klubnikoy",
+    "twitterTitle": "Чешские кнедлики с клубникой",
+    "twitterDescription": "Творожные кнедлики с целой клубникой внутри. Их отваривают в воде и подают со сливочным маслом, сахаром и сметаной.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/cheshskie-knedliki-s-klubnikoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/cheshskie-knedliki-s-klubnikoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "чешские кнедлики с клубникой",
+    "чешские кнедлики с клубникой рецепт",
+    "чешские кнедлики с клубникой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "cheshskie-knedliki-s-klubnikoy",
+  "name": "cheshskie-knedliki-s-klubnikoy",
+  "img": null,
+  "title": "Чешские кнедлики с клубникой",
+  "description": "Творожные кнедлики с целой клубникой внутри. Их отваривают в воде и подают со сливочным маслом, сахаром и сметаной.",
+  "calories": null,
+  "preparation": 15,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Творог сухой",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Клубника",
+      "count": 240,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сметана",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Шумовка",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Творог смешайте с яйцом, 20 г мягкого масла, мукой и солью до мягкого теста.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разделите на 12 частей, в каждую заверните целую сухую клубнику.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В широкой кастрюле вскипятите воду и опускайте кнедлики партиями.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "После всплытия варите при слабом кипении 5–6 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Полейте оставшимся растопленным маслом, подайте со сметаной и сахаром.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Мокрые ягоды мешают надёжно защипнуть тесто."
+  ]
+}

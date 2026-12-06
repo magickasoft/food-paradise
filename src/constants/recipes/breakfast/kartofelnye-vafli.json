@@ -1,0 +1,146 @@
+{
+  "metaSeo": {
+    "title": "Картофельные вафли — пошаговый рецепт",
+    "description": "Картофельные вафли с луком и сыром. Хорошо отжатая стружка запекается тонким слоем между горячими панелями вафельницы.",
+    "keywords": [
+      "картофельные вафли",
+      "картофельные вафли рецепт"
+    ],
+    "og:title": "Картофельные вафли",
+    "og:description": "Картофельные вафли с луком и сыром. Хорошо отжатая стружка запекается тонким слоем между горячими панелями вафельницы.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kartofelnye-vafli",
+    "twitterTitle": "Картофельные вафли",
+    "twitterDescription": "Картофельные вафли с луком и сыром. Хорошо отжатая стружка запекается тонким слоем между горячими панелями вафельницы.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kartofelnye-vafli",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kartofelnye-vafli",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "картофельные вафли",
+    "картофельные вафли рецепт",
+    "картофельные вафли ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "kartofelnye-vafli",
+  "name": "kartofelnye-vafli",
+  "img": null,
+  "title": "Картофельные вафли",
+  "description": "Картофельные вафли с луком и сыром. Хорошо отжатая стружка запекается тонким слоем между горячими панелями вафельницы.",
+  "calories": null,
+  "preparation": 15,
+  "time": 35,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Картофель очищенный",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 100,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сыр твёрдый",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец чёрный",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Вафельница",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Полотенце",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель и лук натрите мелко и тщательно отожмите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте яйца, муку, тёртый сыр, соль и перец.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разогрейте вафельницу и смажьте часть панелей маслом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выкладывайте тонким слоем и готовьте 7–9 минут до полного размягчения картофеля.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимайте лопаткой и подавайте сразу, повторяя с оставшейся массой и маслом.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не делайте толстые вафли: сырая картошка в середине готовится медленнее корочки."
+  ]
+}

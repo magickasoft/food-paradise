@@ -1,0 +1,155 @@
+{
+  "metaSeo": {
+    "title": "Свекольная икра — пошаговый рецепт",
+    "description": "Свекольная икра с морковью и томатной пастой. Натёртые корнеплоды долго тушат до мягкости, получая густую овощную заготовку.",
+    "keywords": [
+      "свекольная икра",
+      "свекольная икра рецепт"
+    ],
+    "og:title": "Свекольная икра",
+    "og:description": "Свекольная икра с морковью и томатной пастой. Натёртые корнеплоды долго тушат до мягкости, получая густую овощную заготовку.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/svekolnaya-ikra",
+    "twitterTitle": "Свекольная икра",
+    "twitterDescription": "Свекольная икра с морковью и томатной пастой. Натёртые корнеплоды долго тушат до мягкости, получая густую овощную заготовку.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/svekolnaya-ikra",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/svekolnaya-ikra",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "свекольная икра",
+    "свекольная икра рецепт",
+    "свекольная икра ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "svekolnaya-ikra",
+  "name": "svekolnaya-ikra",
+  "img": null,
+  "title": "Свекольная икра",
+  "description": "Свекольная икра с морковью и томатной пастой. Натёртые корнеплоды долго тушат до мягкости, получая густую овощную заготовку.",
+  "calories": null,
+  "preparation": 20,
+  "time": 240,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Свёкла очищенная",
+      "count": 1400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томатная паста",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 90,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 22,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Уксус 5%",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Свёклу и морковь крупно натрите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук обжарьте в масле 8 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте корнеплоды и воду, тушите под крышкой 35 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте пасту, соль, сахар и уксус, готовьте ещё 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите, храните в холодильнике до трёх суток либо заморозьте до 3 месяцев.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Свёкла должна полностью размягчиться."
+  ]
+}

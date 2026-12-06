@@ -1,0 +1,129 @@
+{
+  "metaSeo": {
+    "title": "Овсяная каша со стальным зерном — пошаговый рецепт",
+    "description": "Каша из дроблёного овса с кленовым сиропом. Зёрна готовятся дольше хлопьев и сохраняют лёгкую упругость в сливочной основе.",
+    "keywords": [
+      "овсяная каша со стальным зерном",
+      "овсяная каша со стальным зерном рецепт"
+    ],
+    "og:title": "Овсяная каша со стальным зерном",
+    "og:description": "Каша из дроблёного овса с кленовым сиропом. Зёрна готовятся дольше хлопьев и сохраняют лёгкую упругость в сливочной основе.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/ovsyanaya-kasha-so-stalnym-zernom",
+    "twitterTitle": "Овсяная каша со стальным зерном",
+    "twitterDescription": "Каша из дроблёного овса с кленовым сиропом. Зёрна готовятся дольше хлопьев и сохраняют лёгкую упругость в сливочной основе.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ovsyanaya-kasha-so-stalnym-zernom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ovsyanaya-kasha-so-stalnym-zernom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "овсяная каша со стальным зерном",
+    "овсяная каша со стальным зерном рецепт",
+    "овсяная каша со стальным зерном ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "ovsyanaya-kasha-so-stalnym-zernom",
+  "name": "ovsyanaya-kasha-so-stalnym-zernom",
+  "img": null,
+  "title": "Овсяная каша со стальным зерном",
+  "description": "Каша из дроблёного овса с кленовым сиропом. Зёрна готовятся дольше хлопьев и сохраняют лёгкую упругость в сливочной основе.",
+  "calories": null,
+  "preparation": 15,
+  "time": 50,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Овёс дроблёный steel-cut",
+      "count": 220,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 700,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кленовый сироп",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля с толстым дном",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    },
+    {
+      "name": "Мерный стакан",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "В кастрюле растопите масло и прогрейте дроблёный овёс 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте горячую воду, добавьте соль и доведите до слабого кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 25 минут, часто помешивая у дна.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте молоко и готовьте ещё 10–15 минут до мягкости с лёгкой упругостью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разлейте в тарелки и полейте кленовым сиропом.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Нужен дроблёный овёс, а не обычные расплющенные хлопья."
+  ]
+}

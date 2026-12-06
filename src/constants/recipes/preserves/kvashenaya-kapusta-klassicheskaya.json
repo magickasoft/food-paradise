@@ -1,0 +1,109 @@
+{
+  "metaSeo": {
+    "title": "Квашеная капуста классическая — пошаговый рецепт",
+    "description": "Капуста, ферментированная в собственном соку с точной долей соли. Полное погружение под рассол и подходящая температура необходимы на всём протяжении брожения.",
+    "keywords": [
+      "квашеная капуста классическая",
+      "квашеная капуста классическая рецепт"
+    ],
+    "og:title": "Квашеная капуста классическая",
+    "og:description": "Капуста, ферментированная в собственном соку с точной долей соли. Полное погружение под рассол и подходящая температура необходимы на всём протяжении брожения.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kvashenaya-kapusta-klassicheskaya",
+    "twitterTitle": "Квашеная капуста классическая",
+    "twitterDescription": "Капуста, ферментированная в собственном соку с точной долей соли. Полное погружение под рассол и подходящая температура необходимы на всём протяжении брожения.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kvashenaya-kapusta-klassicheskaya",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kvashenaya-kapusta-klassicheskaya",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "квашеная капуста классическая",
+    "квашеная капуста классическая рецепт",
+    "квашеная капуста классическая ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "kvashenaya-kapusta-klassicheskaya",
+  "name": "kvashenaya-kapusta-klassicheskaya",
+  "img": null,
+  "title": "Квашеная капуста классическая",
+  "description": "Капуста, ферментированная в собственном соку с точной долей соли. Полное погружение под рассол и подходящая температура необходимы на всём протяжении брожения.",
+  "calories": null,
+  "preparation": 20,
+  "time": 40400,
+  "level": 2,
+  "rating": 0,
+  "portions": 20,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Капуста белокочанная очищенная",
+      "count": 2000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль для засолки",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Ёмкость для ферментации",
+      "img": null
+    },
+    {
+      "name": "Чистый груз",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Капусту тонко нашинкуйте и равномерно перемешайте с солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Помните чистыми руками до выделения сока и плотно уложите в подходящую ёмкость.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прижмите чистым грузом, сок должен закрывать капусту, ёмкость прикройте от пыли без герметизации.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Держите при 21–24 °C 3–4 недели, проверяя погружение капусты и признаки завершения брожения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Готовую кислую капусту уберите в холодильник; при плесени или неприятном гнилостном запахе партию выбросьте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Общее время рассчитано на четыре недели; не уменьшайте соль."
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "metaSeo": {
+    "title": "Полба с грибами и тимьяном — пошаговый рецепт",
+    "description": "Полба с обжаренными шампиньонами, луком и тимьяном. Упругие зёрна сохраняют форму, поэтому гарнир получается выразительным по текстуре.",
+    "keywords": [
+      "полба с грибами и тимьяном",
+      "полба с грибами и тимьяном рецепт"
+    ],
+    "og:title": "Полба с грибами и тимьяном",
+    "og:description": "Полба с обжаренными шампиньонами, луком и тимьяном. Упругие зёрна сохраняют форму, поэтому гарнир получается выразительным по текстуре.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/polba-s-gribami-i-timyanom",
+    "twitterTitle": "Полба с грибами и тимьяном",
+    "twitterDescription": "Полба с обжаренными шампиньонами, луком и тимьяном. Упругие зёрна сохраняют форму, поэтому гарнир получается выразительным по текстуре.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/polba-s-gribami-i-timyanom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/polba-s-gribami-i-timyanom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "полба с грибами и тимьяном",
+    "полба с грибами и тимьяном рецепт",
+    "полба с грибами и тимьяном ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "polba-s-gribami-i-timyanom",
+  "name": "polba-s-gribami-i-timyanom",
+  "img": null,
+  "title": "Полба с грибами и тимьяном",
+  "description": "Полба с обжаренными шампиньонами, луком и тимьяном. Упругие зёрна сохраняют форму, поэтому гарнир получается выразительным по текстуре.",
+  "calories": null,
+  "preparation": 15,
+  "time": 80,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Полба",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Шампиньоны",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 55,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Тимьян",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Полбу промойте и варите в воде 40–50 минут, откиньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук обжарьте на половине масла 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте грибы и готовьте до испарения сока.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините с полбой, тимьяном и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте оставшееся масло и прогрейте 3 минуты.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Время варки полбы уточняйте по сорту на упаковке."
+  ]
+}

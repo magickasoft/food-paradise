@@ -1,0 +1,146 @@
+{
+  "metaSeo": {
+    "title": "Сырные вафли с зеленью — пошаговый рецепт",
+    "description": "Несладкие вафли с тёртым сыром и укропом. После выпекания их охлаждают на решётке, чтобы румяная поверхность не отсырела.",
+    "keywords": [
+      "сырные вафли с зеленью",
+      "сырные вафли с зеленью рецепт"
+    ],
+    "og:title": "Сырные вафли с зеленью",
+    "og:description": "Несладкие вафли с тёртым сыром и укропом. После выпекания их охлаждают на решётке, чтобы румяная поверхность не отсырела.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/syrnye-vafli-s-zelenyu",
+    "twitterTitle": "Сырные вафли с зеленью",
+    "twitterDescription": "Несладкие вафли с тёртым сыром и укропом. После выпекания их охлаждают на решётке, чтобы румяная поверхность не отсырела.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrnye-vafli-s-zelenyu",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrnye-vafli-s-zelenyu",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сырные вафли с зеленью",
+    "сырные вафли с зеленью рецепт",
+    "сырные вафли с зеленью ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "syrnye-vafli-s-zelenyu",
+  "name": "syrnye-vafli-s-zelenyu",
+  "img": null,
+  "title": "Сырные вафли с зеленью",
+  "description": "Несладкие вафли с тёртым сыром и укропом. После выпекания их охлаждают на решётке, чтобы румяная поверхность не отсырела.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука пшеничная",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 200,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 100,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Сыр твёрдый",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Разрыхлитель",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Укроп",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Вафельница",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Решётка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Вафельницу разогрейте, масло растопите и немного остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Яйца смешайте с молоком и маслом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте муку, разрыхлитель, соль, тёртый сыр и укроп.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выкладывайте порции теста и пеките по 4–6 минут до золотистой корочки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Готовые вафли переносите на решётку, не складывая стопкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Сыр натирайте мелко, чтобы вафли пропекались равномерно."
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "metaSeo": {
+    "title": "Ватерзой с курицей — пошаговый рецепт",
+    "description": "Бельгийский ватерзой с курицей, овощами и сливочно-желтковой заправкой. Бульон аккуратно загущают в конце, сохраняя крупные куски мяса и картофеля.",
+    "keywords": [
+      "ватерзой с курицей",
+      "ватерзой с курицей рецепт"
+    ],
+    "og:title": "Ватерзой с курицей",
+    "og:description": "Бельгийский ватерзой с курицей, овощами и сливочно-желтковой заправкой. Бульон аккуратно загущают в конце, сохраняя крупные куски мяса и картофеля.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/vaterzoy-s-kuritsey",
+    "twitterTitle": "Ватерзой с курицей",
+    "twitterDescription": "Бельгийский ватерзой с курицей, овощами и сливочно-желтковой заправкой. Бульон аккуратно загущают в конце, сохраняя крупные куски мяса и картофеля.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vaterzoy-s-kuritsey",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vaterzoy-s-kuritsey",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "ватерзой с курицей",
+    "ватерзой с курицей рецепт",
+    "ватерзой с курицей ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "vaterzoy-s-kuritsey",
+  "name": "vaterzoy-s-kuritsey",
+  "img": null,
+  "title": "Ватерзой с курицей",
+  "description": "Бельгийский ватерзой с курицей, овощами и сливочно-желтковой заправкой. Бульон аккуратно загущают в конце, сохраняя крупные куски мяса и картофеля.",
+  "calories": null,
+  "preparation": 20,
+  "time": 70,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Куриное бедро без кожи и кости",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Бульон куриный",
+      "count": 1500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук порей",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сельдерей стеблевой",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 20%",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Желтки пастеризованные",
+      "count": 60,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец белый",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Морковь, порей и сельдерей нарежьте соломкой, прогрейте в масле 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте курицу крупными кусками и бульон, варите 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте картофель кубиками, посолите и готовьте ещё 15–20 минут до мягкости картофеля и 74 °C в курице.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Желтки смешайте со сливками и половником горячего бульона, медленно влейте в суп при перемешивании.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте на слабом огне до 74 °C без кипения, добавьте перец и петрушку.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Сливочно-желтковую заправку вводите только после полной готовности мяса и картофеля."
+  ]
+}

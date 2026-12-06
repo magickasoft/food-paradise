@@ -1,0 +1,123 @@
+{
+  "metaSeo": {
+    "title": "Пюре из батата — пошаговый рецепт",
+    "description": "Пюре из батата со сливочным маслом и щепоткой мускатного ореха. Горячее молоко добавляют постепенно, чтобы сохранить нужную плотность гарнира.",
+    "keywords": [
+      "пюре из батата",
+      "пюре из батата рецепт"
+    ],
+    "og:title": "Пюре из батата",
+    "og:description": "Пюре из батата со сливочным маслом и щепоткой мускатного ореха. Горячее молоко добавляют постепенно, чтобы сохранить нужную плотность гарнира.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-batata",
+    "twitterTitle": "Пюре из батата",
+    "twitterDescription": "Пюре из батата со сливочным маслом и щепоткой мускатного ореха. Горячее молоко добавляют постепенно, чтобы сохранить нужную плотность гарнира.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-batata",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-batata",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "пюре из батата",
+    "пюре из батата рецепт",
+    "пюре из батата ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "pyure-iz-batata",
+  "name": "pyure-iz-batata",
+  "img": null,
+  "title": "Пюре из батата",
+  "description": "Пюре из батата со сливочным маслом и щепоткой мускатного ореха. Горячее молоко добавляют постепенно, чтобы сохранить нужную плотность гарнира.",
+  "calories": null,
+  "preparation": 15,
+  "time": 60,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Батат очищенный",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 180,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мускатный орех",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Толкушка",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Батат нарежьте крупно и сварите до мягкости за 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Откиньте и подсушите в горячей кастрюле.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разомните с маслом и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Порциями влейте горячее молоко.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте мускат и подавайте тёплым.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Количество молока зависит от сорта батата."
+  ]
+}

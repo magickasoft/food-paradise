@@ -1,0 +1,135 @@
+{
+  "metaSeo": {
+    "title": "Огурцы в уксусном маринаде для холодильника — пошаговый рецепт",
+    "description": "Огуречные дольки в кисло-сладком маринаде с горчичными семенами. Эта заготовка рассчитана на хранение в холодильнике после суточного маринования.",
+    "keywords": [
+      "огурцы в уксусном маринаде для холодильника",
+      "огурцы в уксусном маринаде для холодильника рецепт"
+    ],
+    "og:title": "Огурцы в уксусном маринаде для холодильника",
+    "og:description": "Огуречные дольки в кисло-сладком маринаде с горчичными семенами. Эта заготовка рассчитана на хранение в холодильнике после суточного маринования.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/ogurtsy-v-uksusnom-marinade-dlya-holodilnika",
+    "twitterTitle": "Огурцы в уксусном маринаде для холодильника",
+    "twitterDescription": "Огуречные дольки в кисло-сладком маринаде с горчичными семенами. Эта заготовка рассчитана на хранение в холодильнике после суточного маринования.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ogurtsy-v-uksusnom-marinade-dlya-holodilnika",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ogurtsy-v-uksusnom-marinade-dlya-holodilnika",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "огурцы в уксусном маринаде для холодильника",
+    "огурцы в уксусном маринаде для холодильника рецепт",
+    "огурцы в уксусном маринаде для холодильника ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "ogurtsy-v-uksusnom-marinade-dlya-holodilnika",
+  "name": "ogurtsy-v-uksusnom-marinade-dlya-holodilnika",
+  "img": null,
+  "title": "Огурцы в уксусном маринаде для холодильника",
+  "description": "Огуречные дольки в кисло-сладком маринаде с горчичными семенами. Эта заготовка рассчитана на хранение в холодильнике после суточного маринования.",
+  "calories": null,
+  "preparation": 20,
+  "time": 1500,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Огурцы",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус столовый 5%",
+      "count": 500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Семена горчицы",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Укроп",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Термостойкая банка",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Огурцы нарежьте длинными дольками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Уложите в чистую банку с укропом и горчицей.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вскипятите воду, уксус, соль и сахар.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте овощи, остудите в течение двух часов.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Закройте и выдержите сутки в холодильнике, используйте за две недели.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Банка предназначена для холодильника."
+  ]
+}

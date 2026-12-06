@@ -1,0 +1,131 @@
+{
+  "metaSeo": {
+    "title": "Овощная смесь для супа — пошаговый рецепт",
+    "description": "Подготовленные овощи для супа в порционных пакетах. Отдельная обработка компонентов помогает сохранить цвет и облегчает приготовление горячих блюд.",
+    "keywords": [
+      "овощная смесь для супа",
+      "овощная смесь для супа рецепт"
+    ],
+    "og:title": "Овощная смесь для супа",
+    "og:description": "Подготовленные овощи для супа в порционных пакетах. Отдельная обработка компонентов помогает сохранить цвет и облегчает приготовление горячих блюд.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/ovoschnaya-smes-dlya-supa",
+    "twitterTitle": "Овощная смесь для супа",
+    "twitterDescription": "Подготовленные овощи для супа в порционных пакетах. Отдельная обработка компонентов помогает сохранить цвет и облегчает приготовление горячих блюд.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ovoschnaya-smes-dlya-supa",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ovoschnaya-smes-dlya-supa",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "овощная смесь для супа",
+    "овощная смесь для супа рецепт",
+    "овощная смесь для супа ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "ovoschnaya-smes-dlya-supa",
+  "name": "ovoschnaya-smes-dlya-supa",
+  "img": null,
+  "title": "Овощная смесь для супа",
+  "description": "Подготовленные овощи для супа в порционных пакетах. Отдельная обработка компонентов помогает сохранить цвет и облегчает приготовление горячих блюд.",
+  "calories": null,
+  "preparation": 20,
+  "time": 300,
+  "level": 2,
+  "rating": 0,
+  "portions": 15,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Морковь очищенная",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Фасоль стручковая",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Капуста цветная",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец сладкий",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горошек",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Ледяная баня",
+      "img": null
+    },
+    {
+      "name": "Поднос",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Морковь нарежьте кубиками, капусту разделите мелко, фасоль нарежьте по 3 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Бланшируйте по отдельности морковь кубиками 2 минуты, фасоль и капусту 3 минуты, горошек 1,5 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Каждую партию сразу охладите в ледяной воде и тщательно отцедите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Перец нарежьте сырым, всё распределите тонким слоем и заморозьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте и расфасуйте, храните при −18 °C до 8 месяцев.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Отсчёт бланширования начинается после восстановления кипения."
+  ]
+}

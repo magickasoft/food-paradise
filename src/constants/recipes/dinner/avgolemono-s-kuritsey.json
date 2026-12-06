@@ -1,0 +1,150 @@
+{
+  "metaSeo": {
+    "title": "Авголемоно с курицей — пошаговый рецепт",
+    "description": "Греческий куриный суп с рисом и лимонно-яичной заправкой. Плавное соединение температур делает бульон бархатистым без добавления сливок.",
+    "keywords": [
+      "авголемоно с курицей",
+      "авголемоно с курицей рецепт"
+    ],
+    "og:title": "Авголемоно с курицей",
+    "og:description": "Греческий куриный суп с рисом и лимонно-яичной заправкой. Плавное соединение температур делает бульон бархатистым без добавления сливок.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/avgolemono-s-kuritsey",
+    "twitterTitle": "Авголемоно с курицей",
+    "twitterDescription": "Греческий куриный суп с рисом и лимонно-яичной заправкой. Плавное соединение температур делает бульон бархатистым без добавления сливок.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/avgolemono-s-kuritsey",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/avgolemono-s-kuritsey",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "авголемоно с курицей",
+    "авголемоно с курицей рецепт",
+    "авголемоно с курицей ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "avgolemono-s-kuritsey",
+  "name": "avgolemono-s-kuritsey",
+  "img": null,
+  "title": "Авголемоно с курицей",
+  "description": "Греческий куриный суп с рисом и лимонно-яичной заправкой. Плавное соединение температур делает бульон бархатистым без добавления сливок.",
+  "calories": null,
+  "preparation": 20,
+  "time": 50,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Бульон куриный",
+      "count": 1600,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Куриное филе",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Рис",
+      "count": 140,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца пастеризованные",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 80,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Укроп",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец чёрный",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Филе опустите в слабо кипящий бульон и варите 18–22 минуты до 74 °C внутри, выньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Всыпьте промытый рис и варите 15–18 минут до мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Яйца взбейте с лимонным соком, постепенно влейте в них 300 мл горячего бульона, постоянно работая венчиком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Верните смесь в суп на слабом огне, прогрейте при помешивании до 74 °C, не доводя до кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте разобранную курицу, соль, перец и укроп.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "После яичной заправки бурное кипение может расслоить суп."
+  ]
+}

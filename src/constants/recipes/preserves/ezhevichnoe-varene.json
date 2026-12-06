@@ -1,0 +1,120 @@
+{
+  "metaSeo": {
+    "title": "Ежевичное варенье — пошаговый рецепт",
+    "description": "Ежевичное варенье с крупными ягодами. Небольшое количество лимона подчёркивает вкус, а короткое уваривание сохраняет узнаваемую фактуру ежевики.",
+    "keywords": [
+      "ежевичное варенье",
+      "ежевичное варенье рецепт"
+    ],
+    "og:title": "Ежевичное варенье",
+    "og:description": "Ежевичное варенье с крупными ягодами. Небольшое количество лимона подчёркивает вкус, а короткое уваривание сохраняет узнаваемую фактуру ежевики.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/ezhevichnoe-varene",
+    "twitterTitle": "Ежевичное варенье",
+    "twitterDescription": "Ежевичное варенье с крупными ягодами. Небольшое количество лимона подчёркивает вкус, а короткое уваривание сохраняет узнаваемую фактуру ежевики.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ezhevichnoe-varene",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ezhevichnoe-varene",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "ежевичное варенье",
+    "ежевичное варенье рецепт",
+    "ежевичное варенье ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "ezhevichnoe-varene",
+  "name": "ezhevichnoe-varene",
+  "img": null,
+  "title": "Ежевичное варенье",
+  "description": "Ежевичное варенье с крупными ягодами. Небольшое количество лимона подчёркивает вкус, а короткое уваривание сохраняет узнаваемую фактуру ежевики.",
+  "calories": null,
+  "preparation": 20,
+  "time": 210,
+  "level": 2,
+  "rating": 0,
+  "portions": 20,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Ежевика",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля с толстым дном",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    },
+    {
+      "name": "Холодное блюдце",
+      "img": null
+    },
+    {
+      "name": "Чистые ёмкости",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Ежевику промойте, обсушите и засыпьте сахаром на 30 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте лимон и варите 20–25 минут на умеренном огне, снимая пену.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Проверьте густоту каплей на холодном блюдце: после охлаждения она должна растекаться медленно.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите в чистые термостойкие небольшие ёмкости, остудите в течение двух часов и закройте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Храните при 2–4 °C до 14 дней либо заморозьте при −18 °C до 6 месяцев, оставляя 2 см свободного места.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Ягоды не перетирайте, если нужны целые кусочки.",
+    "Это рецепт для холодильника или морозильника. Для хранения при комнатной температуре требуется отдельно проверенный режим консервирования."
+  ]
+}

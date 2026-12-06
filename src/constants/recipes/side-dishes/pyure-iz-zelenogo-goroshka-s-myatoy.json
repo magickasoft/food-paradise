@@ -1,0 +1,129 @@
+{
+  "metaSeo": {
+    "title": "Пюре из зелёного горошка с мятой — пошаговый рецепт",
+    "description": "Зелёный горошек со сливками, мятой и лимонным соком. Короткое отваривание сохраняет свежий вкус, а быстрое измельчение объединяет ингредиенты в нежный гарнир.",
+    "keywords": [
+      "пюре из зелёного горошка с мятой",
+      "пюре из зелёного горошка с мятой рецепт"
+    ],
+    "og:title": "Пюре из зелёного горошка с мятой",
+    "og:description": "Зелёный горошек со сливками, мятой и лимонным соком. Короткое отваривание сохраняет свежий вкус, а быстрое измельчение объединяет ингредиенты в нежный гарнир.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-zelenogo-goroshka-s-myatoy",
+    "twitterTitle": "Пюре из зелёного горошка с мятой",
+    "twitterDescription": "Зелёный горошек со сливками, мятой и лимонным соком. Короткое отваривание сохраняет свежий вкус, а быстрое измельчение объединяет ингредиенты в нежный гарнир.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-zelenogo-goroshka-s-myatoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-zelenogo-goroshka-s-myatoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "пюре из зелёного горошка с мятой",
+    "пюре из зелёного горошка с мятой рецепт",
+    "пюре из зелёного горошка с мятой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "pyure-iz-zelenogo-goroshka-s-myatoy",
+  "name": "pyure-iz-zelenogo-goroshka-s-myatoy",
+  "img": null,
+  "title": "Пюре из зелёного горошка с мятой",
+  "description": "Зелёный горошек со сливками, мятой и лимонным соком. Короткое отваривание сохраняет свежий вкус, а быстрое измельчение объединяет ингредиенты в нежный гарнир.",
+  "calories": null,
+  "preparation": 15,
+  "time": 25,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Горошек замороженный",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 20%",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мята",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Горошек варите 5 минут и откиньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сливки прогрейте с маслом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините с горошком и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте мяту и кратко пробейте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте лимон и подавайте сразу.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Долгая варка меняет яркий цвет."
+  ]
+}

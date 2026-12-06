@@ -1,0 +1,145 @@
+{
+  "metaSeo": {
+    "title": "Стручковая фасоль в томатах — пошаговый рецепт",
+    "description": "Стручковая фасоль, тушённая в томатах с луком и чесноком. Короткое уваривание без крышки делает соус гуще и насыщеннее.",
+    "keywords": [
+      "стручковая фасоль в томатах",
+      "стручковая фасоль в томатах рецепт"
+    ],
+    "og:title": "Стручковая фасоль в томатах",
+    "og:description": "Стручковая фасоль, тушённая в томатах с луком и чесноком. Короткое уваривание без крышки делает соус гуще и насыщеннее.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/struchkovaya-fasol-v-tomatah",
+    "twitterTitle": "Стручковая фасоль в томатах",
+    "twitterDescription": "Стручковая фасоль, тушённая в томатах с луком и чесноком. Короткое уваривание без крышки делает соус гуще и насыщеннее.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/struchkovaya-fasol-v-tomatah",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/struchkovaya-fasol-v-tomatah",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "стручковая фасоль в томатах",
+    "стручковая фасоль в томатах рецепт",
+    "стручковая фасоль в томатах ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "struchkovaya-fasol-v-tomatah",
+  "name": "struchkovaya-fasol-v-tomatah",
+  "img": null,
+  "title": "Стручковая фасоль в томатах",
+  "description": "Стручковая фасоль, тушённая в томатах с луком и чесноком. Короткое уваривание без крышки делает соус гуще и насыщеннее.",
+  "calories": null,
+  "preparation": 15,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Фасоль стручковая",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты протёртые",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник с крышкой",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Разделочная доска",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук томите в масле 6 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте чеснок и томаты, готовьте 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Положите фасоль, воду и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тушите под крышкой 15 минут до мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Откройте на 3 минуты, добавьте петрушку.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Время уточняйте по толщине и зрелости стручков."
+  ]
+}

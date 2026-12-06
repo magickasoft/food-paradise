@@ -1,0 +1,115 @@
+{
+  "metaSeo": {
+    "title": "Домашняя томатная паста — пошаговый рецепт",
+    "description": "Густая томатная паста из мясистых плодов. Длительное уваривание концентрирует вкус, а заморозка маленькими порциями упрощает дальнейшее использование.",
+    "keywords": [
+      "домашняя томатная паста",
+      "домашняя томатная паста рецепт"
+    ],
+    "og:title": "Домашняя томатная паста",
+    "og:description": "Густая томатная паста из мясистых плодов. Длительное уваривание концентрирует вкус, а заморозка маленькими порциями упрощает дальнейшее использование.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/domashnyaya-tomatnaya-pasta",
+    "twitterTitle": "Домашняя томатная паста",
+    "twitterDescription": "Густая томатная паста из мясистых плодов. Длительное уваривание концентрирует вкус, а заморозка маленькими порциями упрощает дальнейшее использование.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/domashnyaya-tomatnaya-pasta",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/domashnyaya-tomatnaya-pasta",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "домашняя томатная паста",
+    "домашняя томатная паста рецепт",
+    "домашняя томатная паста ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "domashnyaya-tomatnaya-pasta",
+  "name": "domashnyaya-tomatnaya-pasta",
+  "img": null,
+  "title": "Домашняя томатная паста",
+  "description": "Густая томатная паста из мясистых плодов. Длительное уваривание концентрирует вкус, а заморозка маленькими порциями упрощает дальнейшее использование.",
+  "calories": null,
+  "preparation": 20,
+  "time": 360,
+  "level": 2,
+  "rating": 0,
+  "portions": 20,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Томаты мясистые",
+      "count": 3000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Формы",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Томаты нарежьте и тушите 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Протрите через сито.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте масло и соль, уваривайте в широкой посуде 1,5–2 часа до густоты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Быстро охладите, разложите в небольшие формы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Заморозьте, переложите в пакет и храните при −18 °C до 6 месяцев.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Регулярно проводите лопаткой по дну."
+  ]
+}

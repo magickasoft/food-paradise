@@ -1,0 +1,115 @@
+{
+  "metaSeo": {
+    "title": "Томатный сок с мякотью для заморозки — пошаговый рецепт",
+    "description": "Томатный сок с мякотью, очищенный от кожицы и семян. Замораживание в небольших контейнерах сохраняет удобные порции для супов и соусов.",
+    "keywords": [
+      "томатный сок с мякотью для заморозки",
+      "томатный сок с мякотью для заморозки рецепт"
+    ],
+    "og:title": "Томатный сок с мякотью для заморозки",
+    "og:description": "Томатный сок с мякотью, очищенный от кожицы и семян. Замораживание в небольших контейнерах сохраняет удобные порции для супов и соусов.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/tomatnyy-sok-s-myakotyu-dlya-zamorozki",
+    "twitterTitle": "Томатный сок с мякотью для заморозки",
+    "twitterDescription": "Томатный сок с мякотью, очищенный от кожицы и семян. Замораживание в небольших контейнерах сохраняет удобные порции для супов и соусов.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tomatnyy-sok-s-myakotyu-dlya-zamorozki",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tomatnyy-sok-s-myakotyu-dlya-zamorozki",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "томатный сок с мякотью для заморозки",
+    "томатный сок с мякотью для заморозки рецепт",
+    "томатный сок с мякотью для заморозки ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "tomatnyy-sok-s-myakotyu-dlya-zamorozki",
+  "name": "tomatnyy-sok-s-myakotyu-dlya-zamorozki",
+  "img": null,
+  "title": "Томатный сок с мякотью для заморозки",
+  "description": "Томатный сок с мякотью, очищенный от кожицы и семян. Замораживание в небольших контейнерах сохраняет удобные порции для супов и соусов.",
+  "calories": null,
+  "preparation": 20,
+  "time": 270,
+  "level": 2,
+  "rating": 0,
+  "portions": 15,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Томаты спелые",
+      "count": 2500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Томаты вымойте, удалите повреждения и нарежьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте в кастрюле 15 минут до размягчения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Протрите через сито от кожицы и семян.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте соль и сахар, кипятите 5 минут и быстро остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разлейте в контейнеры с запасом 2 см, заморозьте до 6 месяцев.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Вкус сахара и соли можно уменьшить по желанию."
+  ]
+}

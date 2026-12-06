@@ -1,0 +1,139 @@
+{
+  "metaSeo": {
+    "title": "Печёный перец в уксусном маринаде — пошаговый рецепт",
+    "description": "Полоски печёного перца с чесноком и петрушкой в уксусной заливке. Кожицу снимают после запекания, оставляя нежную ароматную мякоть.",
+    "keywords": [
+      "печёный перец в уксусном маринаде",
+      "печёный перец в уксусном маринаде рецепт"
+    ],
+    "og:title": "Печёный перец в уксусном маринаде",
+    "og:description": "Полоски печёного перца с чесноком и петрушкой в уксусной заливке. Кожицу снимают после запекания, оставляя нежную ароматную мякоть.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pechenyy-perets-v-uksusnom-marinade",
+    "twitterTitle": "Печёный перец в уксусном маринаде",
+    "twitterDescription": "Полоски печёного перца с чесноком и петрушкой в уксусной заливке. Кожицу снимают после запекания, оставляя нежную ароматную мякоть.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pechenyy-perets-v-uksusnom-marinade",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pechenyy-perets-v-uksusnom-marinade",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "печёный перец в уксусном маринаде",
+    "печёный перец в уксусном маринаде рецепт",
+    "печёный перец в уксусном маринаде ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "pechenyy-perets-v-uksusnom-marinade",
+  "name": "pechenyy-perets-v-uksusnom-marinade",
+  "img": null,
+  "title": "Печёный перец в уксусном маринаде",
+  "description": "Полоски печёного перца с чесноком и петрушкой в уксусной заливке. Кожицу снимают после запекания, оставляя нежную ароматную мякоть.",
+  "calories": null,
+  "preparation": 20,
+  "time": 240,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Перец сладкий",
+      "count": 1500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус 5%",
+      "count": 200,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Термостойкая ёмкость",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Перцы запеките при 230 °C 25–30 минут, накройте и очистите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разделите мякоть на полоски.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Воду, уксус, сахар и соль кипятите 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите перец с чесноком и зеленью, залейте маринадом и остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Храните в холодильнике до пяти суток.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для длительного запаса заморозьте очищенный перец отдельно от маринада."
+  ]
+}

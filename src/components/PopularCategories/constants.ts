@@ -47,6 +47,20 @@ export const CATEGORIES_ARR = [
 
 export const OTHER_CATEGORIES_ARR = [
   {
+    key: 'side-dishes',
+    name: 'side-dishes',
+    label: 'Гарниры',
+    img: null,
+    color: '#66764D',
+  },
+  {
+    key: 'preserves',
+    name: 'preserves',
+    label: 'Заготовки',
+    img: null,
+    color: '#9B503E',
+  },
+  {
     key: 'baking',
     name: 'baking',
     label: 'Выпечка',
