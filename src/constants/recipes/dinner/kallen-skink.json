@@ -1,0 +1,151 @@
+{
+  "metaSeo": {
+    "title": "Каллен скинк — пошаговый рецепт",
+    "description": "Шотландский суп с копчёной пикшей, картофелем и молоком. Часть картофеля разминают для густоты, сохраняя крупные кусочки рыбы.",
+    "keywords": [
+      "каллен скинк",
+      "каллен скинк рецепт"
+    ],
+    "og:title": "Каллен скинк",
+    "og:description": "Шотландский суп с копчёной пикшей, картофелем и молоком. Часть картофеля разминают для густоты, сохраняя крупные кусочки рыбы.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kallen-skink",
+    "twitterTitle": "Каллен скинк",
+    "twitterDescription": "Шотландский суп с копчёной пикшей, картофелем и молоком. Часть картофеля разминают для густоты, сохраняя крупные кусочки рыбы.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kallen-skink",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kallen-skink",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "каллен скинк",
+    "каллен скинк рецепт",
+    "каллен скинк ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "kallen-skink",
+  "name": "kallen-skink",
+  "img": null,
+  "title": "Каллен скинк",
+  "description": "Шотландский суп с копчёной пикшей, картофелем и молоком. Часть картофеля разминают для густоты, сохраняя крупные кусочки рыбы.",
+  "calories": null,
+  "preparation": 20,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Пикша холодного копчения",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 800,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 600,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец чёрный",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Толкушка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Пикшу прогрейте в молоке при слабом кипении 6–8 минут, выньте, молоко процедите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук мелко нарежьте и размягчите в масле 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте картофель кубиками и воду, варите 15–18 минут до мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Часть картофеля разомните, влейте молоко, добавьте рыбу без кожи и костей.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте ещё 3 минуты, приправьте и добавьте петрушку.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Копчёная рыба бывает очень солёной: сначала попробуйте основу, затем добавляйте соль."
+  ]
+}

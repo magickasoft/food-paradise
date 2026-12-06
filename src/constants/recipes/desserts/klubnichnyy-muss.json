@@ -1,0 +1,137 @@
+{
+  "metaSeo": {
+    "title": "Клубничный мусс — пошаговый рецепт",
+    "description": "Клубничный мусс с ягодным пюре и взбитыми сливками. Ягодную основу предварительно охлаждают, чтобы она не растопила сливочную пену.",
+    "keywords": [
+      "клубничный мусс",
+      "клубничный мусс рецепт"
+    ],
+    "og:title": "Клубничный мусс",
+    "og:description": "Клубничный мусс с ягодным пюре и взбитыми сливками. Ягодную основу предварительно охлаждают, чтобы она не растопила сливочную пену.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/klubnichnyy-muss",
+    "twitterTitle": "Клубничный мусс",
+    "twitterDescription": "Клубничный мусс с ягодным пюре и взбитыми сливками. Ягодную основу предварительно охлаждают, чтобы она не растопила сливочную пену.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/klubnichnyy-muss",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/klubnichnyy-muss",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "клубничный мусс",
+    "клубничный мусс рецепт",
+    "клубничный мусс ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dessert"
+    }
+  ],
+  "key": "klubnichnyy-muss",
+  "name": "klubnichnyy-muss",
+  "img": null,
+  "title": "Клубничный мусс",
+  "description": "Клубничный мусс с ягодным пюре и взбитыми сливками. Ягодную основу предварительно охлаждают, чтобы она не растопила сливочную пену.",
+  "calories": null,
+  "preparation": 25,
+  "time": 300,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Клубника",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 33%",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Желатин",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 70,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Миксер",
+      "img": null
+    },
+    {
+      "name": "Креманки",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Желатин замочите в воде.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Клубнику пробейте, прогрейте с сахаром 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимите, добавьте желатин и лимон, остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сливки взбейте и соедините с ягодной массой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите порционно и охладите 4 часа.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для ровной структуры пюре можно протереть."
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "metaSeo": {
+    "title": "Сырники с морковью — пошаговый рецепт",
+    "description": "Сырники с тушёной морковью и манной крупой. Короткая выдержка перед формовкой помогает манке впитать влагу и связать массу.",
+    "keywords": [
+      "сырники с морковью",
+      "сырники с морковью рецепт"
+    ],
+    "og:title": "Сырники с морковью",
+    "og:description": "Сырники с тушёной морковью и манной крупой. Короткая выдержка перед формовкой помогает манке впитать влагу и связать массу.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/syrniki-s-morkovyu",
+    "twitterTitle": "Сырники с морковью",
+    "twitterDescription": "Сырники с тушёной морковью и манной крупой. Короткая выдержка перед формовкой помогает манке впитать влагу и связать массу.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrniki-s-morkovyu",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrniki-s-morkovyu",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сырники с морковью",
+    "сырники с морковью рецепт",
+    "сырники с морковью ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "syrniki-s-morkovyu",
+  "name": "syrniki-s-morkovyu",
+  "img": null,
+  "title": "Сырники с морковью",
+  "description": "Сырники с тушёной морковью и манной крупой. Короткая выдержка перед формовкой помогает манке впитать влагу и связать массу.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Творог",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь очищенная",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Манная крупа",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Сковорода с крышкой",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Морковь мелко натрите и припустите со сливочным маслом и водой 10 минут до мягкости, остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с творогом, яйцом, сахаром, солью и манкой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте массу на 15 минут для набухания крупы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сформуйте сырники, обваляйте в муке и поджарьте в растительном масле по 3 минуты с каждой стороны.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте под крышкой 4 минуты.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Вода из моркови должна выпариться до соединения с творогом."
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "metaSeo": {
+    "title": "Кукурузный крем-суп с кокосовым молоком — пошаговый рецепт",
+    "description": "Кукурузный крем-суп с кокосовым молоком. Основные ингредиенты — кукуруза зёрна, молоко кокосовое, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "кукурузный крем-суп с кокосовым молоком",
+      "кукурузный крем-суп с кокосовым молоком рецепт"
+    ],
+    "og:title": "Кукурузный крем-суп с кокосовым молоком",
+    "og:description": "Кукурузный крем-суп с кокосовым молоком. Основные ингредиенты — кукуруза зёрна, молоко кокосовое, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kukuruznyy-krem-sup-s-kokosovym-molokom",
+    "twitterTitle": "Кукурузный крем-суп с кокосовым молоком",
+    "twitterDescription": "Кукурузный крем-суп с кокосовым молоком. Основные ингредиенты — кукуруза зёрна, молоко кокосовое, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kukuruznyy-krem-sup-s-kokosovym-molokom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kukuruznyy-krem-sup-s-kokosovym-molokom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кукурузный крем-суп с кокосовым молоком",
+    "кукурузный крем-суп с кокосовым молоком рецепт",
+    "кукурузный крем-суп с кокосовым молоком ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "kukuruznyy-krem-sup-s-kokosovym-molokom",
+  "name": "kukuruznyy-krem-sup-s-kokosovym-molokom",
+  "img": null,
+  "title": "Кукурузный крем-суп с кокосовым молоком",
+  "description": "Кукурузный крем-суп с кокосовым молоком. Основные ингредиенты — кукуруза зёрна, молоко кокосовое, вода. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Кукуруза зёрна",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко кокосовое",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 650,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук и имбирь обжарьте в масле 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте кукурузу, воду и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 10 минут, влейте кокосовое молоко.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пробейте блендером и при желании протрите через сито.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте лайм после выключения.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Замороженную кукурузу можно не размораживать.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

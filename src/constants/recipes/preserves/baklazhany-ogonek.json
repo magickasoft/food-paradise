@@ -1,0 +1,153 @@
+{
+  "metaSeo": {
+    "title": "Баклажаны «Огонёк» — пошаговый рецепт",
+    "description": "Запечённые баклажаны в остром соусе из сладкого перца, чили и чеснока. После соединения заготовку кратко прогревают и убирают на холод.",
+    "keywords": [
+      "баклажаны «огонёк»",
+      "баклажаны «огонёк» рецепт"
+    ],
+    "og:title": "Баклажаны «Огонёк»",
+    "og:description": "Запечённые баклажаны в остром соусе из сладкого перца, чили и чеснока. После соединения заготовку кратко прогревают и убирают на холод.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/baklazhany-ogonek",
+    "twitterTitle": "Баклажаны «Огонёк»",
+    "twitterDescription": "Запечённые баклажаны в остром соусе из сладкого перца, чили и чеснока. После соединения заготовку кратко прогревают и убирают на холод.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/baklazhany-ogonek",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/baklazhany-ogonek",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "баклажаны «огонёк»",
+    "баклажаны «огонёк» рецепт",
+    "баклажаны «огонёк» ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "baklazhany-ogonek",
+  "name": "baklazhany-ogonek",
+  "img": null,
+  "title": "Баклажаны «Огонёк»",
+  "description": "Запечённые баклажаны в остром соусе из сладкого перца, чили и чеснока. После соединения заготовку кратко прогревают и убирают на холод.",
+  "calories": null,
+  "preparation": 20,
+  "time": 260,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Баклажаны",
+      "count": 1400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец красный",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чили",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус 5%",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 24,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Баклажаны кружками смажьте 70 мл масла и запеките при 210 °C 25 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Перцы и чеснок измельчите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте пюре с остальным маслом, уксусом, солью и сахаром 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините с баклажанами и прогрейте 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Быстро остудите, храните в холодильнике до трёх суток или заморозьте до 3 месяцев.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Количество чили регулируйте с учётом его остроты."
+  ]
+}

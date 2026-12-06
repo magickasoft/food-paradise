@@ -1,0 +1,125 @@
+{
+  "metaSeo": {
+    "title": "Слойки с вишней — пошаговый рецепт",
+    "description": "Слойки с вишней. Основные ингредиенты — тесто слоёное, вишня без косточек, сахар. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "слойки с вишней",
+      "слойки с вишней рецепт"
+    ],
+    "og:title": "Слойки с вишней",
+    "og:description": "Слойки с вишней. Основные ингредиенты — тесто слоёное, вишня без косточек, сахар. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sloyki-s-vishney",
+    "twitterTitle": "Слойки с вишней",
+    "twitterDescription": "Слойки с вишней. Основные ингредиенты — тесто слоёное, вишня без косточек, сахар. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sloyki-s-vishney",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sloyki-s-vishney",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "слойки с вишней",
+    "слойки с вишней рецепт",
+    "слойки с вишней ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "sloyki-s-vishney",
+  "name": "sloyki-s-vishney",
+  "img": null,
+  "title": "Слойки с вишней",
+  "description": "Слойки с вишней. Основные ингредиенты — тесто слоёное, вишня без косточек, сахар. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 60,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тесто слоёное",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вишня без косточек",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал кукурузный",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Вишню разморозьте и слейте сок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с сахаром и крахмалом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тесто раскатайте до 3 мм, разделите на восемь прямоугольников.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Наполните, сложите, защипните вилкой, сделайте прорези и смажьте яйцом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 200 °C 22–25 минут, остудите 10 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Водянистую вишню хорошо обсушите.",
+    "Начинка при остывании загустеет."
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "metaSeo": {
+    "title": "Медово-горчичная заправка — пошаговый рецепт",
+    "description": "Медово-горчичная заправка. Основные ингредиенты — масло оливковое, горчица зернистая, мёд. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "медово-горчичная заправка",
+      "медово-горчичная заправка рецепт"
+    ],
+    "og:title": "Медово-горчичная заправка",
+    "og:description": "Медово-горчичная заправка. Основные ингредиенты — масло оливковое, горчица зернистая, мёд. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/medovo-gorchichnaya-zapravka",
+    "twitterTitle": "Медово-горчичная заправка",
+    "twitterDescription": "Медово-горчичная заправка. Основные ингредиенты — масло оливковое, горчица зернистая, мёд. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/medovo-gorchichnaya-zapravka",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/medovo-gorchichnaya-zapravka",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "медово-горчичная заправка",
+    "медово-горчичная заправка рецепт",
+    "медово-горчичная заправка ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "medovo-gorchichnaya-zapravka",
+  "name": "medovo-gorchichnaya-zapravka",
+  "img": null,
+  "title": "Медово-горчичная заправка",
+  "description": "Медово-горчичная заправка. Основные ингредиенты — масло оливковое, горчица зернистая, мёд. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 15,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Масло оливковое",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Горчица зернистая",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мёд",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Уксус яблочный",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Банка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Мёд размешайте с уксусом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте горчицу, соль и перец.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Взбивая венчиком, постепенно влейте масло.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Перелейте в банку и встряхните.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Подавайте к овощам и листовым салатам.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Перед использованием встряхивайте.",
+    "Если мёд густой, слегка подогрейте его отдельно."
+  ]
+}

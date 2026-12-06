@@ -1,0 +1,159 @@
+{
+  "metaSeo": {
+    "title": "Упма из манной крупы — пошаговый рецепт",
+    "description": "Несладкая манная каша с овощами, кешью и горчичными семенами. Поджаренная крупа приобретает более выраженный аромат и рассыпчатую фактуру.",
+    "keywords": [
+      "упма из манной крупы",
+      "упма из манной крупы рецепт"
+    ],
+    "og:title": "Упма из манной крупы",
+    "og:description": "Несладкая манная каша с овощами, кешью и горчичными семенами. Поджаренная крупа приобретает более выраженный аромат и рассыпчатую фактуру.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/upma-iz-mannoy-krupy",
+    "twitterTitle": "Упма из манной крупы",
+    "twitterDescription": "Несладкая манная каша с овощами, кешью и горчичными семенами. Поджаренная крупа приобретает более выраженный аромат и рассыпчатую фактуру.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/upma-iz-mannoy-krupy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/upma-iz-mannoy-krupy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "упма из манной крупы",
+    "упма из манной крупы рецепт",
+    "упма из манной крупы ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "upma-iz-mannoy-krupy",
+  "name": "upma-iz-mannoy-krupy",
+  "img": null,
+  "title": "Упма из манной крупы",
+  "description": "Несладкая манная каша с овощами, кешью и горчичными семенами. Поджаренная крупа приобретает более выраженный аромат и рассыпчатую фактуру.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Манная крупа",
+      "count": 220,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 650,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горошек зелёный",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло топлёное",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горчица семена",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кешью",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Сотейник с крышкой",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Манку прогрейте на сухой сковороде 4 минуты, помешивая, пересыпьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В топлёном масле прогрейте горчицу под крышкой до потрескивания, добавьте кешью и лук, жарьте 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте тёртую морковь и имбирь, готовьте 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте воду, посолите, добавьте горошек и вскипятите; тонкой струёй всыпьте манку при постоянном помешивании.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 4–5 минут, снимите, оставьте под крышкой 5 минут и добавьте лайм.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Всегда вводите крупу в кипящую жидкость постепенно, чтобы не образовались комки."
+  ]
+}

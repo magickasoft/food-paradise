@@ -47,6 +47,62 @@ export const CATEGORIES_ARR = [
 
 export const OTHER_CATEGORIES_ARR = [
   {
+    key: 'side-dishes',
+    name: 'side-dishes',
+    label: 'Гарниры',
+    img: null,
+    color: '#66764D',
+  },
+  {
+    key: 'preserves',
+    name: 'preserves',
+    label: 'Заготовки',
+    img: null,
+    color: '#9B503E',
+  },
+  {
+    key: 'baking',
+    name: 'baking',
+    label: 'Выпечка',
+    img: null,
+    color: '#A86132',
+  },
+  {
+    key: 'sauces',
+    name: 'sauces',
+    label: 'Соусы и заправки',
+    img: null,
+    color: '#A54835',
+  },
+  {
+    key: 'pasta-noodles',
+    name: 'pasta-noodles',
+    label: 'Паста и лапша',
+    img: null,
+    color: '#A47C2B',
+  },
+  {
+    key: 'lenten',
+    name: 'lenten',
+    label: 'Постные блюда',
+    img: null,
+    color: '#547349',
+  },
+  {
+    key: 'quick',
+    name: 'quick',
+    label: 'Быстрые рецепты',
+    img: null,
+    color: '#4E7383',
+  },
+  {
+    key: 'oven',
+    name: 'oven',
+    label: 'Блюда в духовке',
+    img: null,
+    color: '#8E5141',
+  },
+  {
     key: 'grill',
     name: 'grill',
     label: 'На мангале',

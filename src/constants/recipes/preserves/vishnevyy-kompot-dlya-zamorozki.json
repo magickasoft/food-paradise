@@ -1,0 +1,119 @@
+{
+  "metaSeo": {
+    "title": "Вишнёвый компот для заморозки — пошаговый рецепт",
+    "description": "Вишнёвый компот с ягодами для морозильника. Охлаждённый напиток разливают с запасом свободного места, чтобы жидкость могла расширяться при замерзании.",
+    "keywords": [
+      "вишнёвый компот для заморозки",
+      "вишнёвый компот для заморозки рецепт"
+    ],
+    "og:title": "Вишнёвый компот для заморозки",
+    "og:description": "Вишнёвый компот с ягодами для морозильника. Охлаждённый напиток разливают с запасом свободного места, чтобы жидкость могла расширяться при замерзании.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/vishnevyy-kompot-dlya-zamorozki",
+    "twitterTitle": "Вишнёвый компот для заморозки",
+    "twitterDescription": "Вишнёвый компот с ягодами для морозильника. Охлаждённый напиток разливают с запасом свободного места, чтобы жидкость могла расширяться при замерзании.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vishnevyy-kompot-dlya-zamorozki",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vishnevyy-kompot-dlya-zamorozki",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "вишнёвый компот для заморозки",
+    "вишнёвый компот для заморозки рецепт",
+    "вишнёвый компот для заморозки ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "vishnevyy-kompot-dlya-zamorozki",
+  "name": "vishnevyy-kompot-dlya-zamorozki",
+  "img": null,
+  "title": "Вишнёвый компот для заморозки",
+  "description": "Вишнёвый компот с ягодами для морозильника. Охлаждённый напиток разливают с запасом свободного места, чтобы жидкость могла расширяться при замерзании.",
+  "calories": null,
+  "preparation": 20,
+  "time": 330,
+  "level": 2,
+  "rating": 0,
+  "portions": 15,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Вишня без косточек",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1800,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Водяная баня",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Вишню промойте и проверьте косточки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В воде растворите сахар и доведите до кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте ягоды и варите 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Быстро охладите на водяной бане.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разлейте с запасом 3 см под крышкой, заморозьте до 6 месяцев, размораживайте в холодильнике.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для стекла используйте только разрешённые для замораживания формы."
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "metaSeo": {
+    "title": "Солёные сырники с зеленью — пошаговый рецепт",
+    "description": "Сырники без сахара с тёртым сыром, укропом и зелёным луком. Их подрумянивают с двух сторон и доводят под крышкой.",
+    "keywords": [
+      "солёные сырники с зеленью",
+      "солёные сырники с зеленью рецепт"
+    ],
+    "og:title": "Солёные сырники с зеленью",
+    "og:description": "Сырники без сахара с тёртым сыром, укропом и зелёным луком. Их подрумянивают с двух сторон и доводят под крышкой.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/solenye-syrniki-s-zelenyu",
+    "twitterTitle": "Солёные сырники с зеленью",
+    "twitterDescription": "Сырники без сахара с тёртым сыром, укропом и зелёным луком. Их подрумянивают с двух сторон и доводят под крышкой.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/solenye-syrniki-s-zelenyu",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/solenye-syrniki-s-zelenyu",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "солёные сырники с зеленью",
+    "солёные сырники с зеленью рецепт",
+    "солёные сырники с зеленью ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "solenye-syrniki-s-zelenyu",
+  "name": "solenye-syrniki-s-zelenyu",
+  "img": null,
+  "title": "Солёные сырники с зеленью",
+  "description": "Сырники без сахара с тёртым сыром, укропом и зелёным луком. Их подрумянивают с двух сторон и доводят под крышкой.",
+  "calories": null,
+  "preparation": 15,
+  "time": 35,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Творог 9%",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сыр полутвёрдый",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Укроп",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук зелёный",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Сковорода с крышкой",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Творог разомните с яйцом и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте тёртый сыр, измельчённую зелень и 65 г муки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сформуйте 8 шайб и обваляйте в оставшейся муке.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обжарьте в масле по 3–4 минуты с каждой стороны.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте под крышкой 4 минуты на минимальном огне.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Соль корректируйте с учётом солёности сыра."
+  ]
+}

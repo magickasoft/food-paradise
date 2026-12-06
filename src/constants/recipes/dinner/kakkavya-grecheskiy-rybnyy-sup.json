@@ -1,0 +1,163 @@
+{
+  "metaSeo": {
+    "title": "Каккавья — греческий рыбный суп — пошаговый рецепт",
+    "description": "Греческий рыбный суп с картофелем и лимонным соком. Крупные куски филе добавляют после размягчения овощей, чтобы рыба сохранила форму.",
+    "keywords": [
+      "каккавья — греческий рыбный суп",
+      "каккавья — греческий рыбный суп рецепт"
+    ],
+    "og:title": "Каккавья — греческий рыбный суп",
+    "og:description": "Греческий рыбный суп с картофелем и лимонным соком. Крупные куски филе добавляют после размягчения овощей, чтобы рыба сохранила форму.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kakkavya-grecheskiy-rybnyy-sup",
+    "twitterTitle": "Каккавья — греческий рыбный суп",
+    "twitterDescription": "Греческий рыбный суп с картофелем и лимонным соком. Крупные куски филе добавляют после размягчения овощей, чтобы рыба сохранила форму.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kakkavya-grecheskiy-rybnyy-sup",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kakkavya-grecheskiy-rybnyy-sup",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "каккавья — греческий рыбный суп",
+    "каккавья — греческий рыбный суп рецепт",
+    "каккавья — греческий рыбный суп ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "kakkavya-grecheskiy-rybnyy-sup",
+  "name": "kakkavya-grecheskiy-rybnyy-sup",
+  "img": null,
+  "title": "Каккавья — греческий рыбный суп",
+  "description": "Греческий рыбный суп с картофелем и лимонным соком. Крупные куски филе добавляют после размягчения овощей, чтобы рыба сохранила форму.",
+  "calories": null,
+  "preparation": 20,
+  "time": 55,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Филе белой рыбы",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сельдерей стеблевой",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1600,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец чёрный",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель нарежьте крупно, остальные овощи небольшими кусочками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В кастрюле прогрейте лук и сельдерей в половине масла 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте картофель, морковь, воду, соль и перец, варите 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Положите рыбу крупными кусками, готовьте 8–12 минут до 63 °C в центре.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте лимонный сок, оставшееся масло и петрушку, перемешайте осторожным покачиванием кастрюли.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Проверьте филе на мелкие кости до закладки в суп."
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "metaSeo": {
+    "title": "Рассыпчатый рис басмати — пошаговый рецепт",
+    "description": "Басмати с разделяющимися длинными зёрнами и сливочным ароматом. После короткой варки рис доходит под крышкой без дополнительного нагрева.",
+    "keywords": [
+      "рассыпчатый рис басмати",
+      "рассыпчатый рис басмати рецепт"
+    ],
+    "og:title": "Рассыпчатый рис басмати",
+    "og:description": "Басмати с разделяющимися длинными зёрнами и сливочным ароматом. После короткой варки рис доходит под крышкой без дополнительного нагрева.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/rassypchatyy-ris-basmati",
+    "twitterTitle": "Рассыпчатый рис басмати",
+    "twitterDescription": "Басмати с разделяющимися длинными зёрнами и сливочным ароматом. После короткой варки рис доходит под крышкой без дополнительного нагрева.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/rassypchatyy-ris-basmati",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/rassypchatyy-ris-basmati",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "рассыпчатый рис басмати",
+    "рассыпчатый рис басмати рецепт",
+    "рассыпчатый рис басмати ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "rassypchatyy-ris-basmati",
+  "name": "rassypchatyy-ris-basmati",
+  "img": null,
+  "title": "Рассыпчатый рис басмати",
+  "description": "Басмати с разделяющимися длинными зёрнами и сливочным ароматом. После короткой варки рис доходит под крышкой без дополнительного нагрева.",
+  "calories": null,
+  "preparation": 15,
+  "time": 35,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Рис басмати",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 480,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля с плотной крышкой",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Рис промойте 4–5 раз.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте водой, добавьте соль и масло.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Доведите до кипения, уменьшите нагрев до минимума.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите под плотной крышкой 12 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выключите, выдержите 10 минут и разрыхлите вилкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не открывайте крышку во время набухания."
+  ]
+}

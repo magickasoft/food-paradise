@@ -1,0 +1,149 @@
+{
+  "metaSeo": {
+    "title": "Ахо бланко — пошаговый рецепт",
+    "description": "Холодный миндальный суп с чесноком и виноградом. Хлеб связывает эмульсию, а хересный уксус балансирует вкус орехов и масла.",
+    "keywords": [
+      "ахо бланко",
+      "ахо бланко рецепт"
+    ],
+    "og:title": "Ахо бланко",
+    "og:description": "Холодный миндальный суп с чесноком и виноградом. Хлеб связывает эмульсию, а хересный уксус балансирует вкус орехов и масла.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/aho-blanko",
+    "twitterTitle": "Ахо бланко",
+    "twitterDescription": "Холодный миндальный суп с чесноком и виноградом. Хлеб связывает эмульсию, а хересный уксус балансирует вкус орехов и масла.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/aho-blanko",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/aho-blanko",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "ахо бланко",
+    "ахо бланко рецепт",
+    "ахо бланко ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "aho-blanko",
+  "name": "aho-blanko",
+  "img": null,
+  "title": "Ахо бланко",
+  "description": "Холодный миндальный суп с чесноком и виноградом. Хлеб связывает эмульсию, а хересный уксус балансирует вкус орехов и масла.",
+  "calories": null,
+  "preparation": 20,
+  "time": 120,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Миндаль очищенный",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Хлеб белый без корки",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода холодная питьевая",
+      "count": 700,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 70,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Уксус хересный",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Виноград без косточек",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Мощный блендер",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Хлеб замочите в 200 мл отмеренной воды на 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Миндаль измельчите с чесноком и оставшейся водой в мощном блендере.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте хлеб, уксус и соль, пробейте до максимально гладкой консистенции.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "При работающем блендере постепенно влейте масло, затем охладите суп 90 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разлейте, добавьте половинки винограда и подавайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для особенно шелковистой текстуры протрите готовую смесь через мелкое сито."
+  ]
+}

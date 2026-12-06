@@ -1,0 +1,149 @@
+{
+  "metaSeo": {
+    "title": "Кабачковая икра — пошаговый рецепт",
+    "description": "Кабачковая икра с морковью, луком и томатной пастой. После измельчения её уваривают до густоты и быстро охлаждают перед хранением.",
+    "keywords": [
+      "кабачковая икра",
+      "кабачковая икра рецепт"
+    ],
+    "og:title": "Кабачковая икра",
+    "og:description": "Кабачковая икра с морковью, луком и томатной пастой. После измельчения её уваривают до густоты и быстро охлаждают перед хранением.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kabachkovaya-ikra",
+    "twitterTitle": "Кабачковая икра",
+    "twitterDescription": "Кабачковая икра с морковью, луком и томатной пастой. После измельчения её уваривают до густоты и быстро охлаждают перед хранением.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kabachkovaya-ikra",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kabachkovaya-ikra",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кабачковая икра",
+    "кабачковая икра рецепт",
+    "кабачковая икра ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "kabachkovaya-ikra",
+  "name": "kabachkovaya-ikra",
+  "img": null,
+  "title": "Кабачковая икра",
+  "description": "Кабачковая икра с морковью, луком и томатной пастой. После измельчения её уваривают до густоты и быстро охлаждают перед хранением.",
+  "calories": null,
+  "preparation": 20,
+  "time": 270,
+  "level": 2,
+  "rating": 0,
+  "portions": 15,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Кабачки очищенные",
+      "count": 1600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томатная паста",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Уксус 5%",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Овощи нарежьте, лук и морковь обжарьте в масле 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте кабачки, тушите под крышкой 35 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пробейте, вмешайте пасту, сахар, соль и уксус.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Уварите 15–20 минут до густоты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Остудите в небольших ёмкостях, храните в холодильнике до трёх суток либо в морозильнике до 3 месяцев.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Помешивайте икру по дну, она легко пригорает."
+  ]
+}

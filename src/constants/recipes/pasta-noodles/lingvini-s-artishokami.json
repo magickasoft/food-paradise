@@ -1,0 +1,158 @@
+{
+  "metaSeo": {
+    "title": "Лингвини с артишоками — пошаговый рецепт",
+    "description": "Лингвини с артишоками. Основные ингредиенты — лингвини, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "лингвини с артишоками",
+      "лингвини с артишоками рецепт"
+    ],
+    "og:title": "Лингвини с артишоками",
+    "og:description": "Лингвини с артишоками. Основные ингредиенты — лингвини, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/lingvini-s-artishokami",
+    "twitterTitle": "Лингвини с артишоками",
+    "twitterDescription": "Лингвини с артишоками. Основные ингредиенты — лингвини, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/lingvini-s-artishokami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/lingvini-s-artishokami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "лингвини с артишоками",
+    "лингвини с артишоками рецепт",
+    "лингвини с артишоками ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "pasta-noodles"
+    }
+  ],
+  "key": "lingvini-s-artishokami",
+  "name": "lingvini-s-artishokami",
+  "img": null,
+  "title": "Лингвини с артишоками",
+  "description": "Лингвини с артишоками. Основные ингредиенты — лингвини, вода для варки, соль. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Лингвини",
+      "count": 320,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для варки",
+      "count": 3000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Артишоки консервированные без жидкости",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вино белое",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Артишоки разрежьте четвертинками и обсушите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте чеснок в масле, обжарьте артишоки 4 минуты, влейте вино и выпарите наполовину.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пасту варите в указанной воде с 15 г соли на минуту меньше срока упаковки. Сохраните 200 мл отвара.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите пасту в соус, перемешивайте на слабом огне минуту, добавляя отвар для сочности. Оставшуюся соль добавляйте после пробы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте лимон, сыр и петрушку.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Солёный маринад артишоков нужно полностью слить.",
+    "Соус и паста должны быть готовы примерно одновременно."
+  ]
+}

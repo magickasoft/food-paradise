@@ -1,0 +1,141 @@
+{
+  "metaSeo": {
+    "title": "Кускус с изюмом и миндалём — пошаговый рецепт",
+    "description": "Кускус с изюмом, поджаренным миндалём и лёгкой коричной нотой. Кипяток размягчает крупу без варки, а масло помогает разделить зёрна.",
+    "keywords": [
+      "кускус с изюмом и миндалём",
+      "кускус с изюмом и миндалём рецепт"
+    ],
+    "og:title": "Кускус с изюмом и миндалём",
+    "og:description": "Кускус с изюмом, поджаренным миндалём и лёгкой коричной нотой. Кипяток размягчает крупу без варки, а масло помогает разделить зёрна.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kuskus-s-izyumom-i-mindalem",
+    "twitterTitle": "Кускус с изюмом и миндалём",
+    "twitterDescription": "Кускус с изюмом, поджаренным миндалём и лёгкой коричной нотой. Кипяток размягчает крупу без варки, а масло помогает разделить зёрна.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuskus-s-izyumom-i-mindalem",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuskus-s-izyumom-i-mindalem",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кускус с изюмом и миндалём",
+    "кускус с изюмом и миндалём рецепт",
+    "кускус с изюмом и миндалём ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "kuskus-s-izyumom-i-mindalem",
+  "name": "kuskus-s-izyumom-i-mindalem",
+  "img": null,
+  "title": "Кускус с изюмом и миндалём",
+  "description": "Кускус с изюмом, поджаренным миндалём и лёгкой коричной нотой. Кипяток размягчает крупу без варки, а масло помогает разделить зёрна.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Кускус",
+      "count": 280,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода кипяток",
+      "count": 360,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Изюм",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Миндаль",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Корица",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска с крышкой",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Вилка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Изюм промойте, миндаль подсушите на сковороде.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Кускус смешайте с солью, корицей и изюмом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте кипятком, накройте на 8 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разрыхлите вилкой и добавьте масло.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте орехи и петрушку.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не перемешивайте крупу до полного впитывания воды."
+  ]
+}

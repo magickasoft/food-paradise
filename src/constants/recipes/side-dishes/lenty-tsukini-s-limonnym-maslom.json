@@ -1,0 +1,135 @@
+{
+  "metaSeo": {
+    "title": "Ленты цукини с лимонным маслом — пошаговый рецепт",
+    "description": "Тонкие ленты цукини в лимонном сливочном масле. Всего несколько минут на сковороде сохраняют их форму и нежную упругость.",
+    "keywords": [
+      "ленты цукини с лимонным маслом",
+      "ленты цукини с лимонным маслом рецепт"
+    ],
+    "og:title": "Ленты цукини с лимонным маслом",
+    "og:description": "Тонкие ленты цукини в лимонном сливочном масле. Всего несколько минут на сковороде сохраняют их форму и нежную упругость.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/lenty-tsukini-s-limonnym-maslom",
+    "twitterTitle": "Ленты цукини с лимонным маслом",
+    "twitterDescription": "Тонкие ленты цукини в лимонном сливочном масле. Всего несколько минут на сковороде сохраняют их форму и нежную упругость.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/lenty-tsukini-s-limonnym-maslom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/lenty-tsukini-s-limonnym-maslom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "ленты цукини с лимонным маслом",
+    "ленты цукини с лимонным маслом рецепт",
+    "ленты цукини с лимонным маслом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "lenty-tsukini-s-limonnym-maslom",
+  "name": "lenty-tsukini-s-limonnym-maslom",
+  "img": null,
+  "title": "Ленты цукини с лимонным маслом",
+  "description": "Тонкие ленты цукини в лимонном сливочном масле. Всего несколько минут на сковороде сохраняют их форму и нежную упругость.",
+  "calories": null,
+  "preparation": 15,
+  "time": 25,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Цукини",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 55,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Цедра лимона",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Овощечистка",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Цукини нарежьте широкими лентами овощечисткой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В смеси масел прогрейте чеснок 30 секунд.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте ленты и готовьте 2–3 минуты, переворачивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посолите и добавьте лимонный сок с цедрой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Немедленно снимите с нагрева и подавайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Водянистую сердцевину крупных цукини не используйте."
+  ]
+}

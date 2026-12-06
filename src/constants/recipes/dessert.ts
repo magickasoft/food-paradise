@@ -35,6 +35,47 @@ import RISOVYY_PUDING_S_VANILYU from './desserts/risovyy-puding-s-vanilyu.json'
 import PECHENYE_YABLOKI_S_TVOROGOM from './desserts/pechenye-yabloki-s-tvorogom.json'
 import KOKOSOVYE_MAKARUNY from './desserts/kokosovye-makaruny.json'
 
+import VANILNOE_MOROZHENOE_NA_ZHELTKAH from './desserts/vanilnoe-morozhenoe-na-zheltkah.json'
+import SHOKOLADNOE_MOROZHENOE from './desserts/shokoladnoe-morozhenoe.json'
+import KLUBNICHNOE_MOROZHENOE_BEZ_YAITS from './desserts/klubnichnoe-morozhenoe-bez-yaits.json'
+import FISTASHKOVOE_MOROZHENOE from './desserts/fistashkovoe-morozhenoe.json'
+import KOFEYNOE_MOROZHENOE from './desserts/kofeynoe-morozhenoe.json'
+import KOKOSOVOE_MOROZHENOE from './desserts/kokosovoe-morozhenoe.json'
+import LIMONNYY_SORBET from './desserts/limonnyy-sorbet.json'
+import MALINOVYY_SORBET from './desserts/malinovyy-sorbet.json'
+import MANGOVYY_SORBET from './desserts/mangovyy-sorbet.json'
+import ZAMOROZHENNYY_YOGURT_S_YAGODAMI from './desserts/zamorozhennyy-yogurt-s-yagodami.json'
+import SEMIFREDDO_S_MINDALEM from './desserts/semifreddo-s-mindalem.json'
+import SHOKOLADNOE_PARFE_S_OREHAMI from './desserts/shokoladnoe-parfe-s-orehami.json'
+import SHOKOLADNYY_MUSS_BEZ_SYRYH_YAITS from './desserts/shokoladnyy-muss-bez-syryh-yaits.json'
+import LIMONNYY_MUSS from './desserts/limonnyy-muss.json'
+import KLUBNICHNYY_MUSS from './desserts/klubnichnyy-muss.json'
+import ITALYANSKIY_SHOKOLADNYY_BUDINO from './desserts/italyanskiy-shokoladnyy-budino.json'
+import VANILNYY_PUDING from './desserts/vanilnyy-puding.json'
+import KARAMELNYY_FLAN from './desserts/karamelnyy-flan.json'
+import KREMA_KATALANA from './desserts/krema-katalana.json'
+import SABAYON_S_YAGODAMI from './desserts/sabayon-s-yagodami.json'
+import APELSINOVOE_ZHELE from './desserts/apelsinovoe-zhele.json'
+import SMETANNOE_ZHELE_S_VANILYU from './desserts/smetannoe-zhele-s-vanilyu.json'
+import KOFEYNOE_ZHELE_SO_SLIVKAMI from './desserts/kofeynoe-zhele-so-slivkami.json'
+import ZHELE_IZ_IGRISTOGO_VINA_S_VINOGRADOM from './desserts/zhele-iz-igristogo-vina-s-vinogradom.json'
+import YABLOCHNAYA_PASTILA_BEZ_BELKA from './desserts/yablochnaya-pastila-bez-belka.json'
+import MARMELAD_IZ_YAGOD_NA_AGARE from './desserts/marmelad-iz-yagod-na-agare.json'
+import RAHAT_LUKUM_S_FISTASHKAMI from './desserts/rahat-lukum-s-fistashkami.json'
+import KOKOSOVYE_KONFETY_S_MINDALEM from './desserts/kokosovye-konfety-s-mindalem.json'
+import SHOKOLADNAYA_KOLBASKA from './desserts/shokoladnaya-kolbaska.json'
+import SCHERBET_S_ARAHISOM from './desserts/scherbet-s-arahisom.json'
+import SLIVOCHNAYA_POMADKA from './desserts/slivochnaya-pomadka.json'
+import FINIKOVYE_KONFETY_S_KAKAO from './desserts/finikovye-konfety-s-kakao.json'
+import KOZINAKI_IZ_KUNZHUTA from './desserts/kozinaki-iz-kunzhuta.json'
+import SHOKOLADNYE_MEDIANTY from './desserts/shokoladnye-medianty.json'
+import BANANY_V_KARAMELI from './desserts/banany-v-karameli.json'
+import GRUSHI_V_KRASNOM_VINE from './desserts/grushi-v-krasnom-vine.json'
+import PLAVAYUSCHIE_OSTROVA from './desserts/plavayuschie-ostrova.json'
+import ITON_MESS from './desserts/iton-mess.json'
+import TRAYFL_S_KLUBNIKOY from './desserts/trayfl-s-klubnikoy.json'
+import BANOFFI_V_STAKANAH from './desserts/banoffi-v-stakanah.json'
+
 import { withAssetPath } from '@/lib/withAssetPath'
 
 const toRecipes = (raw: readonly Recipe[]): Recipe[] => raw.map(item => withAssetPath<Recipe>(item))
@@ -74,4 +115,44 @@ export const DESSERT: Recipe[] = toRecipes([
   RISOVYY_PUDING_S_VANILYU,
   PECHENYE_YABLOKI_S_TVOROGOM,
   KOKOSOVYE_MAKARUNY,
+  VANILNOE_MOROZHENOE_NA_ZHELTKAH,
+  SHOKOLADNOE_MOROZHENOE,
+  KLUBNICHNOE_MOROZHENOE_BEZ_YAITS,
+  FISTASHKOVOE_MOROZHENOE,
+  KOFEYNOE_MOROZHENOE,
+  KOKOSOVOE_MOROZHENOE,
+  LIMONNYY_SORBET,
+  MALINOVYY_SORBET,
+  MANGOVYY_SORBET,
+  ZAMOROZHENNYY_YOGURT_S_YAGODAMI,
+  SEMIFREDDO_S_MINDALEM,
+  SHOKOLADNOE_PARFE_S_OREHAMI,
+  SHOKOLADNYY_MUSS_BEZ_SYRYH_YAITS,
+  LIMONNYY_MUSS,
+  KLUBNICHNYY_MUSS,
+  ITALYANSKIY_SHOKOLADNYY_BUDINO,
+  VANILNYY_PUDING,
+  KARAMELNYY_FLAN,
+  KREMA_KATALANA,
+  SABAYON_S_YAGODAMI,
+  APELSINOVOE_ZHELE,
+  SMETANNOE_ZHELE_S_VANILYU,
+  KOFEYNOE_ZHELE_SO_SLIVKAMI,
+  ZHELE_IZ_IGRISTOGO_VINA_S_VINOGRADOM,
+  YABLOCHNAYA_PASTILA_BEZ_BELKA,
+  MARMELAD_IZ_YAGOD_NA_AGARE,
+  RAHAT_LUKUM_S_FISTASHKAMI,
+  KOKOSOVYE_KONFETY_S_MINDALEM,
+  SHOKOLADNAYA_KOLBASKA,
+  SCHERBET_S_ARAHISOM,
+  SLIVOCHNAYA_POMADKA,
+  FINIKOVYE_KONFETY_S_KAKAO,
+  KOZINAKI_IZ_KUNZHUTA,
+  SHOKOLADNYE_MEDIANTY,
+  BANANY_V_KARAMELI,
+  GRUSHI_V_KRASNOM_VINE,
+  PLAVAYUSCHIE_OSTROVA,
+  ITON_MESS,
+  TRAYFL_S_KLUBNIKOY,
+  BANOFFI_V_STAKANAH,
 ])

@@ -1,0 +1,152 @@
+{
+  "metaSeo": {
+    "title": "Кукурузные оладьи с фетой — пошаговый рецепт",
+    "description": "Кукурузные оладьи с фетой и зелёным луком. Сладость зёрен сочетается с солоноватым сыром, а небольшие порции теста быстро пропекаются.",
+    "keywords": [
+      "кукурузные оладьи с фетой",
+      "кукурузные оладьи с фетой рецепт"
+    ],
+    "og:title": "Кукурузные оладьи с фетой",
+    "og:description": "Кукурузные оладьи с фетой и зелёным луком. Сладость зёрен сочетается с солоноватым сыром, а небольшие порции теста быстро пропекаются.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kukuruznye-oladi-s-fetoy",
+    "twitterTitle": "Кукурузные оладьи с фетой",
+    "twitterDescription": "Кукурузные оладьи с фетой и зелёным луком. Сладость зёрен сочетается с солоноватым сыром, а небольшие порции теста быстро пропекаются.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kukuruznye-oladi-s-fetoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kukuruznye-oladi-s-fetoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кукурузные оладьи с фетой",
+    "кукурузные оладьи с фетой рецепт",
+    "кукурузные оладьи с фетой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "kukuruznye-oladi-s-fetoy",
+  "name": "kukuruznye-oladi-s-fetoy",
+  "img": null,
+  "title": "Кукурузные оладьи с фетой",
+  "description": "Кукурузные оладьи с фетой и зелёным луком. Сладость зёрен сочетается с солоноватым сыром, а небольшие порции теста быстро пропекаются.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Кукуруза консервированная без жидкости",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 100,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Молоко",
+      "count": 80,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Фета",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук зелёный",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Разрыхлитель",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Решётка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Кукурузу тщательно обсушите, зелёный лук нарежьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Яйца смешайте с молоком, мукой, разрыхлителем и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте кукурузу, лук и раскрошенную фету.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Жарьте небольшие оладьи в масле по 3 минуты с каждой стороны на умеренном огне.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Готовые держите на решётке и подавайте тёплыми.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Если фета очень солёная, уменьшите добавленную соль."
+  ]
+}

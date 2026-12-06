@@ -1,0 +1,153 @@
+{
+  "metaSeo": {
+    "title": "Ватрушки с творогом — пошаговый рецепт",
+    "description": "Ватрушки с творогом. Основные ингредиенты — мука, молоко, яйца. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "ватрушки с творогом",
+      "ватрушки с творогом рецепт"
+    ],
+    "og:title": "Ватрушки с творогом",
+    "og:description": "Ватрушки с творогом. Основные ингредиенты — мука, молоко, яйца. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/vatrushki-s-tvorogom",
+    "twitterTitle": "Ватрушки с творогом",
+    "twitterDescription": "Ватрушки с творогом. Основные ингредиенты — мука, молоко, яйца. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vatrushki-s-tvorogom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vatrushki-s-tvorogom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "ватрушки с творогом",
+    "ватрушки с творогом рецепт",
+    "ватрушки с творогом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "vatrushki-s-tvorogom",
+  "name": "vatrushki-s-tvorogom",
+  "img": null,
+  "title": "Ватрушки с творогом",
+  "description": "Ватрушки с творогом. Основные ингредиенты — мука, молоко, яйца. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 40,
+  "time": 190,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 550,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 280,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 160,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Дрожжи сухие",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Творог",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Ванильный сахар",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Стакан",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Из муки, молока, 50 г яйца, масла, 70 г сахара, дрожжей и соли замесите тесто, оставьте на 80 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Творог смешайте с 50 г яйца, остальным сахаром и ванилью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сформуйте 12 шариков, расстаивайте 25 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Дном стакана сделайте углубления, наполните творогом и смажьте края оставшимся яйцом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 180 °C 25 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Творог предварительно отцедите.",
+    "Стакан окунайте в муку."
+  ]
+}

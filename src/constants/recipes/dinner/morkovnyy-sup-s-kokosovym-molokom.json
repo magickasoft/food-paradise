@@ -1,0 +1,157 @@
+{
+  "metaSeo": {
+    "title": "Морковный суп с кокосовым молоком — пошаговый рецепт",
+    "description": "Морковный суп-пюре с имбирём, кокосовым молоком и лаймом. Кумин добавляет тёплый аромат, кинза освежает готовое блюдо.",
+    "keywords": [
+      "морковный суп с кокосовым молоком",
+      "морковный суп с кокосовым молоком рецепт"
+    ],
+    "og:title": "Морковный суп с кокосовым молоком",
+    "og:description": "Морковный суп-пюре с имбирём, кокосовым молоком и лаймом. Кумин добавляет тёплый аромат, кинза освежает готовое блюдо.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/morkovnyy-sup-s-kokosovym-molokom",
+    "twitterTitle": "Морковный суп с кокосовым молоком",
+    "twitterDescription": "Морковный суп-пюре с имбирём, кокосовым молоком и лаймом. Кумин добавляет тёплый аромат, кинза освежает готовое блюдо.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morkovnyy-sup-s-kokosovym-molokom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morkovnyy-sup-s-kokosovym-molokom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "морковный суп с кокосовым молоком",
+    "морковный суп с кокосовым молоком рецепт",
+    "морковный суп с кокосовым молоком ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "morkovnyy-sup-s-kokosovym-molokom",
+  "name": "morkovnyy-sup-s-kokosovym-molokom",
+  "img": null,
+  "title": "Морковный суп с кокосовым молоком",
+  "description": "Морковный суп-пюре с имбирём, кокосовым молоком и лаймом. Кумин добавляет тёплый аромат, кинза освежает готовое блюдо.",
+  "calories": null,
+  "preparation": 20,
+  "time": 50,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Морковь",
+      "count": 900,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко кокосовое",
+      "count": 400,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Бульон овощной",
+      "count": 1100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Кумин",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кинза",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Погружной блендер",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук и имбирь измельчите, морковь нарежьте тонкими кружками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В масле прогрейте лук 5 минут, добавьте имбирь и кумин на минуту.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте морковь и бульон, посолите, варите 25 минут до полной мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте кокосовое молоко и пробейте блендером, прогрейте 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимите, добавьте лайм и кинзу.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Тонкая нарезка моркови сокращает варку и помогает получить гладкое пюре."
+  ]
+}

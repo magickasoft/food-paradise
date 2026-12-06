@@ -1,0 +1,120 @@
+{
+  "metaSeo": {
+    "title": "Варенье из чёрной смородины — пошаговый рецепт",
+    "description": "Варенье с насыщенным смородиновым вкусом. Ягоды сначала размягчают в воде, чтобы кожица не осталась слишком плотной после добавления сахара.",
+    "keywords": [
+      "варенье из чёрной смородины",
+      "варенье из чёрной смородины рецепт"
+    ],
+    "og:title": "Варенье из чёрной смородины",
+    "og:description": "Варенье с насыщенным смородиновым вкусом. Ягоды сначала размягчают в воде, чтобы кожица не осталась слишком плотной после добавления сахара.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/varene-iz-chernoy-smorodiny",
+    "twitterTitle": "Варенье из чёрной смородины",
+    "twitterDescription": "Варенье с насыщенным смородиновым вкусом. Ягоды сначала размягчают в воде, чтобы кожица не осталась слишком плотной после добавления сахара.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/varene-iz-chernoy-smorodiny",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/varene-iz-chernoy-smorodiny",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "варенье из чёрной смородины",
+    "варенье из чёрной смородины рецепт",
+    "варенье из чёрной смородины ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "varene-iz-chernoy-smorodiny",
+  "name": "varene-iz-chernoy-smorodiny",
+  "img": null,
+  "title": "Варенье из чёрной смородины",
+  "description": "Варенье с насыщенным смородиновым вкусом. Ягоды сначала размягчают в воде, чтобы кожица не осталась слишком плотной после добавления сахара.",
+  "calories": null,
+  "preparation": 20,
+  "time": 210,
+  "level": 2,
+  "rating": 0,
+  "portions": 20,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Смородина чёрная",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля с толстым дном",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    },
+    {
+      "name": "Холодное блюдце",
+      "img": null
+    },
+    {
+      "name": "Чистые ёмкости",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Смородину переберите, удалите плодоножки и промойте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В воде прогрейте ягоды 7 минут до размягчения, добавьте сахар и варите ещё 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Проверьте густоту каплей на холодном блюдце: после охлаждения она должна растекаться медленно.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите в чистые термостойкие небольшие ёмкости, остудите в течение двух часов и закройте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Храните при 2–4 °C до 14 дней либо заморозьте при −18 °C до 6 месяцев, оставляя 2 см свободного места.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Сахар добавляйте после размягчения кожицы.",
+    "Это рецепт для холодильника или морозильника. Для хранения при комнатной температуре требуется отдельно проверенный режим консервирования."
+  ]
+}

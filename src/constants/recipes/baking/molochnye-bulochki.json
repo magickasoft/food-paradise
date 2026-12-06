@@ -1,0 +1,148 @@
+{
+  "metaSeo": {
+    "title": "Молочные булочки — пошаговый рецепт",
+    "description": "Молочные булочки. Основные ингредиенты — мука, молоко, яйцо. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "молочные булочки",
+      "молочные булочки рецепт"
+    ],
+    "og:title": "Молочные булочки",
+    "og:description": "Молочные булочки. Основные ингредиенты — мука, молоко, яйцо. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/molochnye-bulochki",
+    "twitterTitle": "Молочные булочки",
+    "twitterDescription": "Молочные булочки. Основные ингредиенты — мука, молоко, яйцо. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/molochnye-bulochki",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/molochnye-bulochki",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "молочные булочки",
+    "молочные булочки рецепт",
+    "молочные булочки ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "molochnye-bulochki",
+  "name": "molochnye-bulochki",
+  "img": null,
+  "title": "Молочные булочки",
+  "description": "Молочные булочки. Основные ингредиенты — мука, молоко, яйцо. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 30,
+  "time": 200,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 550,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 280,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Дрожжи сухие",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Желток",
+      "count": 20,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Кисточка",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Тёплое молоко смешайте с дрожжами, сахаром и яйцом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте муку и соль, затем мягкое масло, вымесите 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте на 80 минут, разделите на 12 шариков.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выложите с промежутками, расстаивайте 35 минут и смажьте желтком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 180 °C 22–25 минут, остудите под полотенцем.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Молоко должно быть тёплым, а не горячим.",
+    "Подворачивайте шов вниз."
+  ]
+}

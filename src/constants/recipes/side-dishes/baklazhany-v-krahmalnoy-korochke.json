@@ -1,0 +1,141 @@
+{
+  "metaSeo": {
+    "title": "Баклажаны в крахмальной корочке — пошаговый рецепт",
+    "description": "Баклажанные кубики в тонкой крахмальной корочке. Соус с лаймом и чесноком добавляют перед подачей, чтобы сохранить хруст.",
+    "keywords": [
+      "баклажаны в крахмальной корочке",
+      "баклажаны в крахмальной корочке рецепт"
+    ],
+    "og:title": "Баклажаны в крахмальной корочке",
+    "og:description": "Баклажанные кубики в тонкой крахмальной корочке. Соус с лаймом и чесноком добавляют перед подачей, чтобы сохранить хруст.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/baklazhany-v-krahmalnoy-korochke",
+    "twitterTitle": "Баклажаны в крахмальной корочке",
+    "twitterDescription": "Баклажанные кубики в тонкой крахмальной корочке. Соус с лаймом и чесноком добавляют перед подачей, чтобы сохранить хруст.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/baklazhany-v-krahmalnoy-korochke",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/baklazhany-v-krahmalnoy-korochke",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "баклажаны в крахмальной корочке",
+    "баклажаны в крахмальной корочке рецепт",
+    "баклажаны в крахмальной корочке ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "baklazhany-v-krahmalnoy-korochke",
+  "name": "baklazhany-v-krahmalnoy-korochke",
+  "img": null,
+  "title": "Баклажаны в крахмальной корочке",
+  "description": "Баклажанные кубики в тонкой крахмальной корочке. Соус с лаймом и чесноком добавляют перед подачей, чтобы сохранить хруст.",
+  "calories": null,
+  "preparation": 15,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Баклажаны",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал кукурузный",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное для жарки",
+      "count": 500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кунжут",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник для фритюра",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Баклажаны нарежьте кубиками 3 см и слегка смочите водой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обваляйте в крахмале, стряхните излишки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Жарьте партиями при 175 °C 4–5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соевый соус смешайте с лаймом, сахаром и чесноком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Быстро перемешайте горячие баклажаны с соусом и кунжутом.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Соус добавляйте непосредственно перед едой."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "metaSeo": {
+    "title": "Крем-суп из шпината — пошаговый рецепт",
+    "description": "Шпинатный суп-пюре с картофелем и сливками. Зелень варят недолго, затем быстро измельчают для сохранения свежего цвета.",
+    "keywords": [
+      "крем-суп из шпината",
+      "крем-суп из шпината рецепт"
+    ],
+    "og:title": "Крем-суп из шпината",
+    "og:description": "Шпинатный суп-пюре с картофелем и сливками. Зелень варят недолго, затем быстро измельчают для сохранения свежего цвета.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/krem-sup-iz-shpinata",
+    "twitterTitle": "Крем-суп из шпината",
+    "twitterDescription": "Шпинатный суп-пюре с картофелем и сливками. Зелень варят недолго, затем быстро измельчают для сохранения свежего цвета.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/krem-sup-iz-shpinata",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/krem-sup-iz-shpinata",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "крем-суп из шпината",
+    "крем-суп из шпината рецепт",
+    "крем-суп из шпината ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "krem-sup-iz-shpinata",
+  "name": "krem-sup-iz-shpinata",
+  "img": null,
+  "title": "Крем-суп из шпината",
+  "description": "Шпинатный суп-пюре с картофелем и сливками. Зелень варят недолго, затем быстро измельчают для сохранения свежего цвета.",
+  "calories": null,
+  "preparation": 20,
+  "time": 35,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Шпинат",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук репчатый",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Бульон овощной",
+      "count": 900,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сливки 20%",
+      "count": 200,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лимона",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мускатный орех",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Погружной блендер",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук нарежьте и размягчите в масле 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте тонкие ломтики картофеля и бульон, варите 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Положите промытый шпинат и готовьте ещё 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пробейте блендером, добавьте сливки, соль и мускат.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте без сильного кипения, снимите и влейте лимонный сок.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Долгая варка после добавления шпината делает цвет тусклым."
+  ]
+}

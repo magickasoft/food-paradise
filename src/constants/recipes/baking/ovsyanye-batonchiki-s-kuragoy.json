@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Овсяные батончики с курагой — пошаговый рецепт",
+    "description": "Овсяные батончики с курагой. Основные ингредиенты — хлопья овсяные, курага, мёд. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "овсяные батончики с курагой",
+      "овсяные батончики с курагой рецепт"
+    ],
+    "og:title": "Овсяные батончики с курагой",
+    "og:description": "Овсяные батончики с курагой. Основные ингредиенты — хлопья овсяные, курага, мёд. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/ovsyanye-batonchiki-s-kuragoy",
+    "twitterTitle": "Овсяные батончики с курагой",
+    "twitterDescription": "Овсяные батончики с курагой. Основные ингредиенты — хлопья овсяные, курага, мёд. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ovsyanye-batonchiki-s-kuragoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ovsyanye-batonchiki-s-kuragoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "овсяные батончики с курагой",
+    "овсяные батончики с курагой рецепт",
+    "овсяные батончики с курагой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "ovsyanye-batonchiki-s-kuragoy",
+  "name": "ovsyanye-batonchiki-s-kuragoy",
+  "img": null,
+  "title": "Овсяные батончики с курагой",
+  "description": "Овсяные батончики с курагой. Основные ингредиенты — хлопья овсяные, курага, мёд. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 65,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Хлопья овсяные",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Курага",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мёд",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Орехи грецкие",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Семечки тыквенные",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Форма",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Курагу мелко нарежьте, орехи порубите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Масло растопите с мёдом и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с хлопьями, сухофруктами, орехами и семечками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Плотно утрамбуйте в форму 20 × 25 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 170 °C 25 минут, полностью остудите перед нарезкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Нарезка горячей массы даст крошки.",
+    "Храните в закрытой коробке."
+  ]
+}

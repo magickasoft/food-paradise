@@ -1,0 +1,167 @@
+{
+  "metaSeo": {
+    "title": "Лакса с креветками — пошаговый рецепт",
+    "description": "Лакса с рисовой лапшой и креветками в кокосовом бульоне. Готовую пряную пасту сначала обжаривают, чтобы раскрыть её аромат.",
+    "keywords": [
+      "лакса с креветками",
+      "лакса с креветками рецепт"
+    ],
+    "og:title": "Лакса с креветками",
+    "og:description": "Лакса с рисовой лапшой и креветками в кокосовом бульоне. Готовую пряную пасту сначала обжаривают, чтобы раскрыть её аромат.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/laksa-s-krevetkami",
+    "twitterTitle": "Лакса с креветками",
+    "twitterDescription": "Лакса с рисовой лапшой и креветками в кокосовом бульоне. Готовую пряную пасту сначала обжаривают, чтобы раскрыть её аромат.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/laksa-s-krevetkami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/laksa-s-krevetkami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "лакса с креветками",
+    "лакса с креветками рецепт",
+    "лакса с креветками ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "laksa-s-krevetkami",
+  "name": "laksa-s-krevetkami",
+  "img": null,
+  "title": "Лакса с креветками",
+  "description": "Лакса с рисовой лапшой и креветками в кокосовом бульоне. Готовую пряную пасту сначала обжаривают, чтобы раскрыть её аромат.",
+  "calories": null,
+  "preparation": 20,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Лапша рисовая",
+      "count": 220,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Креветки очищенные",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко кокосовое",
+      "count": 600,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Бульон рыбный",
+      "count": 800,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Паста лакса",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соус рыбный",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Ростки маша",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кинза",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Ковш",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лапшу приготовьте по инструкции на упаковке и отцедите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пасту лакса обжарьте в масле 2 минуты на умеренном огне.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте бульон и кокосовое молоко, варите 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте креветки, ростки, рыбный соус и сахар, готовьте 4–5 минут до 63 °C внутри креветок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите лапшу, залейте супом, добавьте лайм и кинзу.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Соль и остроту проверяйте после пасты: готовые смеси сильно различаются."
+  ]
+}

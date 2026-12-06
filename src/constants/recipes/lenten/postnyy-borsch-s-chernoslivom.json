@@ -1,0 +1,160 @@
+{
+  "metaSeo": {
+    "title": "Постный борщ с черносливом — пошаговый рецепт",
+    "description": "Постный борщ с черносливом. Основные ингредиенты — свёкла, капуста, картофель. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "постный борщ с черносливом",
+      "постный борщ с черносливом рецепт"
+    ],
+    "og:title": "Постный борщ с черносливом",
+    "og:description": "Постный борщ с черносливом. Основные ингредиенты — свёкла, капуста, картофель. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/postnyy-borsch-s-chernoslivom",
+    "twitterTitle": "Постный борщ с черносливом",
+    "twitterDescription": "Постный борщ с черносливом. Основные ингредиенты — свёкла, капуста, картофель. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/postnyy-borsch-s-chernoslivom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/postnyy-borsch-s-chernoslivom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "постный борщ с черносливом",
+    "постный борщ с черносливом рецепт",
+    "постный борщ с черносливом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "postnyy-borsch-s-chernoslivom",
+  "name": "postnyy-borsch-s-chernoslivom",
+  "img": null,
+  "title": "Постный борщ с черносливом",
+  "description": "Постный борщ с черносливом. Основные ингредиенты — свёкла, капуста, картофель. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 90,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Свёкла",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Капуста",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чернослив",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томатная паста",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 2400,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус яблочный",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 17,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Свёклу соломкой тушите в половине масла с уксусом, пастой и половником воды 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В кипящую оставшуюся воду положите картофель на 10 минут, затем капусту.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук и морковь обжарьте в остальном масле.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте зажарку, свёклу, чернослив и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 10 минут и настаивайте 15 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Свёклу с кислотой добавляйте после размягчения картофеля.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

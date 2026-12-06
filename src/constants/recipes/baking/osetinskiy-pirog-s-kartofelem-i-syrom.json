@@ -1,0 +1,152 @@
+{
+  "metaSeo": {
+    "title": "Осетинский пирог с картофелем и сыром — пошаговый рецепт",
+    "description": "Осетинский пирог с картофелем и сыром. Основные ингредиенты — мука, кефир, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "осетинский пирог с картофелем и сыром",
+      "осетинский пирог с картофелем и сыром рецепт"
+    ],
+    "og:title": "Осетинский пирог с картофелем и сыром",
+    "og:description": "Осетинский пирог с картофелем и сыром. Основные ингредиенты — мука, кефир, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/osetinskiy-pirog-s-kartofelem-i-syrom",
+    "twitterTitle": "Осетинский пирог с картофелем и сыром",
+    "twitterDescription": "Осетинский пирог с картофелем и сыром. Основные ингредиенты — мука, кефир, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/osetinskiy-pirog-s-kartofelem-i-syrom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/osetinskiy-pirog-s-kartofelem-i-syrom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "осетинский пирог с картофелем и сыром",
+    "осетинский пирог с картофелем и сыром рецепт",
+    "осетинский пирог с картофелем и сыром ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "osetinskiy-pirog-s-kartofelem-i-syrom",
+  "name": "osetinskiy-pirog-s-kartofelem-i-syrom",
+  "img": null,
+  "title": "Осетинский пирог с картофелем и сыром",
+  "description": "Осетинский пирог с картофелем и сыром. Основные ингредиенты — мука, кефир, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 40,
+  "time": 160,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кефир",
+      "count": 320,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Дрожжи сухие",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сулугуни",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Замесите тесто из муки, кефира, дрожжей, сахара, растительного масла и 6 г соли, оставьте на 70 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель отварите, разомните, остудите и смешайте с сыром и остатком соли.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разделите тесто и начинку на три шара, заверните начинку в тесто.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Расплющите в тонкие пироги, оставив отверстие сверху.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте по 12–15 минут при 240 °C, обильно смажьте сливочным маслом.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Теста и начинки должно быть примерно поровну.",
+    "Растягивайте руками от центра к краям."
+  ]
+}

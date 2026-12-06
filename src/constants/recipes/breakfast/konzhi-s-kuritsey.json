@@ -1,0 +1,145 @@
+{
+  "metaSeo": {
+    "title": "Конжи с курицей — пошаговый рецепт",
+    "description": "Рисовая каша конжи с курицей и имбирём. Длительная варка разрыхляет рис до густой текучей основы, в которой затем готовят мясо.",
+    "keywords": [
+      "конжи с курицей",
+      "конжи с курицей рецепт"
+    ],
+    "og:title": "Конжи с курицей",
+    "og:description": "Рисовая каша конжи с курицей и имбирём. Длительная варка разрыхляет рис до густой текучей основы, в которой затем готовят мясо.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/konzhi-s-kuritsey",
+    "twitterTitle": "Конжи с курицей",
+    "twitterDescription": "Рисовая каша конжи с курицей и имбирём. Длительная варка разрыхляет рис до густой текучей основы, в которой затем готовят мясо.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/konzhi-s-kuritsey",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/konzhi-s-kuritsey",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "конжи с курицей",
+    "конжи с курицей рецепт",
+    "конжи с курицей ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "konzhi-s-kuritsey",
+  "name": "konzhi-s-kuritsey",
+  "img": null,
+  "title": "Конжи с курицей",
+  "description": "Рисовая каша конжи с курицей и имбирём. Длительная варка разрыхляет рис до густой текучей основы, в которой затем готовят мясо.",
+  "calories": null,
+  "preparation": 15,
+  "time": 90,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Рис жасмин",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1800,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Куриное филе",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Кунжутное масло",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лук зелёный",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Рис промойте, залейте водой, добавьте тонкие ломтики имбиря и доведите до кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите на слабом огне 50–60 минут с приоткрытой крышкой, периодически размешивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Курицу нарежьте тонкими полосками и добавьте в разваренный рис.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Готовьте ещё 10 минут до 74 °C внутри курицы; вмешайте соевый соус, масло и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разлейте по глубоким мискам и посыпьте зелёным луком.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Рис должен почти распасться, образуя текучую густую кашу."
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "metaSeo": {
+    "title": "Ромеско — пошаговый рецепт",
+    "description": "Ромеско. Основные ингредиенты — перец красный, томаты, миндаль. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "ромеско",
+      "ромеско рецепт"
+    ],
+    "og:title": "Ромеско",
+    "og:description": "Ромеско. Основные ингредиенты — перец красный, томаты, миндаль. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/romesko",
+    "twitterTitle": "Ромеско",
+    "twitterDescription": "Ромеско. Основные ингредиенты — перец красный, томаты, миндаль. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/romesko",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/romesko",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "ромеско",
+    "ромеско рецепт",
+    "ромеско ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "romesko",
+  "name": "romesko",
+  "img": null,
+  "title": "Ромеско",
+  "description": "Ромеско. Основные ингредиенты — перец красный, томаты, миндаль. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 60,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Перец красный",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Миндаль",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Хлеб белый",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 80,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус винный",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Паприка",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Перцы и томаты запеките при 220 °C 25 минут, очистите перцы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Миндаль и хлеб отдельно подсушите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Измельчите овощи, хлеб, орехи и чеснок.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте масло и уксус, добавьте паприку и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте на 15 минут и подавайте к рыбе или овощам.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Сохраняйте небольшую зернистость.",
+    "Перец очистите от всех семян."
+  ]
+}

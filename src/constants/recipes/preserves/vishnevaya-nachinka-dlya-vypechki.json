@@ -1,0 +1,125 @@
+{
+  "metaSeo": {
+    "title": "Вишнёвая начинка для выпечки — пошаговый рецепт",
+    "description": "Вишнёвая начинка, загущённая кукурузным крахмалом. Небольшие порции удобно замораживать для пирогов, слоек и подачи к блинам.",
+    "keywords": [
+      "вишнёвая начинка для выпечки",
+      "вишнёвая начинка для выпечки рецепт"
+    ],
+    "og:title": "Вишнёвая начинка для выпечки",
+    "og:description": "Вишнёвая начинка, загущённая кукурузным крахмалом. Небольшие порции удобно замораживать для пирогов, слоек и подачи к блинам.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/vishnevaya-nachinka-dlya-vypechki",
+    "twitterTitle": "Вишнёвая начинка для выпечки",
+    "twitterDescription": "Вишнёвая начинка, загущённая кукурузным крахмалом. Небольшие порции удобно замораживать для пирогов, слоек и подачи к блинам.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vishnevaya-nachinka-dlya-vypechki",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/vishnevaya-nachinka-dlya-vypechki",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "вишнёвая начинка для выпечки",
+    "вишнёвая начинка для выпечки рецепт",
+    "вишнёвая начинка для выпечки ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "vishnevaya-nachinka-dlya-vypechki",
+  "name": "vishnevaya-nachinka-dlya-vypechki",
+  "img": null,
+  "title": "Вишнёвая начинка для выпечки",
+  "description": "Вишнёвая начинка, загущённая кукурузным крахмалом. Небольшие порции удобно замораживать для пирогов, слоек и подачи к блинам.",
+  "calories": null,
+  "preparation": 20,
+  "time": 240,
+  "level": 2,
+  "rating": 0,
+  "portions": 15,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Вишня без косточек",
+      "count": 1300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал кукурузный",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Вишню проверьте на косточки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Прогрейте с сахаром 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Крахмал разведите в воде и влейте, проварите минуту до загустения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Быстро охладите тонким слоем.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Заморозьте порциями до 3 месяцев, размораживайте в холодильнике.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "После размораживания аккуратно перемешайте массу."
+  ]
+}

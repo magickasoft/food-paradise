@@ -1,0 +1,148 @@
+{
+  "metaSeo": {
+    "title": "Салат с киноа и гранатом — пошаговый рецепт",
+    "description": "Салат с киноа и гранатом. Основные ингредиенты — киноа, вода, огурец. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "салат с киноа и гранатом",
+      "салат с киноа и гранатом рецепт"
+    ],
+    "og:title": "Салат с киноа и гранатом",
+    "og:description": "Салат с киноа и гранатом. Основные ингредиенты — киноа, вода, огурец. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/salat-s-kinoa-i-granatom",
+    "twitterTitle": "Салат с киноа и гранатом",
+    "twitterDescription": "Салат с киноа и гранатом. Основные ингредиенты — киноа, вода, огурец. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/salat-s-kinoa-i-granatom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/salat-s-kinoa-i-granatom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "салат с киноа и гранатом",
+    "салат с киноа и гранатом рецепт",
+    "салат с киноа и гранатом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "salat-s-kinoa-i-granatom",
+  "name": "salat-s-kinoa-i-granatom",
+  "img": null,
+  "title": "Салат с киноа и гранатом",
+  "description": "Салат с киноа и гранатом. Основные ингредиенты — киноа, вода, огурец. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Киноа",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 380,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Огурец",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Зёрна граната",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Руккола",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Фета",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Киноа промойте и варите в воде с солью 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите тонким слоем на большой тарелке, чтобы слегка остыла.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Нарежьте огурец, раскрошите фету.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте масло с лимоном.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините киноа с огурцом, гранатом и рукколой, добавьте заправку и фету.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не кладите обжигающую крупу на листья.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

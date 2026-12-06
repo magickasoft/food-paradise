@@ -1,0 +1,150 @@
+{
+  "metaSeo": {
+    "title": "Морковь по-корейски — пошаговый рецепт",
+    "description": "Морковь по-корейски. Основные ингредиенты — морковь, масло растительное, уксус 6%. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "морковь по-корейски",
+      "морковь по-корейски рецепт"
+    ],
+    "og:title": "Морковь по-корейски",
+    "og:description": "Морковь по-корейски. Основные ингредиенты — морковь, масло растительное, уксус 6%. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/morkov-po-koreyski",
+    "twitterTitle": "Морковь по-корейски",
+    "twitterDescription": "Морковь по-корейски. Основные ингредиенты — морковь, масло растительное, уксус 6%. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morkov-po-koreyski",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morkov-po-koreyski",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "морковь по-корейски",
+    "морковь по-корейски рецепт",
+    "морковь по-корейски ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "morkov-po-koreyski",
+  "name": "morkov-po-koreyski",
+  "img": null,
+  "title": "Морковь по-корейски",
+  "description": "Морковь по-корейски. Основные ингредиенты — морковь, масло растительное, уксус 6%. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 265,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Морковь",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 70,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус 6%",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кориандр молотый",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чили молотый",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Тёрка для моркови",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Морковь натрите длинной соломкой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте соль, сахар и уксус, слегка помните.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В центре сделайте углубление с чесноком, кориандром и чили.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Масло нагрейте до 140 °C и осторожно вылейте на специи, перемешайте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охлаждайте 4 часа перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не используйте дымящееся масло.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "metaSeo": {
+    "title": "Кунжутная заправка для салата — пошаговый рецепт",
+    "description": "Кунжутная заправка для салата. Основные ингредиенты — кунжут белый, майонез, соевый соус. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "кунжутная заправка для салата",
+      "кунжутная заправка для салата рецепт"
+    ],
+    "og:title": "Кунжутная заправка для салата",
+    "og:description": "Кунжутная заправка для салата. Основные ингредиенты — кунжут белый, майонез, соевый соус. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kunzhutnaya-zapravka-dlya-salata",
+    "twitterTitle": "Кунжутная заправка для салата",
+    "twitterDescription": "Кунжутная заправка для салата. Основные ингредиенты — кунжут белый, майонез, соевый соус. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kunzhutnaya-zapravka-dlya-salata",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kunzhutnaya-zapravka-dlya-salata",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кунжутная заправка для салата",
+    "кунжутная заправка для салата рецепт",
+    "кунжутная заправка для салата ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "kunzhutnaya-zapravka-dlya-salata",
+  "name": "kunzhutnaya-zapravka-dlya-salata",
+  "img": null,
+  "title": "Кунжутная заправка для салата",
+  "description": "Кунжутная заправка для салата. Основные ингредиенты — кунжут белый, майонез, соевый соус. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Кунжут белый",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Майонез",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус рисовый",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Ступка",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Кунжут поджарьте на сухой сковороде 3 минуты и остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разотрите в ступке до крупной пасты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сахар растворите в уксусе и воде.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с майонезом и соевым соусом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте кунжут и дайте постоять 10 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не пережигайте семена.",
+    "Заправляйте листья непосредственно перед едой."
+  ]
+}

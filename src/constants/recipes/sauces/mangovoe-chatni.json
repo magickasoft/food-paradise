@@ -1,0 +1,150 @@
+{
+  "metaSeo": {
+    "title": "Манговое чатни — пошаговый рецепт",
+    "description": "Манговое чатни. Основные ингредиенты — манго очищенное, лук, уксус яблочный. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "манговое чатни",
+      "манговое чатни рецепт"
+    ],
+    "og:title": "Манговое чатни",
+    "og:description": "Манговое чатни. Основные ингредиенты — манго очищенное, лук, уксус яблочный. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/mangovoe-chatni",
+    "twitterTitle": "Манговое чатни",
+    "twitterDescription": "Манговое чатни. Основные ингредиенты — манго очищенное, лук, уксус яблочный. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mangovoe-chatni",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mangovoe-chatni",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "манговое чатни",
+    "манговое чатни рецепт",
+    "манговое чатни ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "mangovoe-chatni",
+  "name": "mangovoe-chatni",
+  "img": null,
+  "title": "Манговое чатни",
+  "description": "Манговое чатни. Основные ингредиенты — манго очищенное, лук, уксус яблочный. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 100,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Манго очищенное",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Уксус яблочный",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Изюм",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Зира",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чили",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Манго и лук нарежьте кубиками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините уксус, сахар, имбирь, чеснок и специи, доведите до кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте манго, лук и изюм.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тушите 30–35 минут до густоты, помешивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Остудите 30 минут и подавайте. Для более цельного вкуса дополнительно выдержите в холодильнике сутки.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для подачи сразу достаточно охлаждения.",
+    "Храните охлаждённым до пяти суток."
+  ]
+}

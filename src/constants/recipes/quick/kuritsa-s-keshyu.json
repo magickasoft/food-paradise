@@ -1,0 +1,150 @@
+{
+  "metaSeo": {
+    "title": "Курица с кешью — пошаговый рецепт",
+    "description": "Курица с кешью. Основные ингредиенты — филе курицы, кешью, перец сладкий. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "курица с кешью",
+      "курица с кешью рецепт"
+    ],
+    "og:title": "Курица с кешью",
+    "og:description": "Курица с кешью. Основные ингредиенты — филе курицы, кешью, перец сладкий. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kuritsa-s-keshyu",
+    "twitterTitle": "Курица с кешью",
+    "twitterDescription": "Курица с кешью. Основные ингредиенты — филе курицы, кешью, перец сладкий. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuritsa-s-keshyu",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuritsa-s-keshyu",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "курица с кешью",
+    "курица с кешью рецепт",
+    "курица с кешью ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "kuritsa-s-keshyu",
+  "name": "kuritsa-s-keshyu",
+  "img": null,
+  "title": "Курица с кешью",
+  "description": "Курица с кешью. Основные ингредиенты — филе курицы, кешью, перец сладкий. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Филе курицы",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кешью",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец сладкий",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Устричный соус",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Вок",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Курицу нарежьте кубиками 2 см, овощи — кусочками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте соусы, сахар, воду и крахмал.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Курицу жарьте в масле 7 минут, добавьте овощи на 4 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте соус и готовьте до загустения и полной готовности курицы.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте поджаренный кешью в последнюю минуту.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Орехи добавляйте после соуса для хруста.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

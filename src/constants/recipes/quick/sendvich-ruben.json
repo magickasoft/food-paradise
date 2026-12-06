@@ -1,0 +1,138 @@
+{
+  "metaSeo": {
+    "title": "Сэндвич «Рубен» — пошаговый рецепт",
+    "description": "Сэндвич «Рубен». Основные ингредиенты — хлеб ржаной, пастрами готовая, капуста квашеная. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "сэндвич «рубен»",
+      "сэндвич «рубен» рецепт"
+    ],
+    "og:title": "Сэндвич «Рубен»",
+    "og:description": "Сэндвич «Рубен». Основные ингредиенты — хлеб ржаной, пастрами готовая, капуста квашеная. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sendvich-ruben",
+    "twitterTitle": "Сэндвич «Рубен»",
+    "twitterDescription": "Сэндвич «Рубен». Основные ингредиенты — хлеб ржаной, пастрами готовая, капуста квашеная. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sendvich-ruben",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sendvich-ruben",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сэндвич «рубен»",
+    "сэндвич «рубен» рецепт",
+    "сэндвич «рубен» ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "sendvich-ruben",
+  "name": "sendvich-ruben",
+  "img": null,
+  "title": "Сэндвич «Рубен»",
+  "description": "Сэндвич «Рубен». Основные ингредиенты — хлеб ржаной, пастрами готовая, капуста квашеная. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Хлеб ржаной",
+      "count": 320,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пастрами готовая",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Капуста квашеная",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сыр эмменталь",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Майонез",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кетчуп",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода с крышкой",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Капусту отожмите, смешайте майонез, кетчуп и горчицу.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Хлеб снаружи смажьте маслом, изнутри соусом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите пастрами, капусту и сыр.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Закройте и жарьте на умеренном огне под крышкой по 3–4 минуты с каждой стороны.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Дайте постоять минуту и разрежьте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Капуста должна быть без свободного рассола.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

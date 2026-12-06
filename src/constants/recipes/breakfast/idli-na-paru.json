@@ -1,0 +1,115 @@
+{
+  "metaSeo": {
+    "title": "Идли на пару — пошаговый рецепт",
+    "description": "Мягкие паровые лепёшки из готового теста для идли. Смазанные формы и короткий отдых после приготовления помогают извлечь их целыми.",
+    "keywords": [
+      "идли на пару",
+      "идли на пару рецепт"
+    ],
+    "og:title": "Идли на пару",
+    "og:description": "Мягкие паровые лепёшки из готового теста для идли. Смазанные формы и короткий отдых после приготовления помогают извлечь их целыми.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/idli-na-paru",
+    "twitterTitle": "Идли на пару",
+    "twitterDescription": "Мягкие паровые лепёшки из готового теста для идли. Смазанные формы и короткий отдых после приготовления помогают извлечь их целыми.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/idli-na-paru",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/idli-na-paru",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "идли на пару",
+    "идли на пару рецепт",
+    "идли на пару ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "idli-na-paru",
+  "name": "idli-na-paru",
+  "img": null,
+  "title": "Идли на пару",
+  "description": "Мягкие паровые лепёшки из готового теста для идли. Смазанные формы и короткий отдых после приготовления помогают извлечь их целыми.",
+  "calories": null,
+  "preparation": 15,
+  "time": 35,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Готовое ферментированное тесто для идли",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода для пара",
+      "count": 1000,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Пароварка",
+      "img": null
+    },
+    {
+      "name": "Форма для идли",
+      "img": null
+    },
+    {
+      "name": "Шпажка",
+      "img": null
+    },
+    {
+      "name": "Ложка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "В нижнюю часть пароварки налейте воду и доведите до кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Формочки для идли смажьте маслом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Заполните тестом на три четверти, сохраняя пространство для подъёма.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Готовьте на пару под крышкой 12–15 минут до сухой шпажки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выключите нагрев, дайте постоять 3 минуты и извлеките лепёшки влажной ложкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Нужно густое ферментированное тесто именно для идли; общее время не включает его приготовление."
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "metaSeo": {
+    "title": "Кускус с курицей и курагой — пошаговый рецепт",
+    "description": "Кускус с курицей и курагой. Основные ингредиенты — кускус, вода кипяток, куриное филе. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "кускус с курицей и курагой",
+      "кускус с курицей и курагой рецепт"
+    ],
+    "og:title": "Кускус с курицей и курагой",
+    "og:description": "Кускус с курицей и курагой. Основные ингредиенты — кускус, вода кипяток, куриное филе. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kuskus-s-kuritsey-i-kuragoy",
+    "twitterTitle": "Кускус с курицей и курагой",
+    "twitterDescription": "Кускус с курицей и курагой. Основные ингредиенты — кускус, вода кипяток, куриное филе. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuskus-s-kuritsey-i-kuragoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuskus-s-kuritsey-i-kuragoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кускус с курицей и курагой",
+    "кускус с курицей и курагой рецепт",
+    "кускус с курицей и курагой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "kuskus-s-kuritsey-i-kuragoy",
+  "name": "kuskus-s-kuritsey-i-kuragoy",
+  "img": null,
+  "title": "Кускус с курицей и курагой",
+  "description": "Кускус с курицей и курагой. Основные ингредиенты — кускус, вода кипяток, куриное филе. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Кускус",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода кипяток",
+      "count": 320,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Куриное филе",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Курага",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Паприка",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Кускус залейте кипятком с половиной соли на 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Курицу нарежьте тонко, морковь натрите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обжарьте курицу в масле 7 минут, добавьте морковь на 4 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Положите нарезанную курагу, паприку и соль, прогрейте 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините с кускусом и проверьте готовность курицы.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Сухую курагу предварительно залейте водой одновременно с крупой.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

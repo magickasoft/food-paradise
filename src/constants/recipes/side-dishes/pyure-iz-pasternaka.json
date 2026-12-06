@@ -1,0 +1,125 @@
+{
+  "metaSeo": {
+    "title": "Пюре из пастернака — пошаговый рецепт",
+    "description": "Светлое пюре из пастернака с молоком и мускатным орехом. У этого гарнира естественная сладость и мягкий пряный аромат.",
+    "keywords": [
+      "пюре из пастернака",
+      "пюре из пастернака рецепт"
+    ],
+    "og:title": "Пюре из пастернака",
+    "og:description": "Светлое пюре из пастернака с молоком и мускатным орехом. У этого гарнира естественная сладость и мягкий пряный аромат.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-pasternaka",
+    "twitterTitle": "Пюре из пастернака",
+    "twitterDescription": "Светлое пюре из пастернака с молоком и мускатным орехом. У этого гарнира естественная сладость и мягкий пряный аромат.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-pasternaka",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-pasternaka",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "пюре из пастернака",
+    "пюре из пастернака рецепт",
+    "пюре из пастернака ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "pyure-iz-pasternaka",
+  "name": "pyure-iz-pasternaka",
+  "img": null,
+  "title": "Пюре из пастернака",
+  "description": "Светлое пюре из пастернака с молоком и мускатным орехом. У этого гарнира естественная сладость и мягкий пряный аромат.",
+  "calories": null,
+  "preparation": 15,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Пастернак очищенный",
+      "count": 850,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 400,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 65,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мускатный орех",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Пастернак нарежьте, грубую сердцевину крупных корней удалите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте водой и молоком, посолите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 20–25 минут до полной мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Отцедите и измельчите с маслом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разведите сохранённым отваром, добавьте мускат и прогрейте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Гладкость зависит от полного размягчения корня."
+  ]
+}

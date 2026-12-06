@@ -1,0 +1,162 @@
+{
+  "metaSeo": {
+    "title": "Тофу гунбао — пошаговый рецепт",
+    "description": "Тофу гунбао. Основные ингредиенты — тофу плотный, перец сладкий, арахис. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "тофу гунбао",
+      "тофу гунбао рецепт"
+    ],
+    "og:title": "Тофу гунбао",
+    "og:description": "Тофу гунбао. Основные ингредиенты — тофу плотный, перец сладкий, арахис. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/tofu-gunbao",
+    "twitterTitle": "Тофу гунбао",
+    "twitterDescription": "Тофу гунбао. Основные ингредиенты — тофу плотный, перец сладкий, арахис. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tofu-gunbao",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tofu-gunbao",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "тофу гунбао",
+    "тофу гунбао рецепт",
+    "тофу гунбао ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "tofu-gunbao",
+  "name": "tofu-gunbao",
+  "img": null,
+  "title": "Тофу гунбао",
+  "description": "Тофу гунбао. Основные ингредиенты — тофу плотный, перец сладкий, арахис. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тофу плотный",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец сладкий",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Арахис",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус рисовый",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чили",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Вок",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Тофу обсушите, нарежьте и обваляйте в 20 г крахмала.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обжарьте в масле до корочки, выньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Перец, имбирь, чили и чеснок жарьте 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте смесь соевого соуса, уксуса, сахара, воды и остального крахмала.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Верните тофу и арахис, прогрейте 2 минуты.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Плотный отжатый тофу лучше держит корочку.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

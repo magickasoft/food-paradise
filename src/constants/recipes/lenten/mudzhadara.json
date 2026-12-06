@@ -1,0 +1,132 @@
+{
+  "metaSeo": {
+    "title": "Муджадара — пошаговый рецепт",
+    "description": "Муджадара. Основные ингредиенты — чечевица зелёная, рис длиннозёрный, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "муджадара",
+      "муджадара рецепт"
+    ],
+    "og:title": "Муджадара",
+    "og:description": "Муджадара. Основные ингредиенты — чечевица зелёная, рис длиннозёрный, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/mudzhadara",
+    "twitterTitle": "Муджадара",
+    "twitterDescription": "Муджадара. Основные ингредиенты — чечевица зелёная, рис длиннозёрный, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mudzhadara",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mudzhadara",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "муджадара",
+    "муджадара рецепт",
+    "муджадара ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "mudzhadara",
+  "name": "mudzhadara",
+  "img": null,
+  "title": "Муджадара",
+  "description": "Муджадара. Основные ингредиенты — чечевица зелёная, рис длиннозёрный, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 70,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Чечевица зелёная",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Рис длиннозёрный",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 70,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Зира",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 14,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Чечевицу варите в половине воды 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук тонко нашинкуйте и жарьте в масле 25 минут до золотистости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте к чечевице рис, зиру, соль и оставшуюся горячую воду.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Готовьте под крышкой 18 минут, затем выдержите 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте половину лука, остальным посыпьте блюдо.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не пережигайте лук: нужна сладость без горечи.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

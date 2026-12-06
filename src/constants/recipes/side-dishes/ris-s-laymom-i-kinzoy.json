@@ -1,0 +1,131 @@
+{
+  "metaSeo": {
+    "title": "Рис с лаймом и кинзой — пошаговый рецепт",
+    "description": "Длиннозёрный рис с соком лайма, цедрой и кинзой. Зелень и цитрус добавляют после варки, чтобы их аромат оставался ярким.",
+    "keywords": [
+      "рис с лаймом и кинзой",
+      "рис с лаймом и кинзой рецепт"
+    ],
+    "og:title": "Рис с лаймом и кинзой",
+    "og:description": "Длиннозёрный рис с соком лайма, цедрой и кинзой. Зелень и цитрус добавляют после варки, чтобы их аромат оставался ярким.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/ris-s-laymom-i-kinzoy",
+    "twitterTitle": "Рис с лаймом и кинзой",
+    "twitterDescription": "Длиннозёрный рис с соком лайма, цедрой и кинзой. Зелень и цитрус добавляют после варки, чтобы их аромат оставался ярким.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ris-s-laymom-i-kinzoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/ris-s-laymom-i-kinzoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "рис с лаймом и кинзой",
+    "рис с лаймом и кинзой рецепт",
+    "рис с лаймом и кинзой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "ris-s-laymom-i-kinzoy",
+  "name": "ris-s-laymom-i-kinzoy",
+  "img": null,
+  "title": "Рис с лаймом и кинзой",
+  "description": "Длиннозёрный рис с соком лайма, цедрой и кинзой. Зелень и цитрус добавляют после варки, чтобы их аромат оставался ярким.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Рис длиннозёрный",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 550,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Цедра лайма",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кинза",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Мелкая тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Промытый рис прогрейте в масле 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте воду с солью, доведите до кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите под крышкой 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите 10 минут и разрыхлите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте сок, цедру и рубленую кинзу.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Цитрус вводят после варки, чтобы аромат остался свежим."
+  ]
+}

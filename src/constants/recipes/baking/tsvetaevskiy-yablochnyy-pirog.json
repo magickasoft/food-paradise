@@ -1,0 +1,153 @@
+{
+  "metaSeo": {
+    "title": "Цветаевский яблочный пирог — пошаговый рецепт",
+    "description": "Цветаевский яблочный пирог. Основные ингредиенты — мука, масло сливочное, сметана. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "цветаевский яблочный пирог",
+      "цветаевский яблочный пирог рецепт"
+    ],
+    "og:title": "Цветаевский яблочный пирог",
+    "og:description": "Цветаевский яблочный пирог. Основные ингредиенты — мука, масло сливочное, сметана. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/tsvetaevskiy-yablochnyy-pirog",
+    "twitterTitle": "Цветаевский яблочный пирог",
+    "twitterDescription": "Цветаевский яблочный пирог. Основные ингредиенты — мука, масло сливочное, сметана. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tsvetaevskiy-yablochnyy-pirog",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tsvetaevskiy-yablochnyy-pirog",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "цветаевский яблочный пирог",
+    "цветаевский яблочный пирог рецепт",
+    "цветаевский яблочный пирог ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "tsvetaevskiy-yablochnyy-pirog",
+  "name": "tsvetaevskiy-yablochnyy-pirog",
+  "img": null,
+  "title": "Цветаевский яблочный пирог",
+  "description": "Цветаевский яблочный пирог. Основные ингредиенты — мука, масло сливочное, сметана. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 30,
+  "time": 130,
+  "level": 2,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сметана",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Разрыхлитель",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Сахар",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яблоки очищенные",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Форма",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Муку смешайте с маслом, 100 г сметаны, разрыхлителем и солью, охладите 30 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Раскатайте в форму 24 см с бортами.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Яблоки нарежьте тонкими ломтиками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставшуюся сметану смешайте с яйцом, сахаром и крахмалом, залейте яблоки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 180 °C 45–50 минут, остудите до уплотнения заливки.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Яблоки выбирайте плотные и кислые.",
+    "Горячая заливка ещё мягкая."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "metaSeo": {
+    "title": "Картофель «Дюшес» — пошаговый рецепт",
+    "description": "Фигурные картофельные розетки с желтками и румяными краями. Плотное пюре хорошо держит форму после отсаживания и остаётся нежным внутри.",
+    "keywords": [
+      "картофель «дюшес»",
+      "картофель «дюшес» рецепт"
+    ],
+    "og:title": "Картофель «Дюшес»",
+    "og:description": "Фигурные картофельные розетки с желтками и румяными краями. Плотное пюре хорошо держит форму после отсаживания и остаётся нежным внутри.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kartofel-dyushes",
+    "twitterTitle": "Картофель «Дюшес»",
+    "twitterDescription": "Фигурные картофельные розетки с желтками и румяными краями. Плотное пюре хорошо держит форму после отсаживания и остаётся нежным внутри.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kartofel-dyushes",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kartofel-dyushes",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "картофель «дюшес»",
+    "картофель «дюшес» рецепт",
+    "картофель «дюшес» ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "kartofel-dyushes",
+  "name": "kartofel-dyushes",
+  "img": null,
+  "title": "Картофель «Дюшес»",
+  "description": "Фигурные картофельные розетки с желтками и румяными краями. Плотное пюре хорошо держит форму после отсаживания и остаётся нежным внутри.",
+  "calories": null,
+  "preparation": 15,
+  "time": 70,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Картофель",
+      "count": 900,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Желтки",
+      "count": 60,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Соль",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мускатный орех",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Кондитерский мешок",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель отварите, отцедите и подсушите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Протрите горячим, вмешайте масло, соль и мускат.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Слегка остудите и добавьте желтки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Отсадите розетки на пергамент через звёздчатую насадку.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Запекайте при 200 °C 15–18 минут до золотистых краёв.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Пюре должно быть плотным и гладким."
+  ]
+}

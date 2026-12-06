@@ -1,0 +1,157 @@
+{
+  "metaSeo": {
+    "title": "Самса с говядиной — пошаговый рецепт",
+    "description": "Самса с говядиной. Основные ингредиенты — тесто слоёное бездрожжевое, говядина, лук. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "самса с говядиной",
+      "самса с говядиной рецепт"
+    ],
+    "og:title": "Самса с говядиной",
+    "og:description": "Самса с говядиной. Основные ингредиенты — тесто слоёное бездрожжевое, говядина, лук. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/samsa-s-govyadinoy",
+    "twitterTitle": "Самса с говядиной",
+    "twitterDescription": "Самса с говядиной. Основные ингредиенты — тесто слоёное бездрожжевое, говядина, лук. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/samsa-s-govyadinoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/samsa-s-govyadinoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "самса с говядиной",
+    "самса с говядиной рецепт",
+    "самса с говядиной ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "samsa-s-govyadinoy",
+  "name": "samsa-s-govyadinoy",
+  "img": null,
+  "title": "Самса с говядиной",
+  "description": "Самса с говядиной. Основные ингредиенты — тесто слоёное бездрожжевое, говядина, лук. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 40,
+  "time": 120,
+  "level": 2,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тесто слоёное бездрожжевое",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Говядина",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Курдючный жир",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Зира",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Кунжут",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 13,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Говядину, жир и лук нарежьте кубиками 5 мм.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с солью, перцем и зирой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тесто раскатайте до 3 мм, разделите на десять квадратов.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите начинку, защипните треугольниками и смажьте яйцом с кунжутом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 200 °C 35–40 минут до полной готовности мяса.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не заменяйте лук жидким пюре.",
+    "Шов размещайте снизу."
+  ]
+}

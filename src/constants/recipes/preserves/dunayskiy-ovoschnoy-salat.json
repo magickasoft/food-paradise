@@ -1,0 +1,151 @@
+{
+  "metaSeo": {
+    "title": "Дунайский овощной салат — пошаговый рецепт",
+    "description": "Овощной салат из капусты, томатов, перца и моркови. Короткое тушение сохраняет различимую нарезку, а уксус добавляют ближе к концу.",
+    "keywords": [
+      "дунайский овощной салат",
+      "дунайский овощной салат рецепт"
+    ],
+    "og:title": "Дунайский овощной салат",
+    "og:description": "Овощной салат из капусты, томатов, перца и моркови. Короткое тушение сохраняет различимую нарезку, а уксус добавляют ближе к концу.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/dunayskiy-ovoschnoy-salat",
+    "twitterTitle": "Дунайский овощной салат",
+    "twitterDescription": "Овощной салат из капусты, томатов, перца и моркови. Короткое тушение сохраняет различимую нарезку, а уксус добавляют ближе к концу.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/dunayskiy-ovoschnoy-salat",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/dunayskiy-ovoschnoy-salat",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "дунайский овощной салат",
+    "дунайский овощной салат рецепт",
+    "дунайский овощной салат ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "dunayskiy-ovoschnoy-salat",
+  "name": "dunayskiy-ovoschnoy-salat",
+  "img": null,
+  "title": "Дунайский овощной салат",
+  "description": "Овощной салат из капусты, томатов, перца и моркови. Короткое тушение сохраняет различимую нарезку, а уксус добавляют ближе к концу.",
+  "calories": null,
+  "preparation": 20,
+  "time": 240,
+  "level": 2,
+  "rating": 0,
+  "portions": 15,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Томаты",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Капуста",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец сладкий",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус 5%",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Большая кастрюля",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Овощи нарежьте соломкой и небольшими дольками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с солью и сахаром, оставьте на 20 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте масло, тушите 20–25 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте уксус и прогрейте 3 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите в небольших ёмкостях, храните до трёх суток в холодильнике или до 3 месяцев замороженным.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Этот салат не рассчитан на хранение в кладовой."
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "metaSeo": {
+    "title": "Курица каччаторе в духовке — пошаговый рецепт",
+    "description": "Курица каччаторе в духовке. Основные ингредиенты — куриные голени и бёдра, томаты, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "курица каччаторе в духовке",
+      "курица каччаторе в духовке рецепт"
+    ],
+    "og:title": "Курица каччаторе в духовке",
+    "og:description": "Курица каччаторе в духовке. Основные ингредиенты — куриные голени и бёдра, томаты, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kuritsa-kachchatore-v-duhovke",
+    "twitterTitle": "Курица каччаторе в духовке",
+    "twitterDescription": "Курица каччаторе в духовке. Основные ингредиенты — куриные голени и бёдра, томаты, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuritsa-kachchatore-v-duhovke",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuritsa-kachchatore-v-duhovke",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "курица каччаторе в духовке",
+    "курица каччаторе в духовке рецепт",
+    "курица каччаторе в духовке ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "oven"
+    }
+  ],
+  "key": "kuritsa-kachchatore-v-duhovke",
+  "name": "kuritsa-kachchatore-v-duhovke",
+  "img": null,
+  "title": "Курица каччаторе в духовке",
+  "description": "Курица каччаторе в духовке. Основные ингредиенты — куриные голени и бёдра, томаты, лук. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 25,
+  "time": 110,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Куриные голени и бёдра",
+      "count": 1500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Шампиньоны",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Оливки",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вино красное",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Розмарин",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Жаровня с крышкой",
+      "img": null
+    },
+    {
+      "name": "Плита",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Курицу посолите и обжарьте в масле до корочки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В той же жаровне обжарьте лук и грибы 8 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте вино, добавьте томаты, оливки, чеснок и розмарин.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Верните курицу, накройте и запекайте при 180 °C 45 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Откройте на 10 минут, удалите розмарин и подавайте с соусом.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для духовки используйте жаровню без пластиковых деталей.",
+    "Перед запеканием полностью разогрейте духовку до указанной температуры."
+  ]
+}

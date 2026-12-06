@@ -1,0 +1,144 @@
+{
+  "metaSeo": {
+    "title": "Соус бравас — пошаговый рецепт",
+    "description": "Соус бравас. Основные ингредиенты — томаты протёртые, лук, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "соус бравас",
+      "соус бравас рецепт"
+    ],
+    "og:title": "Соус бравас",
+    "og:description": "Соус бравас. Основные ингредиенты — томаты протёртые, лук, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-bravas",
+    "twitterTitle": "Соус бравас",
+    "twitterDescription": "Соус бравас. Основные ингредиенты — томаты протёртые, лук, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-bravas",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-bravas",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "соус бравас",
+    "соус бравас рецепт",
+    "соус бравас ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "sous-bravas",
+  "name": "sous-bravas",
+  "img": null,
+  "title": "Соус бравас",
+  "description": "Соус бравас. Основные ингредиенты — томаты протёртые, лук, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Томаты протёртые",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Паприка копчёная",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чили молотый",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Уксус винный",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук томите в масле 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте чеснок и паприку на 20 секунд.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте томаты, добавьте соль, сахар и чили.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Уваривайте 15 минут, пробейте блендером.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте уксус и подавайте к печёному картофелю.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Паприка не должна пригорать.",
+    "Остроту чили регулируйте после пробы."
+  ]
+}

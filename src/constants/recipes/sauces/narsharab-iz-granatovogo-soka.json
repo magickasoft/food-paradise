@@ -1,0 +1,112 @@
+{
+  "metaSeo": {
+    "title": "Наршараб из гранатового сока — пошаговый рецепт",
+    "description": "Наршараб из гранатового сока. Основные ингредиенты — сок гранатовый без сахара, сахар, соль. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "наршараб из гранатового сока",
+      "наршараб из гранатового сока рецепт"
+    ],
+    "og:title": "Наршараб из гранатового сока",
+    "og:description": "Наршараб из гранатового сока. Основные ингредиенты — сок гранатовый без сахара, сахар, соль. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/narsharab-iz-granatovogo-soka",
+    "twitterTitle": "Наршараб из гранатового сока",
+    "twitterDescription": "Наршараб из гранатового сока. Основные ингредиенты — сок гранатовый без сахара, сахар, соль. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/narsharab-iz-granatovogo-soka",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/narsharab-iz-granatovogo-soka",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "наршараб из гранатового сока",
+    "наршараб из гранатового сока рецепт",
+    "наршараб из гранатового сока ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "narsharab-iz-granatovogo-soka",
+  "name": "narsharab-iz-granatovogo-soka",
+  "img": null,
+  "title": "Наршараб из гранатового сока",
+  "description": "Наршараб из гранатового сока. Основные ингредиенты — сок гранатовый без сахара, сахар, соль. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 75,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Сок гранатовый без сахара",
+      "count": 1000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Бутылка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Сок процедите от мякоти.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вылейте в широкий сотейник и доведите до слабого кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Уваривайте 45–60 минут примерно до 250 мл.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В конце добавьте сахар и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Остудите, оцените густоту и перелейте в бутылку.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Холодный соус гуще горячего.",
+    "Помешивайте чаще к концу уваривания."
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "metaSeo": {
+    "title": "Курник с блинами — пошаговый рецепт",
+    "description": "Курник с блинами. Основные ингредиенты — тесто слоёное, блины готовые несладкие, курица отварная без костей. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "курник с блинами",
+      "курник с блинами рецепт"
+    ],
+    "og:title": "Курник с блинами",
+    "og:description": "Курник с блинами. Основные ингредиенты — тесто слоёное, блины готовые несладкие, курица отварная без костей. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kurnik-s-blinami",
+    "twitterTitle": "Курник с блинами",
+    "twitterDescription": "Курник с блинами. Основные ингредиенты — тесто слоёное, блины готовые несладкие, курица отварная без костей. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kurnik-s-blinami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kurnik-s-blinami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "курник с блинами",
+    "курник с блинами рецепт",
+    "курник с блинами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "kurnik-s-blinami",
+  "name": "kurnik-s-blinami",
+  "img": null,
+  "title": "Курник с блинами",
+  "description": "Курник с блинами. Основные ингредиенты — тесто слоёное, блины готовые несладкие, курица отварная без костей. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 60,
+  "time": 180,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тесто слоёное",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Блины готовые несладкие",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Курица отварная без костей",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Рис варёный",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Шампиньоны",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сметана",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Грибы с луком обжарьте на масле до сухости, посолите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Курицу нарежьте, смешайте со сметаной, рис подготовьте холодным.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "На нижний круг теста уложите курицу, рис и грибы, разделяя слоями блинов.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Накройте куполом теста, защипните, сделайте отверстие и смажьте яйцом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 180 °C 45–50 минут, выдержите 20 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Продукты в начинке уже готовые.",
+    "Отверстие предотвращает разрыв купола."
+  ]
+}

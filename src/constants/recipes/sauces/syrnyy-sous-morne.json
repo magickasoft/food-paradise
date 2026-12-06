@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Сырный соус морне — пошаговый рецепт",
+    "description": "Сырный соус морне. Основные ингредиенты — молоко, масло сливочное, мука. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "сырный соус морне",
+      "сырный соус морне рецепт"
+    ],
+    "og:title": "Сырный соус морне",
+    "og:description": "Сырный соус морне. Основные ингредиенты — молоко, масло сливочное, мука. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/syrnyy-sous-morne",
+    "twitterTitle": "Сырный соус морне",
+    "twitterDescription": "Сырный соус морне. Основные ингредиенты — молоко, масло сливочное, мука. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrnyy-sous-morne",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrnyy-sous-morne",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сырный соус морне",
+    "сырный соус морне рецепт",
+    "сырный соус морне ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "syrnyy-sous-morne",
+  "name": "syrnyy-sous-morne",
+  "img": null,
+  "title": "Сырный соус морне",
+  "description": "Сырный соус морне. Основные ингредиенты — молоко, масло сливочное, мука. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Молоко",
+      "count": 500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Грюйер",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мускатный орех",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Муку прогрейте в масле 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте тёплое молоко частями, размешивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 6 минут до загустения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Снимите с огня и добавьте оба мелко натёртых сыра.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Размешайте до расплавления, приправьте и подавайте тёплым.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "После сыра не допускайте бурного кипения.",
+    "Подходит для овощных запеканок."
+  ]
+}

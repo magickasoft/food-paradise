@@ -1,0 +1,135 @@
+{
+  "metaSeo": {
+    "title": "Майонез домашний на пастеризованном яйце — пошаговый рецепт",
+    "description": "Майонез домашний на пастеризованном яйце. Основные ингредиенты — яйцо пастеризованное, масло подсолнечное, горчица. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "майонез домашний на пастеризованном яйце",
+      "майонез домашний на пастеризованном яйце рецепт"
+    ],
+    "og:title": "Майонез домашний на пастеризованном яйце",
+    "og:description": "Майонез домашний на пастеризованном яйце. Основные ингредиенты — яйцо пастеризованное, масло подсолнечное, горчица. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/mayonez-domashniy-na-pasterizovannom-yaytse",
+    "twitterTitle": "Майонез домашний на пастеризованном яйце",
+    "twitterDescription": "Майонез домашний на пастеризованном яйце. Основные ингредиенты — яйцо пастеризованное, масло подсолнечное, горчица. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mayonez-domashniy-na-pasterizovannom-yaytse",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/mayonez-domashniy-na-pasterizovannom-yaytse",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "майонез домашний на пастеризованном яйце",
+    "майонез домашний на пастеризованном яйце рецепт",
+    "майонез домашний на пастеризованном яйце ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "mayonez-domashniy-na-pasterizovannom-yaytse",
+  "name": "mayonez-domashniy-na-pasterizovannom-yaytse",
+  "img": null,
+  "title": "Майонез домашний на пастеризованном яйце",
+  "description": "Майонез домашний на пастеризованном яйце. Основные ингредиенты — яйцо пастеризованное, масло подсолнечное, горчица. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 15,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Яйцо пастеризованное",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Масло подсолнечное",
+      "count": 200,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Погружной блендер",
+      "img": null
+    },
+    {
+      "name": "Высокий стакан",
+      "img": null
+    },
+    {
+      "name": "Банка",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Яйцо, горчицу, лимон, сахар и соль положите в высокий стакан.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте масло, установите погружной блендер на дно.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Взбивайте неподвижно 15 секунд до светлой эмульсии.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Медленно поднимайте насадку, захватывая оставшееся масло.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переложите в чистую банку и охладите.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Используйте пастеризованное яйцо.",
+    "Храните при 2–4 °C не более двух суток."
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "metaSeo": {
+    "title": "Зелёный горошек по-французски — пошаговый рецепт",
+    "description": "Горошек, припущенный с шалотом и листьями латука. Салат добавляют в конце, чтобы он сохранил нежность и не потерялся в соусе.",
+    "keywords": [
+      "зелёный горошек по-французски",
+      "зелёный горошек по-французски рецепт"
+    ],
+    "og:title": "Зелёный горошек по-французски",
+    "og:description": "Горошек, припущенный с шалотом и листьями латука. Салат добавляют в конце, чтобы он сохранил нежность и не потерялся в соусе.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/zelenyy-goroshek-po-frantsuzski",
+    "twitterTitle": "Зелёный горошек по-французски",
+    "twitterDescription": "Горошек, припущенный с шалотом и листьями латука. Салат добавляют в конце, чтобы он сохранил нежность и не потерялся в соусе.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/zelenyy-goroshek-po-frantsuzski",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/zelenyy-goroshek-po-frantsuzski",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "зелёный горошек по-французски",
+    "зелёный горошек по-французски рецепт",
+    "зелёный горошек по-французски ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "zelenyy-goroshek-po-frantsuzski",
+  "name": "zelenyy-goroshek-po-frantsuzski",
+  "img": null,
+  "title": "Зелёный горошек по-французски",
+  "description": "Горошек, припущенный с шалотом и листьями латука. Салат добавляют в конце, чтобы он сохранил нежность и не потерялся в соусе.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Горошек",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Салат латук",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук-шалот",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник с крышкой",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Разделочная доска",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Шалот нарежьте и томите на масле 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте горошек, воду, соль и сахар.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Готовьте под крышкой 8 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте порванные листья салата.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тушите ещё 2 минуты и подавайте сразу.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Листья салата добавляются в самом конце."
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "metaSeo": {
+    "title": "Чесночный соус для шаурмы — пошаговый рецепт",
+    "description": "Чесночный соус для шаурмы. Основные ингредиенты — кефир, сметана, майонез. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "чесночный соус для шаурмы",
+      "чесночный соус для шаурмы рецепт"
+    ],
+    "og:title": "Чесночный соус для шаурмы",
+    "og:description": "Чесночный соус для шаурмы. Основные ингредиенты — кефир, сметана, майонез. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/chesnochnyy-sous-dlya-shaurmy",
+    "twitterTitle": "Чесночный соус для шаурмы",
+    "twitterDescription": "Чесночный соус для шаурмы. Основные ингредиенты — кефир, сметана, майонез. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/chesnochnyy-sous-dlya-shaurmy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/chesnochnyy-sous-dlya-shaurmy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "чесночный соус для шаурмы",
+    "чесночный соус для шаурмы рецепт",
+    "чесночный соус для шаурмы ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "chesnochnyy-sous-dlya-shaurmy",
+  "name": "chesnochnyy-sous-dlya-shaurmy",
+  "img": null,
+  "title": "Чесночный соус для шаурмы",
+  "description": "Чесночный соус для шаурмы. Основные ингредиенты — кефир, сметана, майонез. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 40,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Кефир",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сметана",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Майонез",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Укроп",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Паприка",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кориандр молотый",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Сметану размешайте с майонезом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Постепенно влейте кефир.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Чеснок разотрите, укроп порубите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте зелень, чеснок, специи и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите в холодильнике 30 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Кефир добавляйте постепенно для нужной густоты.",
+    "Используйте за двое суток."
+  ]
+}

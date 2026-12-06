@@ -1,0 +1,127 @@
+{
+  "metaSeo": {
+    "title": "Раздавленный картофель с хрустящей корочкой — пошаговый рецепт",
+    "description": "Мелкий картофель сначала отваривают в кожуре, затем расплющивают и запекают. На неровной поверхности образуется много хрустящих участков с чесночным ароматом.",
+    "keywords": [
+      "раздавленный картофель с хрустящей корочкой",
+      "раздавленный картофель с хрустящей корочкой рецепт"
+    ],
+    "og:title": "Раздавленный картофель с хрустящей корочкой",
+    "og:description": "Мелкий картофель сначала отваривают в кожуре, затем расплющивают и запекают. На неровной поверхности образуется много хрустящих участков с чесночным ароматом.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/razdavlennyy-kartofel-s-hrustyaschey-korochkoy",
+    "twitterTitle": "Раздавленный картофель с хрустящей корочкой",
+    "twitterDescription": "Мелкий картофель сначала отваривают в кожуре, затем расплющивают и запекают. На неровной поверхности образуется много хрустящих участков с чесночным ароматом.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/razdavlennyy-kartofel-s-hrustyaschey-korochkoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/razdavlennyy-kartofel-s-hrustyaschey-korochkoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "раздавленный картофель с хрустящей корочкой",
+    "раздавленный картофель с хрустящей корочкой рецепт",
+    "раздавленный картофель с хрустящей корочкой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "razdavlennyy-kartofel-s-hrustyaschey-korochkoy",
+  "name": "razdavlennyy-kartofel-s-hrustyaschey-korochkoy",
+  "img": null,
+  "title": "Раздавленный картофель с хрустящей корочкой",
+  "description": "Мелкий картофель сначала отваривают в кожуре, затем расплющивают и запекают. На неровной поверхности образуется много хрустящих участков с чесночным ароматом.",
+  "calories": null,
+  "preparation": 15,
+  "time": 75,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Картофель мелкий",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Стакан",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Картофель варите в кожуре 20 минут до мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обсушите и переложите на смазанный противень.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Придавите стаканом до толщины 1,5 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смажьте маслом с солью и чесноком, запекайте при 220 °C 30 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посыпьте петрушкой и подавайте горячим.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Клубни должны оставаться соединёнными кожицей."
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "metaSeo": {
+    "title": "Пикули из цветной капусты — пошаговый рецепт",
+    "description": "Хрустящие соцветия цветной капусты и морковь в пряном уксусном маринаде. Куркума окрашивает заливку, горчица придаёт ей аромат.",
+    "keywords": [
+      "пикули из цветной капусты",
+      "пикули из цветной капусты рецепт"
+    ],
+    "og:title": "Пикули из цветной капусты",
+    "og:description": "Хрустящие соцветия цветной капусты и морковь в пряном уксусном маринаде. Куркума окрашивает заливку, горчица придаёт ей аромат.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pikuli-iz-tsvetnoy-kapusty",
+    "twitterTitle": "Пикули из цветной капусты",
+    "twitterDescription": "Хрустящие соцветия цветной капусты и морковь в пряном уксусном маринаде. Куркума окрашивает заливку, горчица придаёт ей аромат.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pikuli-iz-tsvetnoy-kapusty",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pikuli-iz-tsvetnoy-kapusty",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "пикули из цветной капусты",
+    "пикули из цветной капусты рецепт",
+    "пикули из цветной капусты ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "pikuli-iz-tsvetnoy-kapusty",
+  "name": "pikuli-iz-tsvetnoy-kapusty",
+  "img": null,
+  "title": "Пикули из цветной капусты",
+  "description": "Хрустящие соцветия цветной капусты и морковь в пряном уксусном маринаде. Куркума окрашивает заливку, горчица придаёт ей аромат.",
+  "calories": null,
+  "preparation": 20,
+  "time": 1500,
+  "level": 2,
+  "rating": 0,
+  "portions": 15,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Капуста цветная",
+      "count": 1000,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 600,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус 5%",
+      "count": 500,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горчица зёрна",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Куркума",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Термостойкая ёмкость",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Капусту разделите мелко, морковь нарежьте кружками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Бланшируйте овощи 2 минуты и откиньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Воду с уксусом, солью, сахаром и специями кипятите 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте овощи в термостойкой ёмкости и остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите сутки в холодильнике, храните до двух недель.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не заменяйте уксус менее кислым продуктом."
+  ]
+}

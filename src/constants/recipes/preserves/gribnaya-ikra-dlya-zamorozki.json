@@ -1,0 +1,133 @@
+{
+  "metaSeo": {
+    "title": "Грибная икра для заморозки — пошаговый рецепт",
+    "description": "Грибная икра из шампиньонов с луком и морковью. Мясорубка сохраняет мелкую фактуру, а порционная заморозка позволяет доставать нужное количество.",
+    "keywords": [
+      "грибная икра для заморозки",
+      "грибная икра для заморозки рецепт"
+    ],
+    "og:title": "Грибная икра для заморозки",
+    "og:description": "Грибная икра из шампиньонов с луком и морковью. Мясорубка сохраняет мелкую фактуру, а порционная заморозка позволяет доставать нужное количество.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/gribnaya-ikra-dlya-zamorozki",
+    "twitterTitle": "Грибная икра для заморозки",
+    "twitterDescription": "Грибная икра из шампиньонов с луком и морковью. Мясорубка сохраняет мелкую фактуру, а порционная заморозка позволяет доставать нужное количество.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/gribnaya-ikra-dlya-zamorozki",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/gribnaya-ikra-dlya-zamorozki",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "грибная икра для заморозки",
+    "грибная икра для заморозки рецепт",
+    "грибная икра для заморозки ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "gribnaya-ikra-dlya-zamorozki",
+  "name": "gribnaya-ikra-dlya-zamorozki",
+  "img": null,
+  "title": "Грибная икра для заморозки",
+  "description": "Грибная икра из шампиньонов с луком и морковью. Мясорубка сохраняет мелкую фактуру, а порционная заморозка позволяет доставать нужное количество.",
+  "calories": null,
+  "preparation": 20,
+  "time": 240,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Шампиньоны",
+      "count": 1600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 22,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Мясорубка",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Грибы нарежьте и обжарьте партиями до испарения влаги.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук и морковь томите в масле 12 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Измельчите грибы и овощи мясорубкой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте соль и перец, прогрейте 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Быстро охладите, заморозьте порциями до 3 месяцев; после размораживания используйте за сутки.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Грибную икру без проверенного режима не хранят герметично при комнатной температуре."
+  ]
+}

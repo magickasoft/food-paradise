@@ -1,0 +1,126 @@
+{
+  "metaSeo": {
+    "title": "Бальзамическая заправка — пошаговый рецепт",
+    "description": "Бальзамическая заправка. Основные ингредиенты — масло оливковое, уксус бальзамический, горчица дижонская. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "бальзамическая заправка",
+      "бальзамическая заправка рецепт"
+    ],
+    "og:title": "Бальзамическая заправка",
+    "og:description": "Бальзамическая заправка. Основные ингредиенты — масло оливковое, уксус бальзамический, горчица дижонская. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/balzamicheskaya-zapravka",
+    "twitterTitle": "Бальзамическая заправка",
+    "twitterDescription": "Бальзамическая заправка. Основные ингредиенты — масло оливковое, уксус бальзамический, горчица дижонская. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/balzamicheskaya-zapravka",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/balzamicheskaya-zapravka",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "бальзамическая заправка",
+    "бальзамическая заправка рецепт",
+    "бальзамическая заправка ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "balzamicheskaya-zapravka",
+  "name": "balzamicheskaya-zapravka",
+  "img": null,
+  "title": "Бальзамическая заправка",
+  "description": "Бальзамическая заправка. Основные ингредиенты — масло оливковое, уксус бальзамический, горчица дижонская. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 15,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Масло оливковое",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус бальзамический",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Горчица дижонская",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мёд",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Банка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Уксус смешайте с мёдом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте горчицу и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Постепенно добавьте масло, взбивая венчиком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Поперчите и перелейте в банку.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Встряхивайте непосредственно перед заправкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Соотношение кислоты и масла корректируйте под уксус.",
+    "Подходит к томатам и печёной свёкле."
+  ]
+}

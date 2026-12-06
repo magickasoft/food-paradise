@@ -1,0 +1,148 @@
+{
+  "metaSeo": {
+    "title": "Турецкие симиты — пошаговый рецепт",
+    "description": "Турецкие симиты. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "турецкие симиты",
+      "турецкие симиты рецепт"
+    ],
+    "og:title": "Турецкие симиты",
+    "og:description": "Турецкие симиты. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/turetskie-simity",
+    "twitterTitle": "Турецкие симиты",
+    "twitterDescription": "Турецкие симиты. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/turetskie-simity",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/turetskie-simity",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "турецкие симиты",
+    "турецкие симиты рецепт",
+    "турецкие симиты ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "turetskie-simity",
+  "name": "turetskie-simity",
+  "img": null,
+  "title": "Турецкие симиты",
+  "description": "Турецкие симиты. Основные ингредиенты — мука, вода, дрожжи сухие. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 30,
+  "time": 160,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 280,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Дрожжи сухие",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Пекмез виноградный",
+      "count": 80,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода для обмакивания",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Кунжут",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Замесите муку, дрожжи, воду, сахар, соль и масло, оставьте на час.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Кунжут подсушите и остудите, пекмез разведите отдельной водой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разделите тесто на 16 жгутов, скрутите попарно и замкните кольцами.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Обмакните в разведённый пекмез и кунжут, расстаивайте 25 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 200 °C 20–25 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Жгуты скручивайте равномерно.",
+    "Вместо пекмеза допустим мёд, но аромат изменится."
+  ]
+}

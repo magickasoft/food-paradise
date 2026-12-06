@@ -1,0 +1,146 @@
+{
+  "metaSeo": {
+    "title": "Пышные японские панкейки — пошаговый рецепт",
+    "description": "Высокие японские панкейки на взбитых белках. Слабый нагрев и немного пара позволяют пышному тесту пропечься без подгорания.",
+    "keywords": [
+      "пышные японские панкейки",
+      "пышные японские панкейки рецепт"
+    ],
+    "og:title": "Пышные японские панкейки",
+    "og:description": "Высокие японские панкейки на взбитых белках. Слабый нагрев и немного пара позволяют пышному тесту пропечься без подгорания.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pyshnye-yaponskie-pankeyki",
+    "twitterTitle": "Пышные японские панкейки",
+    "twitterDescription": "Высокие японские панкейки на взбитых белках. Слабый нагрев и немного пара позволяют пышному тесту пропечься без подгорания.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyshnye-yaponskie-pankeyki",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyshnye-yaponskie-pankeyki",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "пышные японские панкейки",
+    "пышные японские панкейки рецепт",
+    "пышные японские панкейки ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "pyshnye-yaponskie-pankeyki",
+  "name": "pyshnye-yaponskie-pankeyki",
+  "img": null,
+  "title": "Пышные японские панкейки",
+  "description": "Высокие японские панкейки на взбитых белках. Слабый нагрев и немного пара позволяют пышному тесту пропечься без подгорания.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Молоко",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 65,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Разрыхлитель",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 5,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 10,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миксер",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Сковорода с крышкой",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Отделите белки, желтки смешайте с молоком, мукой и разрыхлителем.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Белки взбейте с лимоном, постепенно добавляя сахар, до устойчивых пиков.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В три приёма соедините массы, сохраняя воздух.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "На едва смазанную сковороду выложите высокие горки теста, добавьте рядом половину воды и готовьте под крышкой на слабом огне 6 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Переверните, добавьте остальную воду и пеките ещё 5–6 минут до упругой середины.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Готовьте сразу после замеса: взбитые белки быстро оседают."
+  ]
+}

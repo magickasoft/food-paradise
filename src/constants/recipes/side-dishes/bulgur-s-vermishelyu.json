@@ -1,0 +1,119 @@
+{
+  "metaSeo": {
+    "title": "Булгур с вермишелью — пошаговый рецепт",
+    "description": "Булгур с золотистой вермишелью и сливочным маслом. Крупа впитывает отмеренную воду под крышкой, затем становится рассыпчатой после отдыха.",
+    "keywords": [
+      "булгур с вермишелью",
+      "булгур с вермишелью рецепт"
+    ],
+    "og:title": "Булгур с вермишелью",
+    "og:description": "Булгур с золотистой вермишелью и сливочным маслом. Крупа впитывает отмеренную воду под крышкой, затем становится рассыпчатой после отдыха.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/bulgur-s-vermishelyu",
+    "twitterTitle": "Булгур с вермишелью",
+    "twitterDescription": "Булгур с золотистой вермишелью и сливочным маслом. Крупа впитывает отмеренную воду под крышкой, затем становится рассыпчатой после отдыха.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/bulgur-s-vermishelyu",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/bulgur-s-vermishelyu",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "булгур с вермишелью",
+    "булгур с вермишелью рецепт",
+    "булгур с вермишелью ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "bulgur-s-vermishelyu",
+  "name": "bulgur-s-vermishelyu",
+  "img": null,
+  "title": "Булгур с вермишелью",
+  "description": "Булгур с золотистой вермишелью и сливочным маслом. Крупа впитывает отмеренную воду под крышкой, затем становится рассыпчатой после отдыха.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Булгур",
+      "count": 280,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вермишель",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 650,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Вермишель подрумяньте на масле.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте булгур и прогрейте 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте горячей водой с солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите под крышкой 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте на выключенной плите 10 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Промывание булгура сверяйте с инструкцией производителя."
+  ]
+}

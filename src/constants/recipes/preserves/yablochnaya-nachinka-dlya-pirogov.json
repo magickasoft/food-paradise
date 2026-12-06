@@ -1,0 +1,123 @@
+{
+  "metaSeo": {
+    "title": "Яблочная начинка для пирогов — пошаговый рецепт",
+    "description": "Яблочные кубики с корицей для будущих пирогов. Плоды тушат до полуготовности, чтобы они сохранили форму после размораживания и выпечки.",
+    "keywords": [
+      "яблочная начинка для пирогов",
+      "яблочная начинка для пирогов рецепт"
+    ],
+    "og:title": "Яблочная начинка для пирогов",
+    "og:description": "Яблочные кубики с корицей для будущих пирогов. Плоды тушат до полуготовности, чтобы они сохранили форму после размораживания и выпечки.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/yablochnaya-nachinka-dlya-pirogov",
+    "twitterTitle": "Яблочная начинка для пирогов",
+    "twitterDescription": "Яблочные кубики с корицей для будущих пирогов. Плоды тушат до полуготовности, чтобы они сохранили форму после размораживания и выпечки.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/yablochnaya-nachinka-dlya-pirogov",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/yablochnaya-nachinka-dlya-pirogov",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "яблочная начинка для пирогов",
+    "яблочная начинка для пирогов рецепт",
+    "яблочная начинка для пирогов ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "yablochnaya-nachinka-dlya-pirogov",
+  "name": "yablochnaya-nachinka-dlya-pirogov",
+  "img": null,
+  "title": "Яблочная начинка для пирогов",
+  "description": "Яблочные кубики с корицей для будущих пирогов. Плоды тушат до полуготовности, чтобы они сохранили форму после размораживания и выпечки.",
+  "calories": null,
+  "preparation": 20,
+  "time": 240,
+  "level": 2,
+  "rating": 0,
+  "portions": 15,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Яблоки очищенные",
+      "count": 1500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Корица",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Яблоки нарежьте кубиками 1 см.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с лимоном, водой и сахаром.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тушите 12–15 минут до полуготовности.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте корицу и быстро остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Заморозьте порциями до 6 месяцев, после размораживания при необходимости добавьте крахмал перед выпечкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не разваривайте фрукты в пюре."
+  ]
+}

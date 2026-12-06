@@ -1,0 +1,130 @@
+{
+  "metaSeo": {
+    "title": "Соус понзу — пошаговый рецепт",
+    "description": "Соус понзу. Основные ингредиенты — соевый соус, сок лимона, сок апельсина. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "соус понзу",
+      "соус понзу рецепт"
+    ],
+    "og:title": "Соус понзу",
+    "og:description": "Соус понзу. Основные ингредиенты — соевый соус, сок лимона, сок апельсина. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-ponzu",
+    "twitterTitle": "Соус понзу",
+    "twitterDescription": "Соус понзу. Основные ингредиенты — соевый соус, сок лимона, сок апельсина. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-ponzu",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-ponzu",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "соус понзу",
+    "соус понзу рецепт",
+    "соус понзу ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "sous-ponzu",
+  "name": "sous-ponzu",
+  "img": null,
+  "title": "Соус понзу",
+  "description": "Соус понзу. Основные ингредиенты — соевый соус, сок лимона, сок апельсина. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 60,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Соевый соус",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сок лимона",
+      "count": 80,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сок апельсина",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Мирин",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Комбу",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Бонито",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Банка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Мирин доведите до кипения и варите 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Полностью остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте с соевым соусом и обоими соками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте комбу и бонито, выдержите в холодильнике 40 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Процедите, подавайте к рыбе и овощам.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Цитрусовый сок не кипятите.",
+    "Храните до трёх суток в холодильнике."
+  ]
+}

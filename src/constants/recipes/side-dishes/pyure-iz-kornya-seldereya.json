@@ -1,0 +1,135 @@
+{
+  "metaSeo": {
+    "title": "Пюре из корня сельдерея — пошаговый рецепт",
+    "description": "Пюре из корня сельдерея с небольшой добавкой картофеля. Варка в молоке смягчает выраженный аромат корня, сливочное масло делает текстуру ровнее.",
+    "keywords": [
+      "пюре из корня сельдерея",
+      "пюре из корня сельдерея рецепт"
+    ],
+    "og:title": "Пюре из корня сельдерея",
+    "og:description": "Пюре из корня сельдерея с небольшой добавкой картофеля. Варка в молоке смягчает выраженный аромат корня, сливочное масло делает текстуру ровнее.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-kornya-seldereya",
+    "twitterTitle": "Пюре из корня сельдерея",
+    "twitterDescription": "Пюре из корня сельдерея с небольшой добавкой картофеля. Варка в молоке смягчает выраженный аромат корня, сливочное масло делает текстуру ровнее.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-kornya-seldereya",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pyure-iz-kornya-seldereya",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "пюре из корня сельдерея",
+    "пюре из корня сельдерея рецепт",
+    "пюре из корня сельдерея ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "pyure-iz-kornya-seldereya",
+  "name": "pyure-iz-kornya-seldereya",
+  "img": null,
+  "title": "Пюре из корня сельдерея",
+  "description": "Пюре из корня сельдерея с небольшой добавкой картофеля. Варка в молоке смягчает выраженный аромат корня, сливочное масло делает текстуру ровнее.",
+  "calories": null,
+  "preparation": 15,
+  "time": 50,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Сельдерей корень очищенный",
+      "count": 800,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Картофель",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец белый",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Корнеплоды нарежьте равными кубиками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте молоком с водой, добавьте соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 25 минут до мягкости.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Отцедите, сохранив жидкость, пробейте с маслом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавляйте отвар до желаемой густоты, приправьте перцем.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Большое количество картофеля не стоит долго взбивать."
+  ]
+}

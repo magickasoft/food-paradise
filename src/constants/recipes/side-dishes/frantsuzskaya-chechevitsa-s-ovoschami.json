@@ -1,0 +1,147 @@
+{
+  "metaSeo": {
+    "title": "Французская чечевица с овощами — пошаговый рецепт",
+    "description": "Зелёная чечевица с морковью, сельдереем и горчичной заправкой. Зёрна отваривают отдельно, чтобы они сохранили форму при соединении с овощами.",
+    "keywords": [
+      "французская чечевица с овощами",
+      "французская чечевица с овощами рецепт"
+    ],
+    "og:title": "Французская чечевица с овощами",
+    "og:description": "Зелёная чечевица с морковью, сельдереем и горчичной заправкой. Зёрна отваривают отдельно, чтобы они сохранили форму при соединении с овощами.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/frantsuzskaya-chechevitsa-s-ovoschami",
+    "twitterTitle": "Французская чечевица с овощами",
+    "twitterDescription": "Зелёная чечевица с морковью, сельдереем и горчичной заправкой. Зёрна отваривают отдельно, чтобы они сохранили форму при соединении с овощами.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/frantsuzskaya-chechevitsa-s-ovoschami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/frantsuzskaya-chechevitsa-s-ovoschami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "французская чечевица с овощами",
+    "французская чечевица с овощами рецепт",
+    "французская чечевица с овощами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "frantsuzskaya-chechevitsa-s-ovoschami",
+  "name": "frantsuzskaya-chechevitsa-s-ovoschami",
+  "img": null,
+  "title": "Французская чечевица с овощами",
+  "description": "Зелёная чечевица с морковью, сельдереем и горчичной заправкой. Зёрна отваривают отдельно, чтобы они сохранили форму при соединении с овощами.",
+  "calories": null,
+  "preparation": 15,
+  "time": 55,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Чечевица зелёная",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 1000,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Морковь",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сельдерей",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Горчица зернистая",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Уксус винный",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 9,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Чечевицу промойте и варите 25–30 минут до мягкости, откиньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Овощи нарежьте мелко и томите в масле 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте чечевицу и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте горчицу и уксус, прогрейте 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Дайте постоять 5 минут перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Чечевица должна сохранять форму."
+  ]
+}

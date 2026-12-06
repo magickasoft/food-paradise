@@ -1,0 +1,141 @@
+{
+  "metaSeo": {
+    "title": "Московские плюшки с сахаром — пошаговый рецепт",
+    "description": "Московские плюшки с сахаром. Основные ингредиенты — мука, молоко, дрожжи сухие. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "keywords": [
+      "московские плюшки с сахаром",
+      "московские плюшки с сахаром рецепт"
+    ],
+    "og:title": "Московские плюшки с сахаром",
+    "og:description": "Московские плюшки с сахаром. Основные ингредиенты — мука, молоко, дрожжи сухие. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/moskovskie-plyushki-s-saharom",
+    "twitterTitle": "Московские плюшки с сахаром",
+    "twitterDescription": "Московские плюшки с сахаром. Основные ингредиенты — мука, молоко, дрожжи сухие. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/moskovskie-plyushki-s-saharom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/moskovskie-plyushki-s-saharom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "московские плюшки с сахаром",
+    "московские плюшки с сахаром рецепт",
+    "московские плюшки с сахаром ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "moskovskie-plyushki-s-saharom",
+  "name": "moskovskie-plyushki-s-saharom",
+  "img": null,
+  "title": "Московские плюшки с сахаром",
+  "description": "Московские плюшки с сахаром. Основные ингредиенты — мука, молоко, дрожжи сухие. В рецепте указаны точные количества на 12 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 35,
+  "time": 190,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 550,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 280,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Дрожжи сухие",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Замесите тесто с мукой, молоком, дрожжами, яйцом, 70 г масла, 60 г сахара и солью.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте на 80 минут и разделите на 12 частей.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Раскатайте овалы, смажьте остальным маслом и посыпьте сахаром.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сверните рулетиками, сложите пополам, надрежьте сгиб и раскройте сердечком, расстаивайте 30 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 185 °C 22–25 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не прорезайте заготовку насквозь.",
+    "Сахарную сторону держите сверху."
+  ]
+}

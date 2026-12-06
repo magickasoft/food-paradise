@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Соус тартар — пошаговый рецепт",
+    "description": "Соус тартар. Основные ингредиенты — майонез, сметана, огурцы маринованные. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "соус тартар",
+      "соус тартар рецепт"
+    ],
+    "og:title": "Соус тартар",
+    "og:description": "Соус тартар. Основные ингредиенты — майонез, сметана, огурцы маринованные. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-tartar",
+    "twitterTitle": "Соус тартар",
+    "twitterDescription": "Соус тартар. Основные ингредиенты — майонез, сметана, огурцы маринованные. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-tartar",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-tartar",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "соус тартар",
+    "соус тартар рецепт",
+    "соус тартар ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "sous-tartar",
+  "name": "sous-tartar",
+  "img": null,
+  "title": "Соус тартар",
+  "description": "Соус тартар. Основные ингредиенты — майонез, сметана, огурцы маринованные. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Майонез",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сметана",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Огурцы маринованные",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Каперсы",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Укроп",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Банка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Огурцы и каперсы мелко нарежьте и отожмите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Майонез смешайте со сметаной и горчицей.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте рубленые добавки и укроп.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте лимонный сок, попробуйте солёность.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите 15 минут, подавайте к рыбе.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не используйте огуречный рассол вместо сока.",
+    "Храните до двух суток в холодильнике."
+  ]
+}

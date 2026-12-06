@@ -1,0 +1,133 @@
+{
+  "metaSeo": {
+    "title": "Трайфл с клубникой — пошаговый рецепт",
+    "description": "Слоёный трайфл с клубникой, бисквитом и кремом из маскарпоне. Апельсиновый сок слегка пропитывает бисквит, не превращая его в кашу.",
+    "keywords": [
+      "трайфл с клубникой",
+      "трайфл с клубникой рецепт"
+    ],
+    "og:title": "Трайфл с клубникой",
+    "og:description": "Слоёный трайфл с клубникой, бисквитом и кремом из маскарпоне. Апельсиновый сок слегка пропитывает бисквит, не превращая его в кашу.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/trayfl-s-klubnikoy",
+    "twitterTitle": "Трайфл с клубникой",
+    "twitterDescription": "Слоёный трайфл с клубникой, бисквитом и кремом из маскарпоне. Апельсиновый сок слегка пропитывает бисквит, не превращая его в кашу.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/trayfl-s-klubnikoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/trayfl-s-klubnikoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "трайфл с клубникой",
+    "трайфл с клубникой рецепт",
+    "трайфл с клубникой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dessert"
+    }
+  ],
+  "key": "trayfl-s-klubnikoy",
+  "name": "trayfl-s-klubnikoy",
+  "img": null,
+  "title": "Трайфл с клубникой",
+  "description": "Слоёный трайфл с клубникой, бисквитом и кремом из маскарпоне. Апельсиновый сок слегка пропитывает бисквит, не превращая его в кашу.",
+  "calories": null,
+  "preparation": 25,
+  "time": 90,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Бисквит готовый",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Клубника",
+      "count": 650,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Маскарпоне",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 33%",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Пудра сахарная",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Апельсиновый сок",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миксер",
+      "img": null
+    },
+    {
+      "name": "Стаканы",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Бисквит нарежьте кубиками, клубнику дольками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Маскарпоне кратко размешайте с пудрой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сливки взбейте и соедините с сыром.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите слоями бисквит, немного сока, крем и ягоды.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите час перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Общее время рассчитано на готовый бисквит."
+  ]
+}

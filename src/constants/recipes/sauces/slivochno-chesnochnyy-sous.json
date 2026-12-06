@@ -1,0 +1,142 @@
+{
+  "metaSeo": {
+    "title": "Сливочно-чесночный соус — пошаговый рецепт",
+    "description": "Сливочно-чесночный соус. Основные ингредиенты — сливки 20%, масло сливочное, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "сливочно-чесночный соус",
+      "сливочно-чесночный соус рецепт"
+    ],
+    "og:title": "Сливочно-чесночный соус",
+    "og:description": "Сливочно-чесночный соус. Основные ингредиенты — сливки 20%, масло сливочное, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/slivochno-chesnochnyy-sous",
+    "twitterTitle": "Сливочно-чесночный соус",
+    "twitterDescription": "Сливочно-чесночный соус. Основные ингредиенты — сливки 20%, масло сливочное, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/slivochno-chesnochnyy-sous",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/slivochno-chesnochnyy-sous",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сливочно-чесночный соус",
+    "сливочно-чесночный соус рецепт",
+    "сливочно-чесночный соус ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "slivochno-chesnochnyy-sous",
+  "name": "slivochno-chesnochnyy-sous",
+  "img": null,
+  "title": "Сливочно-чесночный соус",
+  "description": "Сливочно-чесночный соус. Основные ингредиенты — сливки 20%, масло сливочное, чеснок. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Сливки 20%",
+      "count": 400,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 18,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал кукурузный",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Чеснок мелко порубите и прогрейте в масле 30 секунд.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влейте сливки, варите на слабом огне 4 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Крахмал разведите в воде и влейте, размешивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "После загустения снимите с огня, добавьте сыр и соль.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте петрушку и подавайте тёплым.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Чеснок не должен стать коричневым.",
+    "Сыр вводите после выключения."
+  ]
+}

@@ -49,6 +49,47 @@ import BANANOVYE_OLADI from './breakfast/bananovye-oladi.json'
 import GRECHNEVYE_BLINY_NA_KEFIRE from './breakfast/grechnevye-bliny-na-kefire.json'
 import YACHNEVAYA_KASHA_S_GRIBAMI from './breakfast/yachnevaya-kasha-s-gribami.json'
 
+import KAYZERSHMARRN from './breakfast/kayzershmarrn.json'
+import GOLLANDSKIY_BLIN_V_DUHOVKE from './breakfast/gollandskiy-blin-v-duhovke.json'
+import KREPY_S_VETCHINOY_I_SYROM from './breakfast/krepy-s-vetchinoy-i-syrom.json'
+import GRECHNEVYE_GALETY_S_YAYTSOM from './breakfast/grechnevye-galety-s-yaytsom.json'
+import SYRNIKI_IZ_RIKOTTY_S_LIMONOM from './breakfast/syrniki-iz-rikotty-s-limonom.json'
+import SOLENYE_SYRNIKI_S_ZELENYU from './breakfast/solenye-syrniki-s-zelenyu.json'
+import SYRNIKI_S_SHOKOLADNOY_NACHINKOY from './breakfast/syrniki-s-shokoladnoy-nachinkoy.json'
+import SYRNIKI_S_MORKOVYU from './breakfast/syrniki-s-morkovyu.json'
+import CHESHSKIE_KNEDLIKI_S_KLUBNIKOY from './breakfast/cheshskie-knedliki-s-klubnikoy.json'
+import SYRNYE_VAFLI_S_ZELENYU from './breakfast/syrnye-vafli-s-zelenyu.json'
+import KARTOFELNYE_VAFLI from './breakfast/kartofelnye-vafli.json'
+import HASHBRAUN_NA_ZAVTRAK from './breakfast/hashbraun-na-zavtrak.json'
+import KUKURUZNYE_OLADI_S_FETOY from './breakfast/kukuruznye-oladi-s-fetoy.json'
+import OLADI_IZ_KABACHKA_S_TVOROGOM from './breakfast/oladi-iz-kabachka-s-tvorogom.json'
+import PYSHNYE_YAPONSKIE_PANKEYKI from './breakfast/pyshnye-yaponskie-pankeyki.json'
+import BAGRIR_MAROKKANSKIE_BLINY from './breakfast/bagrir-marokkanskie-bliny.json'
+import DOSA_IZ_RISA_I_CHECHEVITSY from './breakfast/dosa-iz-risa-i-chechevitsy.json'
+import UTTAPAM_S_OVOSCHAMI from './breakfast/uttapam-s-ovoschami.json'
+import IDLI_NA_PARU from './breakfast/idli-na-paru.json'
+import UPMA_IZ_MANNOY_KRUPY from './breakfast/upma-iz-mannoy-krupy.json'
+import POHA_S_KARTOFELEM from './breakfast/poha-s-kartofelem.json'
+import ALU_PARATHA from './breakfast/alu-paratha.json'
+import KONZHI_S_KURITSEY from './breakfast/konzhi-s-kuritsey.json'
+import ONIGIRI_S_LOSOSEM from './breakfast/onigiri-s-lososem.json'
+import OYAKODON from './breakfast/oyakodon.json'
+import KEDZHERI from './breakfast/kedzheri.json'
+import UEVOS_RANCHEROS from './breakfast/uevos-rancheros.json'
+import MIGAS_S_YAYTSAMI from './breakfast/migas-s-yaytsami.json'
+import CHILAKILES_S_KRASNYM_SOUSOM from './breakfast/chilakiles-s-krasnym-sousom.json'
+import AREPY_S_SYROM from './breakfast/arepy-s-syrom.json'
+import FUL_MEDAMES from './breakfast/ful-medames.json'
+import LABLABI_S_NUTOM from './breakfast/lablabi-s-nutom.json'
+import MYUSLI_BIRHER from './breakfast/myusli-birher.json'
+import OVSYANAYA_KASHA_SO_STALNYM_ZERNOM from './breakfast/ovsyanaya-kasha-so-stalnym-zernom.json'
+import BULGUROVAYA_KASHA_S_FINIKAMI from './breakfast/bulgurovaya-kasha-s-finikami.json'
+import KASHA_IZ_AMARANTA_S_GRUSHEY from './breakfast/kasha-iz-amaranta-s-grushey.json'
+import DOVGA_NA_ZAVTRAK from './breakfast/dovga-na-zavtrak.json'
+import ZAPECHENNYE_YAYTSA_V_AVOKADO from './breakfast/zapechennye-yaytsa-v-avokado.json'
+import YAYTSA_KOKOT_S_GRIBAMI from './breakfast/yaytsa-kokot-s-gribami.json'
+import GUREVSKAYA_KASHA_V_DOMASHNEM_VARIANTE from './breakfast/gurevskaya-kasha-v-domashnem-variante.json'
+
 import { withAssetPath } from '@/lib/withAssetPath'
 
 const toRecipes = (raw: readonly Recipe[]): Recipe[] => raw.map(item => withAssetPath<Recipe>(item))
@@ -102,4 +143,44 @@ export const BREAKFAST: Recipe[] = toRecipes([
   BANANOVYE_OLADI,
   GRECHNEVYE_BLINY_NA_KEFIRE,
   YACHNEVAYA_KASHA_S_GRIBAMI,
+  KAYZERSHMARRN,
+  GOLLANDSKIY_BLIN_V_DUHOVKE,
+  KREPY_S_VETCHINOY_I_SYROM,
+  GRECHNEVYE_GALETY_S_YAYTSOM,
+  SYRNIKI_IZ_RIKOTTY_S_LIMONOM,
+  SOLENYE_SYRNIKI_S_ZELENYU,
+  SYRNIKI_S_SHOKOLADNOY_NACHINKOY,
+  SYRNIKI_S_MORKOVYU,
+  CHESHSKIE_KNEDLIKI_S_KLUBNIKOY,
+  SYRNYE_VAFLI_S_ZELENYU,
+  KARTOFELNYE_VAFLI,
+  HASHBRAUN_NA_ZAVTRAK,
+  KUKURUZNYE_OLADI_S_FETOY,
+  OLADI_IZ_KABACHKA_S_TVOROGOM,
+  PYSHNYE_YAPONSKIE_PANKEYKI,
+  BAGRIR_MAROKKANSKIE_BLINY,
+  DOSA_IZ_RISA_I_CHECHEVITSY,
+  UTTAPAM_S_OVOSCHAMI,
+  IDLI_NA_PARU,
+  UPMA_IZ_MANNOY_KRUPY,
+  POHA_S_KARTOFELEM,
+  ALU_PARATHA,
+  KONZHI_S_KURITSEY,
+  ONIGIRI_S_LOSOSEM,
+  OYAKODON,
+  KEDZHERI,
+  UEVOS_RANCHEROS,
+  MIGAS_S_YAYTSAMI,
+  CHILAKILES_S_KRASNYM_SOUSOM,
+  AREPY_S_SYROM,
+  FUL_MEDAMES,
+  LABLABI_S_NUTOM,
+  MYUSLI_BIRHER,
+  OVSYANAYA_KASHA_SO_STALNYM_ZERNOM,
+  BULGUROVAYA_KASHA_S_FINIKAMI,
+  KASHA_IZ_AMARANTA_S_GRUSHEY,
+  DOVGA_NA_ZAVTRAK,
+  ZAPECHENNYE_YAYTSA_V_AVOKADO,
+  YAYTSA_KOKOT_S_GRIBAMI,
+  GUREVSKAYA_KASHA_V_DOMASHNEM_VARIANTE,
 ])

@@ -1,0 +1,157 @@
+{
+  "metaSeo": {
+    "title": "Суп с вонтонами — пошаговый рецепт",
+    "description": "Прозрачный суп с домашними вонтонами и пак-чоем. В тонкие обёртки заключают начинку из свинины и креветок с имбирём.",
+    "keywords": [
+      "суп с вонтонами",
+      "суп с вонтонами рецепт"
+    ],
+    "og:title": "Суп с вонтонами",
+    "og:description": "Прозрачный суп с домашними вонтонами и пак-чоем. В тонкие обёртки заключают начинку из свинины и креветок с имбирём.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sup-s-vontonami",
+    "twitterTitle": "Суп с вонтонами",
+    "twitterDescription": "Прозрачный суп с домашними вонтонами и пак-чоем. В тонкие обёртки заключают начинку из свинины и креветок с имбирём.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sup-s-vontonami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sup-s-vontonami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "суп с вонтонами",
+    "суп с вонтонами рецепт",
+    "суп с вонтонами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "sup-s-vontonami",
+  "name": "sup-s-vontonami",
+  "img": null,
+  "title": "Суп с вонтонами",
+  "description": "Прозрачный суп с домашними вонтонами и пак-чоем. В тонкие обёртки заключают начинку из свинины и креветок с имбирём.",
+  "calories": null,
+  "preparation": 20,
+  "time": 65,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Обёртки для вонтонов",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Свинина фарш",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Креветки очищенные",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук зелёный",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло кунжутное",
+      "count": 15,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Крахмал кукурузный",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Бульон куриный",
+      "count": 1800,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Пак-чой",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Креветки порубите, смешайте с фаршем, половиной лука, 10 г имбиря, 20 мл соевого соуса, половиной масла и крахмалом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Положите по чайной ложке начинки на обёртки, смочите края водой и тщательно защипните.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Бульон вскипятите с оставшимся имбирём, соевым соусом и кунжутным маслом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Опустите вонтоны и варите 6–8 минут при слабом кипении до 74 °C в начинке.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте нарезанный пак-чой на 2 минуты, разлейте и посыпьте остальным луком.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Вонтоны можно заморозить сырыми на подносе, затем переложить в пакет; варите из замороженного состояния дольше."
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "metaSeo": {
+    "title": "Морские гребешки с лимонным маслом — пошаговый рецепт",
+    "description": "Морские гребешки с лимонным маслом. Основные ингредиенты — морские гребешки размороженные, масло сливочное, масло растительное. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "морские гребешки с лимонным маслом",
+      "морские гребешки с лимонным маслом рецепт"
+    ],
+    "og:title": "Морские гребешки с лимонным маслом",
+    "og:description": "Морские гребешки с лимонным маслом. Основные ингредиенты — морские гребешки размороженные, масло сливочное, масло растительное. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/morskie-grebeshki-s-limonnym-maslom",
+    "twitterTitle": "Морские гребешки с лимонным маслом",
+    "twitterDescription": "Морские гребешки с лимонным маслом. Основные ингредиенты — морские гребешки размороженные, масло сливочное, масло растительное. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morskie-grebeshki-s-limonnym-maslom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morskie-grebeshki-s-limonnym-maslom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "морские гребешки с лимонным маслом",
+    "морские гребешки с лимонным маслом рецепт",
+    "морские гребешки с лимонным маслом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "morskie-grebeshki-s-limonnym-maslom",
+  "name": "morskie-grebeshki-s-limonnym-maslom",
+  "img": null,
+  "title": "Морские гребешки с лимонным маслом",
+  "description": "Морские гребешки с лимонным маслом. Основные ингредиенты — морские гребешки размороженные, масло сливочное, масло растительное. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 20,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Морские гребешки размороженные",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Петрушка",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Щипцы",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Гребешки обсушите и удалите жёсткий боковой мускул.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посолите перед жаркой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В растительном масле обжарьте по 1,5–2 минуты с каждой стороны, выньте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Убавьте нагрев, растопите сливочное масло с чесноком, добавьте лимон.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Полейте гребешки и посыпьте петрушкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Мокрые гребешки не подрумянятся.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

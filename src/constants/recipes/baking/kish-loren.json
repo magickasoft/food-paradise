@@ -1,0 +1,153 @@
+{
+  "metaSeo": {
+    "title": "Киш лорен — пошаговый рецепт",
+    "description": "Киш лорен. Основные ингредиенты — мука, масло сливочное, вода ледяная. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "киш лорен",
+      "киш лорен рецепт"
+    ],
+    "og:title": "Киш лорен",
+    "og:description": "Киш лорен. Основные ингредиенты — мука, масло сливочное, вода ледяная. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kish-loren",
+    "twitterTitle": "Киш лорен",
+    "twitterDescription": "Киш лорен. Основные ингредиенты — мука, масло сливочное, вода ледяная. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kish-loren",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kish-loren",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "киш лорен",
+    "киш лорен рецепт",
+    "киш лорен ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "kish-loren",
+  "name": "kish-loren",
+  "img": null,
+  "title": "Киш лорен",
+  "description": "Киш лорен. Основные ингредиенты — мука, масло сливочное, вода ледяная. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 35,
+  "time": 140,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 125,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода ледяная",
+      "count": 50,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Бекон",
+      "count": 220,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливки 20%",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Грюйер",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мускатный орех",
+      "count": 1,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Форма 24 см",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Муку перетрите с маслом и 2 г соли, добавьте воду, соберите тесто и охладите 30 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Раскатайте в форму 24 см, выпекайте с грузом при 190 °C 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Бекон обжарьте, слейте лишний жир.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте яйца, сливки, сыр, мускат и остаток соли, вылейте на основу с беконом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 175 °C 30–35 минут, остудите 15 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Для груза подходят сухие бобы на пергаменте.",
+    "Середина заливки должна слегка пружинить."
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "metaSeo": {
+    "title": "Сырные сконы — пошаговый рецепт",
+    "description": "Сырные сконы. Основные ингредиенты — мука, масло сливочное, молоко. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "сырные сконы",
+      "сырные сконы рецепт"
+    ],
+    "og:title": "Сырные сконы",
+    "og:description": "Сырные сконы. Основные ингредиенты — мука, масло сливочное, молоко. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/syrnye-skony",
+    "twitterTitle": "Сырные сконы",
+    "twitterDescription": "Сырные сконы. Основные ингредиенты — мука, масло сливочное, молоко. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrnye-skony",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrnye-skony",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сырные сконы",
+    "сырные сконы рецепт",
+    "сырные сконы ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "baking"
+    }
+  ],
+  "key": "syrnye-skony",
+  "name": "syrnye-skony",
+  "img": null,
+  "title": "Сырные сконы",
+  "description": "Сырные сконы. Основные ингредиенты — мука, масло сливочное, молоко. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 45,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 90,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 180,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сыр чеддер",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Разрыхлитель",
+      "count": 12,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Желток",
+      "count": 20,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Вырубка",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Муку перетрите с холодным маслом, солью и разрыхлителем.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте сыр, затем молоко с горчицей, быстро соберите тесто.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Расплющите до 2,5 см и вырежьте восемь кругов.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смажьте желтком, стараясь не задеть боковины.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте при 210 °C 15–18 минут, подавайте тёплыми.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Тесто не разминайте до гладкости.",
+    "Вырубку опускайте вертикально без вращения."
+  ]
+}

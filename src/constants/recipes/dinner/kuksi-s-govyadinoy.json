@@ -1,0 +1,186 @@
+{
+  "metaSeo": {
+    "title": "Кукси с говядиной — пошаговый рецепт",
+    "description": "Холодный кукси с лапшой, говядиной, овощами и тонким омлетом. Компоненты раскладывают отдельно и заливают кисло-сладкой соевой основой.",
+    "keywords": [
+      "кукси с говядиной",
+      "кукси с говядиной рецепт"
+    ],
+    "og:title": "Кукси с говядиной",
+    "og:description": "Холодный кукси с лапшой, говядиной, овощами и тонким омлетом. Компоненты раскладывают отдельно и заливают кисло-сладкой соевой основой.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kuksi-s-govyadinoy",
+    "twitterTitle": "Кукси с говядиной",
+    "twitterDescription": "Холодный кукси с лапшой, говядиной, овощами и тонким омлетом. Компоненты раскладывают отдельно и заливают кисло-сладкой соевой основой.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuksi-s-govyadinoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kuksi-s-govyadinoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кукси с говядиной",
+    "кукси с говядиной рецепт",
+    "кукси с говядиной ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dinner"
+    }
+  ],
+  "key": "kuksi-s-govyadinoy",
+  "name": "kuksi-s-govyadinoy",
+  "img": null,
+  "title": "Кукси с говядиной",
+  "description": "Холодный кукси с лапшой, говядиной, овощами и тонким омлетом. Компоненты раскладывают отдельно и заливают кисло-сладкой соевой основой.",
+  "calories": null,
+  "preparation": 20,
+  "time": 100,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Лапша пшеничная тонкая",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Говядина филе",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода питьевая холодная",
+      "count": 1800,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Огурцы",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Помидоры",
+      "count": 350,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Капуста белокочанная",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Соевый соус",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус рисовый",
+      "count": 60,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 40,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кинза",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Для холодной заливки смешайте воду, 70 мл соевого соуса, уксус, сахар и половину соли, охладите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Говядину тонко нарежьте, обжарьте в 20 мл масла до готовности, добавьте остальной соевый соус и остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Капусту тонко нашинкуйте, обжарьте в 15 мл масла 5 минут с половиной чеснока; яйца размешайте и испеките тонкие омлеты на остальном масле.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лапшу сварите по упаковке, промойте холодной водой, отцедите; огурцы и помидоры нарежьте, смешайте с оставшимися солью и чесноком.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разложите лапшу, овощи, мясо и полоски омлета, залейте холодной заливкой и посыпьте кинзой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Все горячие компоненты быстро охладите перед сборкой, готовый суп держите в холодильнике."
+  ]
+}

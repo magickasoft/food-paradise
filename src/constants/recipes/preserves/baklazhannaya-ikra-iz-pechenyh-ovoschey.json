@@ -1,0 +1,153 @@
+{
+  "metaSeo": {
+    "title": "Баклажанная икра из печёных овощей — пошаговый рецепт",
+    "description": "Баклажанная икра с печёным перцем и томатами. Запекание овощей добавляет аромата, а последующее тушение объединяет вкусы.",
+    "keywords": [
+      "баклажанная икра из печёных овощей",
+      "баклажанная икра из печёных овощей рецепт"
+    ],
+    "og:title": "Баклажанная икра из печёных овощей",
+    "og:description": "Баклажанная икра с печёным перцем и томатами. Запекание овощей добавляет аромата, а последующее тушение объединяет вкусы.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/baklazhannaya-ikra-iz-pechenyh-ovoschey",
+    "twitterTitle": "Баклажанная икра из печёных овощей",
+    "twitterDescription": "Баклажанная икра с печёным перцем и томатами. Запекание овощей добавляет аромата, а последующее тушение объединяет вкусы.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/baklazhannaya-ikra-iz-pechenyh-ovoschey",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/baklazhannaya-ikra-iz-pechenyh-ovoschey",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "баклажанная икра из печёных овощей",
+    "баклажанная икра из печёных овощей рецепт",
+    "баклажанная икра из печёных овощей ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "baklazhannaya-ikra-iz-pechenyh-ovoschey",
+  "name": "baklazhannaya-ikra-iz-pechenyh-ovoschey",
+  "img": null,
+  "title": "Баклажанная икра из печёных овощей",
+  "description": "Баклажанная икра с печёным перцем и томатами. Запекание овощей добавляет аромата, а последующее тушение объединяет вкусы.",
+  "calories": null,
+  "preparation": 20,
+  "time": 250,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Баклажаны",
+      "count": 1500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец сладкий",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Томаты",
+      "count": 700,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 80,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 24,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Контейнеры",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Баклажаны и перцы запекайте при 220 °C 35 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Очистите, отцедите мякоть и порубите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук обжарьте в масле, добавьте томаты на 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Соедините всё с чесноком, солью и сахаром, тушите 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Быстро охладите и храните до трёх суток в холодильнике либо заморозьте до 3 месяцев.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Перед заморозкой разделите на небольшие порции."
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "metaSeo": {
+    "title": "Голландский блин в духовке — пошаговый рецепт",
+    "description": "Высокий блин, который выпекают в раскалённой сковороде. Края заметно поднимаются в духовке, середина остаётся нежной и слегка сливочной.",
+    "keywords": [
+      "голландский блин в духовке",
+      "голландский блин в духовке рецепт"
+    ],
+    "og:title": "Голландский блин в духовке",
+    "og:description": "Высокий блин, который выпекают в раскалённой сковороде. Края заметно поднимаются в духовке, середина остаётся нежной и слегка сливочной.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/gollandskiy-blin-v-duhovke",
+    "twitterTitle": "Голландский блин в духовке",
+    "twitterDescription": "Высокий блин, который выпекают в раскалённой сковороде. Края заметно поднимаются в духовке, середина остаётся нежной и слегка сливочной.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/gollandskiy-blin-v-duhovke",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/gollandskiy-blin-v-duhovke",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "голландский блин в духовке",
+    "голландский блин в духовке рецепт",
+    "голландский блин в духовке ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "gollandskiy-blin-v-duhovke",
+  "name": "gollandskiy-blin-v-duhovke",
+  "img": null,
+  "title": "Голландский блин в духовке",
+  "description": "Высокий блин, который выпекают в раскалённой сковороде. Края заметно поднимаются в духовке, середина остаётся нежной и слегка сливочной.",
+  "calories": null,
+  "preparation": 15,
+  "time": 35,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Молоко",
+      "count": 180,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 35,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лимонный сок",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Пудра сахарная",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Жаропрочная сковорода",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    },
+    {
+      "name": "Прихватки",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Поставьте жаропрочную сковороду диаметром 24 см в духовку и нагрейте до 220 °C.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Взбейте яйца с молоком, мукой, сахаром и солью до однородности.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В горячую сковороду положите масло, дождитесь плавления и влейте тесто.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выпекайте 18–22 минуты без открывания дверцы до высоких золотистых краёв.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сбрызните лимонным соком, присыпьте пудрой и подайте сразу.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "После извлечения блин опадает: это нормальное поведение этого теста."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "metaSeo": {
+    "title": "Багрир — марокканские блины — пошаговый рецепт",
+    "description": "Марокканские блины с пористой поверхностью. Их пекут с одной стороны и подают с тёплой смесью мёда и сливочного масла.",
+    "keywords": [
+      "багрир — марокканские блины",
+      "багрир — марокканские блины рецепт"
+    ],
+    "og:title": "Багрир — марокканские блины",
+    "og:description": "Марокканские блины с пористой поверхностью. Их пекут с одной стороны и подают с тёплой смесью мёда и сливочного масла.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/bagrir-marokkanskie-bliny",
+    "twitterTitle": "Багрир — марокканские блины",
+    "twitterDescription": "Марокканские блины с пористой поверхностью. Их пекут с одной стороны и подают с тёплой смесью мёда и сливочного масла.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/bagrir-marokkanskie-bliny",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/bagrir-marokkanskie-bliny",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "багрир — марокканские блины",
+    "багрир — марокканские блины рецепт",
+    "багрир — марокканские блины ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "bagrir-marokkanskie-bliny",
+  "name": "bagrir-marokkanskie-bliny",
+  "img": null,
+  "title": "Багрир — марокканские блины",
+  "description": "Марокканские блины с пористой поверхностью. Их пекут с одной стороны и подают с тёплой смесью мёда и сливочного масла.",
+  "calories": null,
+  "preparation": 15,
+  "time": 60,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Крупа манная мелкая",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода тёплая",
+      "count": 550,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Дрожжи сухие",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Разрыхлитель",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 60,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мёд",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Антипригарная сковорода",
+      "img": null
+    },
+    {
+      "name": "Сотейник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте манку, муку, дрожжи, сахар, соль и тёплую воду, пробейте блендером 2 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Оставьте на 30 минут в тепле, затем вмешайте разрыхлитель.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Наливайте небольшие порции на сухую антипригарную сковороду умеренного нагрева.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Пеките только с одной стороны, пока поверхность не станет матовой и дырчатой, около 2 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Растопите масло с мёдом без кипения и подайте к блинам.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Вода должна быть около 35 °C; горячая вода повреждает дрожжи."
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "metaSeo": {
+    "title": "Бейглы с пастрами — пошаговый рецепт",
+    "description": "Бейглы с пастрами. Основные ингредиенты — бейглы готовые, пастрами, сливочный сыр. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "бейглы с пастрами",
+      "бейглы с пастрами рецепт"
+    ],
+    "og:title": "Бейглы с пастрами",
+    "og:description": "Бейглы с пастрами. Основные ингредиенты — бейглы готовые, пастрами, сливочный сыр. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/beygly-s-pastrami",
+    "twitterTitle": "Бейглы с пастрами",
+    "twitterDescription": "Бейглы с пастрами. Основные ингредиенты — бейглы готовые, пастрами, сливочный сыр. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/beygly-s-pastrami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/beygly-s-pastrami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "бейглы с пастрами",
+    "бейглы с пастрами рецепт",
+    "бейглы с пастрами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "beygly-s-pastrami",
+  "name": "beygly-s-pastrami",
+  "img": null,
+  "title": "Бейглы с пастрами",
+  "description": "Бейглы с пастрами. Основные ингредиенты — бейглы готовые, пастрами, сливочный сыр. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 20,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Бейглы готовые",
+      "count": 400,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пастрами",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сливочный сыр",
+      "count": 160,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Огурцы маринованные",
+      "count": 120,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Лук красный",
+      "count": 50,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Горчица",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Тостер",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Бейглы разрежьте и поджарьте срезами.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук и огурцы тонко нарежьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Сыр разотрите с горчицей.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Намажьте половинки, разложите пастрами, огурцы и лук.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Закройте и подавайте сразу.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Время рассчитано на готовые бейглы.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Кофейное мороженое — пошаговый рецепт",
+    "description": "Кофейное мороженое с заварной молочно-желтковой основой. Сливки вводят после охлаждения, сохраняя насыщенный вкус кофе.",
+    "keywords": [
+      "кофейное мороженое",
+      "кофейное мороженое рецепт"
+    ],
+    "og:title": "Кофейное мороженое",
+    "og:description": "Кофейное мороженое с заварной молочно-желтковой основой. Сливки вводят после охлаждения, сохраняя насыщенный вкус кофе.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kofeynoe-morozhenoe",
+    "twitterTitle": "Кофейное мороженое",
+    "twitterDescription": "Кофейное мороженое с заварной молочно-желтковой основой. Сливки вводят после охлаждения, сохраняя насыщенный вкус кофе.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kofeynoe-morozhenoe",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kofeynoe-morozhenoe",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "кофейное мороженое",
+    "кофейное мороженое рецепт",
+    "кофейное мороженое ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "dessert"
+    }
+  ],
+  "key": "kofeynoe-morozhenoe",
+  "name": "kofeynoe-morozhenoe",
+  "img": null,
+  "title": "Кофейное мороженое",
+  "description": "Кофейное мороженое с заварной молочно-желтковой основой. Сливки вводят после охлаждения, сохраняя насыщенный вкус кофе.",
+  "calories": null,
+  "preparation": 25,
+  "time": 780,
+  "level": 2,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Молоко",
+      "count": 350,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сливки 33%",
+      "count": 400,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Эспрессо",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Желтки пастеризованные",
+      "count": 100,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Сахар",
+      "count": 160,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кофеварка",
+      "img": null
+    },
+    {
+      "name": "Мороженица",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    },
+    {
+      "name": "Морозильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Молоко нагрейте и смешайте с кофе.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Желтки разотрите с сахаром.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Постепенно соедините с горячим молоком и прогрейте до 82 °C, помешивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Быстро остудите, добавьте сливки и охладите 4 часа.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Приготовьте в мороженице и выдержите в морозильнике 6 часов.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Используйте концентрированный кофе без осадка."
+  ]
+}

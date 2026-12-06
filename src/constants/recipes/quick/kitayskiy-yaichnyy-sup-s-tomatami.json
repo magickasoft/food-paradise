@@ -1,0 +1,143 @@
+{
+  "metaSeo": {
+    "title": "Китайский яичный суп с томатами — пошаговый рецепт",
+    "description": "Китайский яичный суп с томатами. Основные ингредиенты — томаты, яйца, бульон куриный несолёный. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "китайский яичный суп с томатами",
+      "китайский яичный суп с томатами рецепт"
+    ],
+    "og:title": "Китайский яичный суп с томатами",
+    "og:description": "Китайский яичный суп с томатами. Основные ингредиенты — томаты, яйца, бульон куриный несолёный. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/kitayskiy-yaichnyy-sup-s-tomatami",
+    "twitterTitle": "Китайский яичный суп с томатами",
+    "twitterDescription": "Китайский яичный суп с томатами. Основные ингредиенты — томаты, яйца, бульон куриный несолёный. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kitayskiy-yaichnyy-sup-s-tomatami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/kitayskiy-yaichnyy-sup-s-tomatami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "китайский яичный суп с томатами",
+    "китайский яичный суп с томатами рецепт",
+    "китайский яичный суп с томатами ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "kitayskiy-yaichnyy-sup-s-tomatami",
+  "name": "kitayskiy-yaichnyy-sup-s-tomatami",
+  "img": null,
+  "title": "Китайский яичный суп с томатами",
+  "description": "Китайский яичный суп с томатами. Основные ингредиенты — томаты, яйца, бульон куриный несолёный. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Томаты",
+      "count": 450,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйца",
+      "count": 150,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Бульон куриный несолёный",
+      "count": 1200,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 25,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Крахмал",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 40,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло кунжутное",
+      "count": 10,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Зелёный лук",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Томаты нарежьте и варите в бульоне 7 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте соевый соус.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Крахмал разведите в воде, влейте и доведите до лёгкой густоты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Яйца размешайте и вливайте тонкой струйкой, медленно двигая ложкой.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Через минуту выключите, добавьте кунжутное масло и лук.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Пауза после вливания яйца помогает получить ленты.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

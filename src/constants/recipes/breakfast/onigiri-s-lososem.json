@@ -1,0 +1,137 @@
+{
+  "metaSeo": {
+    "title": "Онигири с лососем — пошаговый рецепт",
+    "description": "Рисовые треугольники с запечённым лососем и нори. Их формуют из тёплого риса, а водоросли добавляют перед едой для сохранения хруста.",
+    "keywords": [
+      "онигири с лососем",
+      "онигири с лососем рецепт"
+    ],
+    "og:title": "Онигири с лососем",
+    "og:description": "Рисовые треугольники с запечённым лососем и нори. Их формуют из тёплого риса, а водоросли добавляют перед едой для сохранения хруста.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/onigiri-s-lososem",
+    "twitterTitle": "Онигири с лососем",
+    "twitterDescription": "Рисовые треугольники с запечённым лососем и нори. Их формуют из тёплого риса, а водоросли добавляют перед едой для сохранения хруста.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/onigiri-s-lososem",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/onigiri-s-lososem",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "онигири с лососем",
+    "онигири с лососем рецепт",
+    "онигири с лососем ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "onigiri-s-lososem",
+  "name": "onigiri-s-lososem",
+  "img": null,
+  "title": "Онигири с лососем",
+  "description": "Рисовые треугольники с запечённым лососем и нори. Их формуют из тёплого риса, а водоросли добавляют перед едой для сохранения хруста.",
+  "calories": null,
+  "preparation": 15,
+  "time": 55,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Рис круглозёрный",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 360,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лосось филе",
+      "count": 180,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Нори",
+      "count": 6,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кунжут",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля с крышкой",
+      "img": null
+    },
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Противень",
+      "img": null
+    },
+    {
+      "name": "Термометр",
+      "img": null
+    },
+    {
+      "name": "Кулинарный термометр",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Рис промойте до почти прозрачной воды, залейте отмеренной водой и выдержите 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Доведите до кипения, варите под крышкой на минимальном огне 12 минут и оставьте ещё на 10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лосося посолите половиной соли, запеките при 190 °C 12–15 минут до 63 °C в центре, разберите на хлопья.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Влажными слегка солёными руками сформуйте из тёплого риса 8 треугольников, пряча внутрь рыбу.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Присыпьте кунжутом и оберните полосками нори перед подачей.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Если готовите заранее, быстро охладите и храните при 2–4 °C не более суток."
+  ]
+}

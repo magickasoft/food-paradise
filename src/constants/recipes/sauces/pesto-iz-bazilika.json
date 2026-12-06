@@ -1,0 +1,130 @@
+{
+  "metaSeo": {
+    "title": "Песто из базилика — пошаговый рецепт",
+    "description": "Песто из базилика. Основные ингредиенты — базилик листья, масло оливковое, орехи кедровые. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "песто из базилика",
+      "песто из базилика рецепт"
+    ],
+    "og:title": "Песто из базилика",
+    "og:description": "Песто из базилика. Основные ингредиенты — базилик листья, масло оливковое, орехи кедровые. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/pesto-iz-bazilika",
+    "twitterTitle": "Песто из базилика",
+    "twitterDescription": "Песто из базилика. Основные ингредиенты — базилик листья, масло оливковое, орехи кедровые. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pesto-iz-bazilika",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/pesto-iz-bazilika",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "песто из базилика",
+    "песто из базилика рецепт",
+    "песто из базилика ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "pesto-iz-bazilika",
+  "name": "pesto-iz-bazilika",
+  "img": null,
+  "title": "Песто из базилика",
+  "description": "Песто из базилика. Основные ингредиенты — базилик листья, масло оливковое, орехи кедровые. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 20,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Базилик листья",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло оливковое",
+      "count": 120,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Орехи кедровые",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Пармезан",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чеснок",
+      "count": 5,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Тёрка",
+      "img": null
+    },
+    {
+      "name": "Банка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Орехи слегка подсушите и полностью остудите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Базилик промойте и тщательно обсушите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Коротко измельчите листья, орехи, чеснок и половину масла.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте остальное масло и мелко натёртый сыр.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посолите после пробы и сразу переложите в чистую банку.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Перегрев блендером затемняет зелень.",
+    "Храните в холодильнике до двух суток."
+  ]
+}

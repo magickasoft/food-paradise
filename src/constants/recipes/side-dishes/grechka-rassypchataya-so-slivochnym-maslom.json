@@ -1,0 +1,113 @@
+{
+  "metaSeo": {
+    "title": "Гречка рассыпчатая со сливочным маслом — пошаговый рецепт",
+    "description": "Рассыпчатая гречка с простым сливочным вкусом. Готовность достигается за счёт точного количества воды и выдержки под закрытой крышкой.",
+    "keywords": [
+      "гречка рассыпчатая со сливочным маслом",
+      "гречка рассыпчатая со сливочным маслом рецепт"
+    ],
+    "og:title": "Гречка рассыпчатая со сливочным маслом",
+    "og:description": "Рассыпчатая гречка с простым сливочным вкусом. Готовность достигается за счёт точного количества воды и выдержки под закрытой крышкой.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/grechka-rassypchataya-so-slivochnym-maslom",
+    "twitterTitle": "Гречка рассыпчатая со сливочным маслом",
+    "twitterDescription": "Рассыпчатая гречка с простым сливочным вкусом. Готовность достигается за счёт точного количества воды и выдержки под закрытой крышкой.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/grechka-rassypchataya-so-slivochnym-maslom",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/grechka-rassypchataya-so-slivochnym-maslom",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "гречка рассыпчатая со сливочным маслом",
+    "гречка рассыпчатая со сливочным маслом рецепт",
+    "гречка рассыпчатая со сливочным маслом ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "grechka-rassypchataya-so-slivochnym-maslom",
+  "name": "grechka-rassypchataya-so-slivochnym-maslom",
+  "img": null,
+  "title": "Гречка рассыпчатая со сливочным маслом",
+  "description": "Рассыпчатая гречка с простым сливочным вкусом. Готовность достигается за счёт точного количества воды и выдержки под закрытой крышкой.",
+  "calories": null,
+  "preparation": 15,
+  "time": 40,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Гречка",
+      "count": 300,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 600,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 55,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля с крышкой",
+      "img": null
+    },
+    {
+      "name": "Сито",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Гречку переберите и промойте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте водой с солью и доведите до кипения.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Накройте и готовьте на минимальном огне 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте масло и выключите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выдержите 10 минут, перемешайте вилкой.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Не мешайте крупу во время варки."
+  ]
+}

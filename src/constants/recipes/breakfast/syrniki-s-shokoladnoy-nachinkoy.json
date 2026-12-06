@@ -1,0 +1,136 @@
+{
+  "metaSeo": {
+    "title": "Сырники с шоколадной начинкой — пошаговый рецепт",
+    "description": "Творожные сырники с кусочком тёмного шоколада внутри. При подаче тёплая начинка остаётся мягкой, а оболочка сохраняет форму.",
+    "keywords": [
+      "сырники с шоколадной начинкой",
+      "сырники с шоколадной начинкой рецепт"
+    ],
+    "og:title": "Сырники с шоколадной начинкой",
+    "og:description": "Творожные сырники с кусочком тёмного шоколада внутри. При подаче тёплая начинка остаётся мягкой, а оболочка сохраняет форму.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/syrniki-s-shokoladnoy-nachinkoy",
+    "twitterTitle": "Сырники с шоколадной начинкой",
+    "twitterDescription": "Творожные сырники с кусочком тёмного шоколада внутри. При подаче тёплая начинка остаётся мягкой, а оболочка сохраняет форму.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrniki-s-shokoladnoy-nachinkoy",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/syrniki-s-shokoladnoy-nachinkoy",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "сырники с шоколадной начинкой",
+    "сырники с шоколадной начинкой рецепт",
+    "сырники с шоколадной начинкой ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "syrniki-s-shokoladnoy-nachinkoy",
+  "name": "syrniki-s-shokoladnoy-nachinkoy",
+  "img": null,
+  "title": "Сырники с шоколадной начинкой",
+  "description": "Творожные сырники с кусочком тёмного шоколада внутри. При подаче тёплая начинка остаётся мягкой, а оболочка сохраняет форму.",
+  "calories": null,
+  "preparation": 15,
+  "time": 35,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Творог сухой",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Яйцо",
+      "count": 50,
+      "gauge": "г",
+      "img": null,
+      "note": "Масса без скорлупы. Среднее яйцо — около 50 г, желток — 20 г, белок — 30 г."
+    },
+    {
+      "name": "Сахар",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мука пшеничная",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Шоколад тёмный",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Миска",
+      "img": null
+    },
+    {
+      "name": "Сковорода с крышкой",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Творог соедините с яйцом, сахаром, солью и 65 г муки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Разделите массу на 8 частей, каждую расплющите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вложите по 10 г шоколада, тщательно закройте и обваляйте в оставшейся муке.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Жарьте в масле на умеренном огне по 3 минуты с каждой стороны.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Накройте крышкой и готовьте ещё 4 минуты, подавайте тёплыми.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Кусочки шоколада должны полностью скрываться в твороге, иначе начинка вытечет."
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "metaSeo": {
+    "title": "Морковь в апельсиновой глазури — пошаговый рецепт",
+    "description": "Морковные брусочки в глазури из апельсинового сока, мёда и масла. При выпаривании соус становится блестящим и обволакивает овощи.",
+    "keywords": [
+      "морковь в апельсиновой глазури",
+      "морковь в апельсиновой глазури рецепт"
+    ],
+    "og:title": "Морковь в апельсиновой глазури",
+    "og:description": "Морковные брусочки в глазури из апельсинового сока, мёда и масла. При выпаривании соус становится блестящим и обволакивает овощи.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/morkov-v-apelsinovoy-glazuri",
+    "twitterTitle": "Морковь в апельсиновой глазури",
+    "twitterDescription": "Морковные брусочки в глазури из апельсинового сока, мёда и масла. При выпаривании соус становится блестящим и обволакивает овощи.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morkov-v-apelsinovoy-glazuri",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/morkov-v-apelsinovoy-glazuri",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "морковь в апельсиновой глазури",
+    "морковь в апельсиновой глазури рецепт",
+    "морковь в апельсиновой глазури ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "side-dishes"
+    }
+  ],
+  "key": "morkov-v-apelsinovoy-glazuri",
+  "name": "morkov-v-apelsinovoy-glazuri",
+  "img": null,
+  "title": "Морковь в апельсиновой глазури",
+  "description": "Морковные брусочки в глазури из апельсинового сока, мёда и масла. При выпаривании соус становится блестящим и обволакивает овощи.",
+  "calories": null,
+  "preparation": 15,
+  "time": 50,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Морковь",
+      "count": 900,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок апельсиновый",
+      "count": 200,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 55,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Мёд",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Тимьян",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Широкий сотейник",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Морковь нарежьте одинаковыми брусками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте соком, добавьте масло, соль и тимьян.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тушите под крышкой 15 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Добавьте мёд, снимите крышку и выпарите жидкость 8–10 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Перекатывайте морковь в блестящей глазури и подавайте.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Глазурь не должна почернеть."
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "metaSeo": {
+    "title": "Тако с креветками — пошаговый рецепт",
+    "description": "Тако с креветками. Основные ингредиенты — тортильи кукурузные, креветки очищенные, капуста. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "keywords": [
+      "тако с креветками",
+      "тако с креветками рецепт"
+    ],
+    "og:title": "Тако с креветками",
+    "og:description": "Тако с креветками. Основные ингредиенты — тортильи кукурузные, креветки очищенные, капуста. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/tako-s-krevetkami",
+    "twitterTitle": "Тако с креветками",
+    "twitterDescription": "Тако с креветками. Основные ингредиенты — тортильи кукурузные, креветки очищенные, капуста. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tako-s-krevetkami",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/tako-s-krevetkami",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "тако с креветками",
+    "тако с креветками рецепт",
+    "тако с креветками ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "quick"
+    }
+  ],
+  "key": "tako-s-krevetkami",
+  "name": "tako-s-krevetkami",
+  "img": null,
+  "title": "Тако с креветками",
+  "description": "Тако с креветками. Основные ингредиенты — тортильи кукурузные, креветки очищенные, капуста. В рецепте указаны точные количества на 4 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Тортильи кукурузные",
+      "count": 240,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Креветки очищенные",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Капуста",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Авокадо",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Йогурт",
+      "count": 130,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 20,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Паприка",
+      "count": 4,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 7,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Две сковороды",
+      "img": null
+    },
+    {
+      "name": "Миска",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Капусту нашинкуйте и смешайте с половиной лайма и соли.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Йогурт смешайте с остатком лайма, авокадо нарежьте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Креветки приправьте паприкой и солью, жарьте в масле 3–4 минуты.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Тортильи прогрейте на сухой сковороде.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Наполните капустой, авокадо и креветками, полейте йогуртом.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Собирайте непосредственно перед едой.",
+    "Полное время рассчитано для указанной подготовки продуктов в списке ингредиентов."
+  ]
+}

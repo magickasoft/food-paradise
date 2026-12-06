@@ -1,0 +1,146 @@
+{
+  "metaSeo": {
+    "title": "Постные пельмени с чечевицей — пошаговый рецепт",
+    "description": "Постные пельмени с чечевицей. Основные ингредиенты — мука, вода для теста, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "keywords": [
+      "постные пельмени с чечевицей",
+      "постные пельмени с чечевицей рецепт"
+    ],
+    "og:title": "Постные пельмени с чечевицей",
+    "og:description": "Постные пельмени с чечевицей. Основные ингредиенты — мука, вода для теста, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/postnye-pelmeni-s-chechevitsey",
+    "twitterTitle": "Постные пельмени с чечевицей",
+    "twitterDescription": "Постные пельмени с чечевицей. Основные ингредиенты — мука, вода для теста, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/postnye-pelmeni-s-chechevitsey",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/postnye-pelmeni-s-chechevitsey",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "постные пельмени с чечевицей",
+    "постные пельмени с чечевицей рецепт",
+    "постные пельмени с чечевицей ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "lenten"
+    }
+  ],
+  "key": "postnye-pelmeni-s-chechevitsey",
+  "name": "postnye-pelmeni-s-chechevitsey",
+  "img": null,
+  "title": "Постные пельмени с чечевицей",
+  "description": "Постные пельмени с чечевицей. Основные ингредиенты — мука, вода для теста, масло растительное. В рецепте указаны точные количества на 6 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 20,
+  "time": 100,
+  "level": 2,
+  "rating": 0,
+  "portions": 6,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Мука",
+      "count": 500,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для теста",
+      "count": 240,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Масло растительное",
+      "count": 45,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Чечевица зелёная",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода для чечевицы",
+      "count": 800,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Лук",
+      "count": 250,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 14,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Перец",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Блендер",
+      "img": null
+    },
+    {
+      "name": "Скалка",
+      "img": null
+    },
+    {
+      "name": "Сковорода",
+      "img": null
+    },
+    {
+      "name": "Кастрюля",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Замесите муку, воду для теста, 15 мл масла и 4 г соли, выдержите 30 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Чечевицу сварите до мягкости и отцедите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук обжарьте на остальном масле, пробейте с чечевицей, посолите и поперчите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Раскатайте тесто до 1,5 мм, вырежьте круги, наполните и слепите пельмени.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 5 минут после всплытия.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Фарш должен быть густым и холодным.",
+    "Для покупных соусов и бульонов проверяйте отсутствие животных ингредиентов."
+  ]
+}

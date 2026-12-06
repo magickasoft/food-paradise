@@ -1,0 +1,132 @@
+{
+  "metaSeo": {
+    "title": "Арахисовый соус сатай — пошаговый рецепт",
+    "description": "Арахисовый соус сатай. Основные ингредиенты — паста арахисовая, молоко кокосовое, соевый соус. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "keywords": [
+      "арахисовый соус сатай",
+      "арахисовый соус сатай рецепт"
+    ],
+    "og:title": "Арахисовый соус сатай",
+    "og:description": "Арахисовый соус сатай. Основные ингредиенты — паста арахисовая, молоко кокосовое, соевый соус. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/arahisovyy-sous-satay",
+    "twitterTitle": "Арахисовый соус сатай",
+    "twitterDescription": "Арахисовый соус сатай. Основные ингредиенты — паста арахисовая, молоко кокосовое, соевый соус. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/arahisovyy-sous-satay",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/arahisovyy-sous-satay",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "арахисовый соус сатай",
+    "арахисовый соус сатай рецепт",
+    "арахисовый соус сатай ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "arahisovyy-sous-satay",
+  "name": "arahisovyy-sous-satay",
+  "img": null,
+  "title": "Арахисовый соус сатай",
+  "description": "Арахисовый соус сатай. Основные ингредиенты — паста арахисовая, молоко кокосовое, соевый соус. В рецепте указаны точные количества на 8 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 15,
+  "time": 30,
+  "level": 1,
+  "rating": 0,
+  "portions": 8,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Паста арахисовая",
+      "count": 150,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко кокосовое",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соевый соус",
+      "count": 35,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 30,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Сок лайма",
+      "count": 30,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Чили",
+      "count": 8,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Имбирь и чили мелко порубите.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Кокосовое молоко нагрейте с сахаром и соевым соусом.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте арахисовую пасту.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите 3–4 минуты с имбирём и чили.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Выключите и добавьте лайм, подавайте тёплым.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "После охлаждения соус густеет.",
+    "Разбавляйте горячей водой по ложке."
+  ]
+}

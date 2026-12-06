@@ -1,0 +1,133 @@
+{
+  "metaSeo": {
+    "title": "Маринованный красный лук — пошаговый рецепт",
+    "description": "Тонкие полукольца красного лука с кориандром. Горячий маринад быстро смягчает лук, сохраняя его форму и яркий цвет.",
+    "keywords": [
+      "маринованный красный лук",
+      "маринованный красный лук рецепт"
+    ],
+    "og:title": "Маринованный красный лук",
+    "og:description": "Тонкие полукольца красного лука с кориандром. Горячий маринад быстро смягчает лук, сохраняя его форму и яркий цвет.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/marinovannyy-krasnyy-luk",
+    "twitterTitle": "Маринованный красный лук",
+    "twitterDescription": "Тонкие полукольца красного лука с кориандром. Горячий маринад быстро смягчает лук, сохраняя его форму и яркий цвет.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/marinovannyy-krasnyy-luk",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/marinovannyy-krasnyy-luk",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "маринованный красный лук",
+    "маринованный красный лук рецепт",
+    "маринованный красный лук ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "preserves"
+    }
+  ],
+  "key": "marinovannyy-krasnyy-luk",
+  "name": "marinovannyy-krasnyy-luk",
+  "img": null,
+  "title": "Маринованный красный лук",
+  "description": "Тонкие полукольца красного лука с кориандром. Горячий маринад быстро смягчает лук, сохраняя его форму и яркий цвет.",
+  "calories": null,
+  "preparation": 20,
+  "time": 180,
+  "level": 2,
+  "rating": 0,
+  "portions": 12,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Лук красный",
+      "count": 600,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Уксус 5%",
+      "count": 250,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 45,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 15,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Кориандр зёрна",
+      "count": 3,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Банка",
+      "img": null
+    },
+    {
+      "name": "Нож",
+      "img": null
+    },
+    {
+      "name": "Холодильник",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Лук тонко нарежьте полукольцами.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Уложите в чистую термостойкую ёмкость.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Маринад из остальных компонентов кипятите минуту.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Залейте лук, остудите и закройте.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Охладите 2 часа, храните в холодильнике до семи дней.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Режьте одинаково тонко для равномерного маринования."
+  ]
+}

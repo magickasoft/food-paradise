@@ -1,0 +1,151 @@
+{
+  "metaSeo": {
+    "title": "Гурьевская каша в домашнем варианте — пошаговый рецепт",
+    "description": "Домашний вариант гурьевской каши со сливочными пенками, орехами и курагой. Манную основу укладывают слоями и недолго запекают под сахарной корочкой.",
+    "keywords": [
+      "гурьевская каша в домашнем варианте",
+      "гурьевская каша в домашнем варианте рецепт"
+    ],
+    "og:title": "Гурьевская каша в домашнем варианте",
+    "og:description": "Домашний вариант гурьевской каши со сливочными пенками, орехами и курагой. Манную основу укладывают слоями и недолго запекают под сахарной корочкой.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/gurevskaya-kasha-v-domashnem-variante",
+    "twitterTitle": "Гурьевская каша в домашнем варианте",
+    "twitterDescription": "Домашний вариант гурьевской каши со сливочными пенками, орехами и курагой. Манную основу укладывают слоями и недолго запекают под сахарной корочкой.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/gurevskaya-kasha-v-domashnem-variante",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/gurevskaya-kasha-v-domashnem-variante",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "гурьевская каша в домашнем варианте",
+    "гурьевская каша в домашнем варианте рецепт",
+    "гурьевская каша в домашнем варианте ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "breakfast"
+    }
+  ],
+  "key": "gurevskaya-kasha-v-domashnem-variante",
+  "name": "gurevskaya-kasha-v-domashnem-variante",
+  "img": null,
+  "title": "Гурьевская каша в домашнем варианте",
+  "description": "Домашний вариант гурьевской каши со сливочными пенками, орехами и курагой. Манную основу укладывают слоями и недолго запекают под сахарной корочкой.",
+  "calories": null,
+  "preparation": 15,
+  "time": 60,
+  "level": 2,
+  "rating": 0,
+  "portions": 4,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Манная крупа",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Молоко",
+      "count": 600,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сливки 33%",
+      "count": 300,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 65,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Масло сливочное",
+      "count": 25,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Орехи грецкие",
+      "count": 80,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Курага",
+      "count": 100,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Ванильный экстракт",
+      "count": 5,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Соль",
+      "count": 2,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Духовка",
+      "img": null
+    },
+    {
+      "name": "Широкая форма",
+      "img": null
+    },
+    {
+      "name": "Кастрюля",
+      "img": null
+    },
+    {
+      "name": "Лопатка",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Сливки налейте в широкую форму и нагревайте при 200 °C, снимая румяные пенки 3–4 раза за 25 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Молоко вскипятите с солью и 45 г сахара, всыпьте манку и варите 4 минуты, помешивая.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Вмешайте масло, ваниль и оставшиеся после пенок сливки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "В жаропрочную форму уложите слоями кашу, рубленые орехи, курагу и сливочные пенки.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Посыпьте остальным сахаром и запеките при 190 °C 12–15 минут.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Следите за сливками: тонкая пенка должна стать золотистой, а не тёмно-коричневой."
+  ]
+}

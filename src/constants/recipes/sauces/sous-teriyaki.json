@@ -1,0 +1,126 @@
+{
+  "metaSeo": {
+    "title": "Соус терияки — пошаговый рецепт",
+    "description": "Соус терияки. Основные ингредиенты — соевый соус, мирин, сахар. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "keywords": [
+      "соус терияки",
+      "соус терияки рецепт"
+    ],
+    "og:title": "Соус терияки",
+    "og:description": "Соус терияки. Основные ингредиенты — соевый соус, мирин, сахар. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "og:url": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-teriyaki",
+    "twitterTitle": "Соус терияки",
+    "twitterDescription": "Соус терияки. Основные ингредиенты — соевый соус, мирин, сахар. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+    "twitterUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-teriyaki",
+    "twitter:card": "summary",
+    "canonicalUrl": "https://magickasoft.github.io/food-paradise/ru/recipe/sous-teriyaki",
+    "robots": "index, follow",
+    "author": "food-paradise"
+  },
+  "searchRequests": [
+    "соус терияки",
+    "соус терияки рецепт",
+    "соус терияки ингредиенты"
+  ],
+  "categories": [
+    {
+      "name": "sauces"
+    }
+  ],
+  "key": "sous-teriyaki",
+  "name": "sous-teriyaki",
+  "img": null,
+  "title": "Соус терияки",
+  "description": "Соус терияки. Основные ингредиенты — соевый соус, мирин, сахар. В рецепте указаны точные количества на 10 порций и последовательность приготовления.",
+  "calories": null,
+  "preparation": 10,
+  "time": 25,
+  "level": 1,
+  "rating": 0,
+  "portions": 10,
+  "used": null,
+  "ingredients": [
+    {
+      "name": "Соевый соус",
+      "count": 150,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Мирин",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Сахар",
+      "count": 70,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Вода",
+      "count": 100,
+      "gauge": "мл",
+      "img": null
+    },
+    {
+      "name": "Имбирь",
+      "count": 20,
+      "gauge": "г",
+      "img": null
+    },
+    {
+      "name": "Крахмал кукурузный",
+      "count": 10,
+      "gauge": "г",
+      "img": null
+    }
+  ],
+  "equipments": [
+    {
+      "name": "Сотейник",
+      "img": null
+    },
+    {
+      "name": "Венчик",
+      "img": null
+    }
+  ],
+  "cookingRecipe": [
+    {
+      "img": null,
+      "video": null,
+      "description": "Имбирь нарежьте пластинками.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Смешайте соевый соус, мирин, сахар и 70 мл воды.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Варите с имбирём 5 минут.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Крахмал разведите в остальной воде, влейте и прогрейте до блеска.",
+      "ingredients": []
+    },
+    {
+      "img": null,
+      "video": null,
+      "description": "Удалите имбирь и остудите.",
+      "ingredients": []
+    }
+  ],
+  "tips": [
+    "Используйте как глазурь в конце жарки.",
+    "Соус солёный, дополнительная соль не нужна."
+  ]
+}
